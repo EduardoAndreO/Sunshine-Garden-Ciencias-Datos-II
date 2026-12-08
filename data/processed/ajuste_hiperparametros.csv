@@ -1,0 +1,18 @@
+modelo,parámetros,PR-AUC 2025
+Regresión Logística,"{""C"": 0.05}",0.5432
+Regresión Logística,"{""C"": 0.2}",0.5357
+Regresión Logística,"{""C"": 1.0}",0.5086
+Regresión Logística,"{""C"": 5.0}",0.4856
+Random Forest,"{""max_depth"": 6, ""min_samples_leaf"": 5}",0.5405
+Random Forest,"{""max_depth"": 6, ""min_samples_leaf"": 20}",0.5358
+Random Forest,"{""max_depth"": 6, ""min_samples_leaf"": 50}",0.5327
+Random Forest,"{""max_depth"": 10, ""min_samples_leaf"": 5}",0.545
+Random Forest,"{""max_depth"": 10, ""min_samples_leaf"": 20}",0.5346
+Random Forest,"{""max_depth"": 10, ""min_samples_leaf"": 50}",0.5328
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.5379
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 20}",0.5356
+Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 50}",0.5328
+Gradient Boosting,"{""learning_rate"": 0.03, ""max_depth"": 3, ""max_iter"": 200}",0.5312
+Gradient Boosting,"{""learning_rate"": 0.03, ""max_depth"": 6, ""max_iter"": 200}",0.5182
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 3, ""max_iter"": 200}",0.5049
+Gradient Boosting,"{""learning_rate"": 0.1, ""max_depth"": 6, ""max_iter"": 200}",0.487

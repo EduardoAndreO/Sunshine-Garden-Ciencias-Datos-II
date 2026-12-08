@@ -1,0 +1,16 @@
+{
+ "alumnos": 556,
+ "registros_asistencia_limpios": 108108,
+ "tasa_ausencia_global_%": 8.24,
+ "meses_cronicos_%": 31.1,
+ "filas_dataset_modelo": 4799,
+ "clase_1_%": 31.4,
+ "p_cronico_sig_si_cronico_hoy_%": 49.3,
+ "p_cronico_sig_si_no_cronico_hoy_%": 23.5,
+ "ausencia_lunes_%": 8.88,
+ "ausencia_miercoles_%": 7.4,
+ "ausencia_viernes_%": 9.11,
+ "riesgo_portal_si_%": 27.0,
+ "riesgo_portal_no_%": 35.7,
+ "corr_tasa_ant_objetivo": 0.289
+}

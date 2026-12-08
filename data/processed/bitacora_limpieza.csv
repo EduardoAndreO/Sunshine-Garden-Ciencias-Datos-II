@@ -1,0 +1,16 @@
+regla,tabla,filas_afectadas,acción
+R01,alumnos,6,Eliminar filas duplicadas exactas
+R02,alumnos,70,Normalizar sexo a F/M
+R03,alumnos,61,"Normalizar grado (I/II/III, texto) a 1-3"
+R04,alumnos,14,Fecha de nacimiento nula o imposible → imputar edad con la mediana del grado
+R05,encargados,25,"Distancia negativa, >50 km o nula → imputar mediana del centro"
+R06,encargados,54,Unificar mayúsculas/espacios en medio de transporte
+R07,encargados,28,Nivel educativo nulo → categoría 'No registrado'
+R08,asistencia,3270,Normalizar estado a P/A/T
+R08b,asistencia,444,Estado nulo → eliminar (no se puede inferir)
+R09,asistencia,1103,Fecha en formato dd/mm/aaaa → ISO
+R10,asistencia,179,"Fecha no lectiva (fin de semana, feriado o fuera del año) → eliminar"
+R11,asistencia,118,alumno_id sin ficha (viola la FK) → eliminar
+R12,asistencia,1618,Doble registro del mismo alumno y día (envío offline repetido) → conservar el primero
+R13,asistencia,0,Asistencia antes del ingreso o después del egreso → eliminar
+R14,clima,17,Día sin lectura de lluvia → interpolación lineal

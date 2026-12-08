@@ -1,0 +1,573 @@
+alumno_id,tipo,fecha,motivo
+A00001,ingreso,2024-02-05,Matrícula
+A00002,ingreso,2024-02-05,Matrícula
+A00003,ingreso,2024-02-05,Matrícula
+A00004,ingreso,2024-02-05,Matrícula
+A00005,ingreso,2024-02-05,Matrícula
+A00006,ingreso,2024-02-05,Matrícula
+A00006,traslado,2024-05-28,Económico
+A00007,ingreso,2024-02-05,Matrícula
+A00008,ingreso,2024-02-05,Matrícula
+A00009,ingreso,2024-02-05,Matrícula
+A00010,ingreso,2024-02-05,Matrícula
+A00011,ingreso,2024-02-05,Matrícula
+A00012,ingreso,2024-02-05,Matrícula
+A00013,ingreso,2024-02-05,Matrícula
+A00014,ingreso,2024-02-05,Matrícula
+A00015,ingreso,2024-02-05,Matrícula
+A00016,ingreso,2024-02-05,Matrícula
+A00017,ingreso,2024-02-05,Matrícula
+A00018,ingreso,2024-02-05,Matrícula
+A00019,ingreso,2024-02-05,Matrícula
+A00020,ingreso,2024-02-05,Matrícula
+A00021,ingreso,2024-02-05,Matrícula
+A00022,ingreso,2024-02-05,Matrícula
+A00023,ingreso,2024-02-05,Matrícula
+A00024,ingreso,2024-02-05,Matrícula
+A00025,ingreso,2024-02-05,Matrícula
+A00026,ingreso,2024-02-05,Matrícula
+A00026,egreso,2024-09-09,Económico
+A00027,ingreso,2024-02-05,Matrícula
+A00028,ingreso,2024-02-05,Matrícula
+A00029,ingreso,2024-02-05,Matrícula
+A00030,ingreso,2024-02-05,Matrícula
+A00031,ingreso,2024-04-14,Ingreso tardío
+A00032,ingreso,2024-02-05,Matrícula
+A00033,ingreso,2024-02-05,Matrícula
+A00034,ingreso,2024-02-05,Matrícula
+A00035,ingreso,2024-02-05,Matrícula
+A00036,ingreso,2024-02-05,Matrícula
+A00037,ingreso,2024-02-05,Matrícula
+A00038,ingreso,2024-02-05,Matrícula
+A00039,ingreso,2024-02-05,Matrícula
+A00040,ingreso,2024-02-05,Matrícula
+A00041,ingreso,2024-02-05,Matrícula
+A00042,ingreso,2024-04-27,Ingreso tardío
+A00043,ingreso,2024-04-29,Ingreso tardío
+A00044,ingreso,2024-02-05,Matrícula
+A00045,ingreso,2024-02-05,Matrícula
+A00046,ingreso,2024-02-05,Matrícula
+A00047,ingreso,2024-02-05,Matrícula
+A00048,ingreso,2024-02-05,Matrícula
+A00049,ingreso,2024-06-01,Ingreso tardío
+A00050,ingreso,2024-02-05,Matrícula
+A00051,ingreso,2024-02-05,Matrícula
+A00052,ingreso,2024-02-05,Matrícula
+A00053,ingreso,2024-02-05,Matrícula
+A00054,ingreso,2024-02-05,Matrícula
+A00055,ingreso,2024-02-05,Matrícula
+A00056,ingreso,2024-02-05,Matrícula
+A00057,ingreso,2024-02-05,Matrícula
+A00058,ingreso,2024-02-05,Matrícula
+A00059,ingreso,2024-02-05,Matrícula
+A00060,ingreso,2024-02-05,Matrícula
+A00061,ingreso,2024-02-05,Matrícula
+A00062,ingreso,2024-02-05,Matrícula
+A00063,ingreso,2024-02-05,Matrícula
+A00064,ingreso,2024-02-05,Matrícula
+A00065,ingreso,2024-07-03,Ingreso tardío
+A00066,ingreso,2024-06-18,Ingreso tardío
+A00067,ingreso,2024-02-05,Matrícula
+A00068,ingreso,2024-02-05,Matrícula
+A00069,ingreso,2024-02-05,Matrícula
+A00070,ingreso,2024-02-05,Matrícula
+A00071,ingreso,2024-02-05,Matrícula
+A00072,ingreso,2024-02-05,Matrícula
+A00073,ingreso,2024-02-05,Matrícula
+A00074,ingreso,2024-02-05,Matrícula
+A00075,ingreso,2024-02-05,Matrícula
+A00076,ingreso,2024-02-05,Matrícula
+A00077,ingreso,2024-05-28,Ingreso tardío
+A00078,ingreso,2024-02-05,Matrícula
+A00079,ingreso,2024-02-05,Matrícula
+A00080,ingreso,2024-02-05,Matrícula
+A00081,ingreso,2024-02-05,Matrícula
+A00082,ingreso,2024-02-05,Matrícula
+A00083,ingreso,2024-06-04,Ingreso tardío
+A00084,ingreso,2024-03-05,Ingreso tardío
+A00085,ingreso,2024-02-05,Matrícula
+A00086,ingreso,2024-02-05,Matrícula
+A00087,ingreso,2024-02-05,Matrícula
+A00088,ingreso,2024-02-05,Matrícula
+A00089,ingreso,2024-06-15,Ingreso tardío
+A00090,ingreso,2024-02-05,Matrícula
+A00091,ingreso,2024-02-05,Matrícula
+A00092,ingreso,2024-02-05,Matrícula
+A00093,ingreso,2024-02-05,Matrícula
+A00094,ingreso,2024-02-05,Matrícula
+A00095,ingreso,2024-02-05,Matrícula
+A00096,ingreso,2024-02-05,Matrícula
+A00097,ingreso,2024-02-05,Matrícula
+A00098,ingreso,2024-02-05,Matrícula
+A00099,ingreso,2024-02-05,Matrícula
+A00100,ingreso,2024-02-05,Matrícula
+A00101,ingreso,2024-02-05,Matrícula
+A00102,ingreso,2024-02-05,Matrícula
+A00103,ingreso,2024-02-05,Matrícula
+A00104,ingreso,2024-02-05,Matrícula
+A00104,egreso,2024-10-23,Cambio de domicilio
+A00105,ingreso,2024-02-05,Matrícula
+A00106,ingreso,2024-02-05,Matrícula
+A00107,ingreso,2024-02-05,Matrícula
+A00108,ingreso,2024-02-05,Matrícula
+A00109,ingreso,2024-02-05,Matrícula
+A00110,ingreso,2024-02-05,Matrícula
+A00111,ingreso,2024-02-05,Matrícula
+A00112,ingreso,2024-02-05,Matrícula
+A00113,ingreso,2024-04-14,Ingreso tardío
+A00114,ingreso,2024-02-05,Matrícula
+A00115,ingreso,2024-02-05,Matrícula
+A00116,ingreso,2024-02-05,Matrícula
+A00117,ingreso,2024-02-05,Matrícula
+A00118,ingreso,2024-02-05,Matrícula
+A00119,ingreso,2024-02-05,Matrícula
+A00120,ingreso,2024-02-05,Matrícula
+A00121,ingreso,2024-02-05,Matrícula
+A00122,ingreso,2024-02-05,Matrícula
+A00123,ingreso,2024-02-05,Matrícula
+A00124,ingreso,2024-02-05,Matrícula
+A00125,ingreso,2024-02-05,Matrícula
+A00126,ingreso,2024-02-05,Matrícula
+A00127,ingreso,2024-02-05,Matrícula
+A00128,ingreso,2024-02-05,Matrícula
+A00129,ingreso,2024-02-05,Matrícula
+A00130,ingreso,2024-02-05,Matrícula
+A00131,ingreso,2024-02-05,Matrícula
+A00132,ingreso,2024-02-05,Matrícula
+A00133,ingreso,2024-02-05,Matrícula
+A00134,ingreso,2024-02-05,Matrícula
+A00135,ingreso,2024-02-05,Matrícula
+A00136,ingreso,2024-02-05,Matrícula
+A00137,ingreso,2024-02-05,Matrícula
+A00138,ingreso,2024-02-05,Matrícula
+A00139,ingreso,2024-05-13,Ingreso tardío
+A00140,ingreso,2024-02-05,Matrícula
+A00141,ingreso,2024-02-05,Matrícula
+A00142,ingreso,2024-02-05,Matrícula
+A00143,ingreso,2024-04-26,Ingreso tardío
+A00144,ingreso,2024-02-05,Matrícula
+A00145,ingreso,2024-02-05,Matrícula
+A00146,ingreso,2024-02-05,Matrícula
+A00147,ingreso,2024-05-13,Ingreso tardío
+A00148,ingreso,2024-02-05,Matrícula
+A00149,ingreso,2024-02-05,Matrícula
+A00150,ingreso,2024-02-05,Matrícula
+A00151,ingreso,2024-04-05,Ingreso tardío
+A00152,ingreso,2024-02-05,Matrícula
+A00153,ingreso,2024-02-05,Matrícula
+A00154,ingreso,2024-02-05,Matrícula
+A00155,ingreso,2024-02-05,Matrícula
+A00156,ingreso,2024-02-05,Matrícula
+A00157,ingreso,2024-02-05,Matrícula
+A00158,ingreso,2024-02-05,Matrícula
+A00159,ingreso,2024-02-05,Matrícula
+A00160,ingreso,2024-02-05,Matrícula
+A00161,ingreso,2024-02-05,Matrícula
+A00162,ingreso,2024-02-05,Matrícula
+A00163,ingreso,2024-02-05,Matrícula
+A00164,ingreso,2024-02-05,Matrícula
+A00165,ingreso,2024-02-05,Matrícula
+A00166,ingreso,2024-02-05,Matrícula
+A00167,ingreso,2024-02-05,Matrícula
+A00168,ingreso,2024-02-05,Matrícula
+A00169,ingreso,2024-02-05,Matrícula
+A00170,ingreso,2024-02-05,Matrícula
+A00171,ingreso,2024-02-05,Matrícula
+A00172,ingreso,2024-02-05,Matrícula
+A00173,ingreso,2024-02-05,Matrícula
+A00174,ingreso,2024-02-05,Matrícula
+A00175,ingreso,2024-02-05,Matrícula
+A00176,ingreso,2024-02-05,Matrícula
+A00177,ingreso,2024-02-05,Matrícula
+A00178,ingreso,2024-02-05,Matrícula
+A00179,ingreso,2024-02-05,Matrícula
+A00180,ingreso,2024-02-05,Matrícula
+A00180,egreso,2024-09-20,Cambio de domicilio
+A00181,ingreso,2024-02-05,Matrícula
+A00182,ingreso,2024-02-05,Matrícula
+A00183,ingreso,2024-02-05,Matrícula
+A00183,traslado,2024-11-18,Migración
+A00184,ingreso,2024-02-05,Matrícula
+A00185,ingreso,2025-02-05,Matrícula
+A00186,ingreso,2025-02-05,Matrícula
+A00187,ingreso,2025-02-05,Matrícula
+A00188,ingreso,2025-02-05,Matrícula
+A00189,ingreso,2025-02-05,Matrícula
+A00190,ingreso,2025-02-05,Matrícula
+A00191,ingreso,2025-02-05,Matrícula
+A00192,ingreso,2025-02-05,Matrícula
+A00193,ingreso,2025-02-05,Matrícula
+A00194,ingreso,2025-02-05,Matrícula
+A00195,ingreso,2025-02-05,Matrícula
+A00196,ingreso,2025-02-05,Matrícula
+A00197,ingreso,2025-02-05,Matrícula
+A00198,ingreso,2025-02-05,Matrícula
+A00199,ingreso,2025-02-05,Matrícula
+A00200,ingreso,2025-02-05,Matrícula
+A00201,ingreso,2025-02-05,Matrícula
+A00202,ingreso,2025-02-05,Matrícula
+A00203,ingreso,2025-02-05,Matrícula
+A00204,ingreso,2025-02-05,Matrícula
+A00205,ingreso,2025-02-05,Matrícula
+A00206,ingreso,2025-05-01,Ingreso tardío
+A00207,ingreso,2025-02-05,Matrícula
+A00208,ingreso,2025-02-05,Matrícula
+A00209,ingreso,2025-02-05,Matrícula
+A00210,ingreso,2025-02-05,Matrícula
+A00211,ingreso,2025-02-05,Matrícula
+A00212,ingreso,2025-02-05,Matrícula
+A00213,ingreso,2025-02-05,Matrícula
+A00214,ingreso,2025-02-05,Matrícula
+A00214,egreso,2025-09-30,Otro
+A00215,ingreso,2025-02-05,Matrícula
+A00216,ingreso,2025-02-05,Matrícula
+A00217,ingreso,2025-02-05,Matrícula
+A00218,ingreso,2025-02-05,Matrícula
+A00219,ingreso,2025-04-15,Ingreso tardío
+A00220,ingreso,2025-02-05,Matrícula
+A00221,ingreso,2025-02-05,Matrícula
+A00222,ingreso,2025-02-05,Matrícula
+A00223,ingreso,2025-02-05,Matrícula
+A00224,ingreso,2025-02-05,Matrícula
+A00225,ingreso,2025-02-05,Matrícula
+A00226,ingreso,2025-02-05,Matrícula
+A00227,ingreso,2025-02-05,Matrícula
+A00228,ingreso,2025-02-05,Matrícula
+A00229,ingreso,2025-02-05,Matrícula
+A00230,ingreso,2025-02-05,Matrícula
+A00231,ingreso,2025-02-05,Matrícula
+A00232,ingreso,2025-02-05,Matrícula
+A00233,ingreso,2025-02-05,Matrícula
+A00234,ingreso,2025-03-10,Ingreso tardío
+A00235,ingreso,2025-02-05,Matrícula
+A00236,ingreso,2025-02-05,Matrícula
+A00237,ingreso,2025-02-05,Matrícula
+A00238,ingreso,2025-02-05,Matrícula
+A00239,ingreso,2025-02-05,Matrícula
+A00240,ingreso,2025-05-06,Ingreso tardío
+A00241,ingreso,2025-02-05,Matrícula
+A00242,ingreso,2025-02-05,Matrícula
+A00243,ingreso,2025-02-05,Matrícula
+A00244,ingreso,2025-02-05,Matrícula
+A00244,traslado,2025-07-08,Otro
+A00245,ingreso,2025-02-05,Matrícula
+A00246,ingreso,2025-02-05,Matrícula
+A00247,ingreso,2025-02-05,Matrícula
+A00248,ingreso,2025-02-05,Matrícula
+A00249,ingreso,2025-02-05,Matrícula
+A00250,ingreso,2025-02-05,Matrícula
+A00251,ingreso,2025-02-05,Matrícula
+A00252,ingreso,2025-02-05,Matrícula
+A00253,ingreso,2025-02-05,Matrícula
+A00254,ingreso,2025-02-05,Matrícula
+A00254,traslado,2025-08-01,Cambio de domicilio
+A00255,ingreso,2025-02-05,Matrícula
+A00256,ingreso,2025-02-05,Matrícula
+A00257,ingreso,2025-02-05,Matrícula
+A00257,egreso,2025-05-27,Económico
+A00258,ingreso,2025-02-05,Matrícula
+A00259,ingreso,2025-02-05,Matrícula
+A00260,ingreso,2025-02-05,Matrícula
+A00261,ingreso,2025-02-05,Matrícula
+A00262,ingreso,2025-02-05,Matrícula
+A00263,ingreso,2025-02-05,Matrícula
+A00264,ingreso,2025-04-20,Ingreso tardío
+A00265,ingreso,2025-02-05,Matrícula
+A00266,ingreso,2025-02-05,Matrícula
+A00267,ingreso,2025-02-05,Matrícula
+A00268,ingreso,2025-02-05,Matrícula
+A00269,ingreso,2025-02-05,Matrícula
+A00270,ingreso,2025-02-05,Matrícula
+A00271,ingreso,2025-02-05,Matrícula
+A00272,ingreso,2025-04-10,Ingreso tardío
+A00273,ingreso,2025-02-05,Matrícula
+A00274,ingreso,2025-02-05,Matrícula
+A00275,ingreso,2025-02-05,Matrícula
+A00276,ingreso,2025-02-05,Matrícula
+A00277,ingreso,2025-04-25,Ingreso tardío
+A00278,ingreso,2025-02-05,Matrícula
+A00279,ingreso,2025-02-05,Matrícula
+A00280,ingreso,2025-02-05,Matrícula
+A00281,ingreso,2025-02-05,Matrícula
+A00282,ingreso,2025-02-05,Matrícula
+A00283,ingreso,2025-02-05,Matrícula
+A00284,ingreso,2025-02-05,Matrícula
+A00285,ingreso,2025-02-05,Matrícula
+A00286,ingreso,2025-02-05,Matrícula
+A00287,ingreso,2025-02-05,Matrícula
+A00288,ingreso,2025-02-05,Matrícula
+A00289,ingreso,2025-02-05,Matrícula
+A00290,ingreso,2025-02-05,Matrícula
+A00291,ingreso,2025-03-28,Ingreso tardío
+A00292,ingreso,2025-02-05,Matrícula
+A00293,ingreso,2025-02-05,Matrícula
+A00294,ingreso,2025-02-05,Matrícula
+A00295,ingreso,2025-02-05,Matrícula
+A00296,ingreso,2025-02-05,Matrícula
+A00297,ingreso,2025-04-29,Ingreso tardío
+A00298,ingreso,2025-06-13,Ingreso tardío
+A00299,ingreso,2025-05-13,Ingreso tardío
+A00300,ingreso,2025-02-05,Matrícula
+A00301,ingreso,2025-07-03,Ingreso tardío
+A00302,ingreso,2025-02-05,Matrícula
+A00303,ingreso,2025-02-05,Matrícula
+A00304,ingreso,2025-02-05,Matrícula
+A00305,ingreso,2025-02-05,Matrícula
+A00306,ingreso,2025-04-23,Ingreso tardío
+A00307,ingreso,2025-02-05,Matrícula
+A00308,ingreso,2025-02-05,Matrícula
+A00309,ingreso,2025-02-05,Matrícula
+A00310,ingreso,2025-02-05,Matrícula
+A00311,ingreso,2025-02-05,Matrícula
+A00312,ingreso,2025-02-05,Matrícula
+A00313,ingreso,2025-02-05,Matrícula
+A00314,ingreso,2025-02-05,Matrícula
+A00315,ingreso,2025-02-05,Matrícula
+A00316,ingreso,2025-02-05,Matrícula
+A00317,ingreso,2025-02-05,Matrícula
+A00317,egreso,2025-10-06,Migración
+A00318,ingreso,2025-04-01,Ingreso tardío
+A00319,ingreso,2025-02-05,Matrícula
+A00320,ingreso,2025-04-28,Ingreso tardío
+A00321,ingreso,2025-02-05,Matrícula
+A00322,ingreso,2025-02-05,Matrícula
+A00323,ingreso,2025-02-05,Matrícula
+A00324,ingreso,2025-02-05,Matrícula
+A00325,ingreso,2025-02-05,Matrícula
+A00326,ingreso,2025-02-05,Matrícula
+A00327,ingreso,2025-02-05,Matrícula
+A00328,ingreso,2025-02-05,Matrícula
+A00329,ingreso,2025-02-05,Matrícula
+A00330,ingreso,2025-02-05,Matrícula
+A00331,ingreso,2025-02-05,Matrícula
+A00332,ingreso,2025-02-05,Matrícula
+A00333,ingreso,2025-02-05,Matrícula
+A00334,ingreso,2025-02-05,Matrícula
+A00335,ingreso,2025-02-05,Matrícula
+A00336,ingreso,2025-02-05,Matrícula
+A00337,ingreso,2025-02-05,Matrícula
+A00338,ingreso,2025-02-05,Matrícula
+A00339,ingreso,2025-02-05,Matrícula
+A00340,ingreso,2025-05-14,Ingreso tardío
+A00341,ingreso,2025-02-05,Matrícula
+A00341,traslado,2025-08-05,Cambio de domicilio
+A00342,ingreso,2025-02-05,Matrícula
+A00343,ingreso,2025-05-02,Ingreso tardío
+A00344,ingreso,2025-05-18,Ingreso tardío
+A00345,ingreso,2025-02-05,Matrícula
+A00346,ingreso,2025-02-05,Matrícula
+A00347,ingreso,2025-02-05,Matrícula
+A00348,ingreso,2025-02-05,Matrícula
+A00349,ingreso,2025-02-05,Matrícula
+A00350,ingreso,2025-02-05,Matrícula
+A00350,egreso,2025-03-19,Migración
+A00351,ingreso,2025-02-05,Matrícula
+A00352,ingreso,2025-02-05,Matrícula
+A00352,egreso,2025-04-30,Económico
+A00353,ingreso,2025-02-05,Matrícula
+A00354,ingreso,2025-02-05,Matrícula
+A00355,ingreso,2025-02-05,Matrícula
+A00356,ingreso,2025-02-05,Matrícula
+A00357,ingreso,2025-02-05,Matrícula
+A00358,ingreso,2025-02-05,Matrícula
+A00358,traslado,2025-06-25,Migración
+A00359,ingreso,2025-02-05,Matrícula
+A00360,ingreso,2025-02-05,Matrícula
+A00361,ingreso,2025-02-05,Matrícula
+A00362,ingreso,2025-02-05,Matrícula
+A00363,ingreso,2025-02-05,Matrícula
+A00364,ingreso,2025-02-05,Matrícula
+A00365,ingreso,2025-02-05,Matrícula
+A00366,ingreso,2025-02-05,Matrícula
+A00367,ingreso,2025-02-05,Matrícula
+A00368,ingreso,2025-02-05,Matrícula
+A00369,ingreso,2025-02-05,Matrícula
+A00370,ingreso,2025-05-20,Ingreso tardío
+A00371,ingreso,2025-02-05,Matrícula
+A00372,ingreso,2025-02-05,Matrícula
+A00373,ingreso,2025-02-05,Matrícula
+A00374,ingreso,2025-02-05,Matrícula
+A00375,ingreso,2025-02-05,Matrícula
+A00376,ingreso,2025-02-05,Matrícula
+A00376,traslado,2025-09-12,Otro
+A00377,ingreso,2025-02-05,Matrícula
+A00378,ingreso,2025-05-02,Ingreso tardío
+A00379,ingreso,2025-02-05,Matrícula
+A00380,ingreso,2025-02-05,Matrícula
+A00381,ingreso,2025-02-05,Matrícula
+A00382,ingreso,2025-04-09,Ingreso tardío
+A00383,ingreso,2026-02-05,Matrícula
+A00384,ingreso,2026-02-05,Matrícula
+A00385,ingreso,2026-02-05,Matrícula
+A00386,ingreso,2026-02-05,Matrícula
+A00387,ingreso,2026-02-05,Matrícula
+A00388,ingreso,2026-02-05,Matrícula
+A00389,ingreso,2026-02-05,Matrícula
+A00390,ingreso,2026-02-05,Matrícula
+A00391,ingreso,2026-02-05,Matrícula
+A00392,ingreso,2026-02-05,Matrícula
+A00393,ingreso,2026-02-05,Matrícula
+A00394,ingreso,2026-02-05,Matrícula
+A00395,ingreso,2026-02-05,Matrícula
+A00396,ingreso,2026-02-05,Matrícula
+A00397,ingreso,2026-02-05,Matrícula
+A00398,ingreso,2026-02-05,Matrícula
+A00399,ingreso,2026-02-05,Matrícula
+A00400,ingreso,2026-02-05,Matrícula
+A00401,ingreso,2026-02-05,Matrícula
+A00402,ingreso,2026-02-05,Matrícula
+A00403,ingreso,2026-02-05,Matrícula
+A00404,ingreso,2026-02-05,Matrícula
+A00405,ingreso,2026-02-05,Matrícula
+A00406,ingreso,2026-02-05,Matrícula
+A00407,ingreso,2026-02-05,Matrícula
+A00408,ingreso,2026-02-05,Matrícula
+A00409,ingreso,2026-06-05,Ingreso tardío
+A00410,ingreso,2026-06-10,Ingreso tardío
+A00411,ingreso,2026-02-05,Matrícula
+A00412,ingreso,2026-02-05,Matrícula
+A00413,ingreso,2026-02-05,Matrícula
+A00414,ingreso,2026-02-05,Matrícula
+A00415,ingreso,2026-02-05,Matrícula
+A00416,ingreso,2026-02-05,Matrícula
+A00417,ingreso,2026-02-05,Matrícula
+A00418,ingreso,2026-02-05,Matrícula
+A00419,ingreso,2026-02-05,Matrícula
+A00420,ingreso,2026-02-05,Matrícula
+A00421,ingreso,2026-02-05,Matrícula
+A00422,ingreso,2026-06-18,Ingreso tardío
+A00423,ingreso,2026-02-05,Matrícula
+A00424,ingreso,2026-02-05,Matrícula
+A00425,ingreso,2026-02-05,Matrícula
+A00426,ingreso,2026-02-05,Matrícula
+A00427,ingreso,2026-02-05,Matrícula
+A00428,ingreso,2026-02-05,Matrícula
+A00429,ingreso,2026-02-05,Matrícula
+A00430,ingreso,2026-02-05,Matrícula
+A00431,ingreso,2026-02-05,Matrícula
+A00432,ingreso,2026-02-05,Matrícula
+A00433,ingreso,2026-02-05,Matrícula
+A00434,ingreso,2026-02-05,Matrícula
+A00435,ingreso,2026-02-05,Matrícula
+A00436,ingreso,2026-02-05,Matrícula
+A00437,ingreso,2026-02-05,Matrícula
+A00438,ingreso,2026-02-05,Matrícula
+A00439,ingreso,2026-02-05,Matrícula
+A00440,ingreso,2026-02-05,Matrícula
+A00441,ingreso,2026-02-05,Matrícula
+A00442,ingreso,2026-03-01,Ingreso tardío
+A00443,ingreso,2026-02-05,Matrícula
+A00444,ingreso,2026-02-05,Matrícula
+A00445,ingreso,2026-02-05,Matrícula
+A00446,ingreso,2026-02-05,Matrícula
+A00447,ingreso,2026-02-05,Matrícula
+A00448,ingreso,2026-02-05,Matrícula
+A00449,ingreso,2026-02-05,Matrícula
+A00450,ingreso,2026-02-05,Matrícula
+A00451,ingreso,2026-02-05,Matrícula
+A00452,ingreso,2026-02-05,Matrícula
+A00453,ingreso,2026-02-05,Matrícula
+A00454,ingreso,2026-02-05,Matrícula
+A00455,ingreso,2026-02-05,Matrícula
+A00456,ingreso,2026-02-05,Matrícula
+A00457,ingreso,2026-02-05,Matrícula
+A00458,ingreso,2026-02-05,Matrícula
+A00458,egreso,2026-07-09,Cambio de domicilio
+A00459,ingreso,2026-02-05,Matrícula
+A00460,ingreso,2026-02-05,Matrícula
+A00461,ingreso,2026-02-05,Matrícula
+A00462,ingreso,2026-02-05,Matrícula
+A00463,ingreso,2026-02-05,Matrícula
+A00464,ingreso,2026-02-05,Matrícula
+A00465,ingreso,2026-02-05,Matrícula
+A00466,ingreso,2026-02-05,Matrícula
+A00467,ingreso,2026-02-05,Matrícula
+A00468,ingreso,2026-02-05,Matrícula
+A00469,ingreso,2026-02-05,Matrícula
+A00470,ingreso,2026-05-18,Ingreso tardío
+A00471,ingreso,2026-02-05,Matrícula
+A00472,ingreso,2026-02-05,Matrícula
+A00473,ingreso,2026-02-05,Matrícula
+A00474,ingreso,2026-02-05,Matrícula
+A00475,ingreso,2026-02-05,Matrícula
+A00476,ingreso,2026-02-05,Matrícula
+A00477,ingreso,2026-02-05,Matrícula
+A00478,ingreso,2026-02-05,Matrícula
+A00479,ingreso,2026-05-22,Ingreso tardío
+A00480,ingreso,2026-02-05,Matrícula
+A00481,ingreso,2026-02-05,Matrícula
+A00482,ingreso,2026-04-04,Ingreso tardío
+A00483,ingreso,2026-02-05,Matrícula
+A00484,ingreso,2026-02-05,Matrícula
+A00485,ingreso,2026-02-05,Matrícula
+A00486,ingreso,2026-02-05,Matrícula
+A00487,ingreso,2026-02-05,Matrícula
+A00488,ingreso,2026-02-05,Matrícula
+A00489,ingreso,2026-02-05,Matrícula
+A00490,ingreso,2026-02-05,Matrícula
+A00491,ingreso,2026-04-14,Ingreso tardío
+A00492,ingreso,2026-02-05,Matrícula
+A00493,ingreso,2026-03-03,Ingreso tardío
+A00494,ingreso,2026-02-05,Matrícula
+A00495,ingreso,2026-03-02,Ingreso tardío
+A00496,ingreso,2026-02-05,Matrícula
+A00497,ingreso,2026-02-05,Matrícula
+A00498,ingreso,2026-02-05,Matrícula
+A00499,ingreso,2026-02-05,Matrícula
+A00500,ingreso,2026-02-05,Matrícula
+A00501,ingreso,2026-02-05,Matrícula
+A00502,ingreso,2026-02-05,Matrícula
+A00503,ingreso,2026-02-05,Matrícula
+A00504,ingreso,2026-03-02,Ingreso tardío
+A00505,ingreso,2026-02-05,Matrícula
+A00506,ingreso,2026-02-05,Matrícula
+A00507,ingreso,2026-02-05,Matrícula
+A00508,ingreso,2026-02-05,Matrícula
+A00509,ingreso,2026-02-05,Matrícula
+A00510,ingreso,2026-06-26,Ingreso tardío
+A00511,ingreso,2026-02-05,Matrícula
+A00512,ingreso,2026-02-05,Matrícula
+A00513,ingreso,2026-02-05,Matrícula
+A00514,ingreso,2026-02-05,Matrícula
+A00515,ingreso,2026-02-05,Matrícula
+A00516,ingreso,2026-02-05,Matrícula
+A00517,ingreso,2026-02-05,Matrícula
+A00518,ingreso,2026-02-05,Matrícula
+A00519,ingreso,2026-02-05,Matrícula
+A00520,ingreso,2026-02-05,Matrícula
+A00521,ingreso,2026-02-05,Matrícula
+A00522,ingreso,2026-02-05,Matrícula
+A00523,ingreso,2026-02-05,Matrícula
+A00524,ingreso,2026-02-05,Matrícula
+A00525,ingreso,2026-02-05,Matrícula
+A00526,ingreso,2026-02-05,Matrícula
+A00527,ingreso,2026-02-05,Matrícula
+A00528,ingreso,2026-03-10,Ingreso tardío
+A00529,ingreso,2026-02-05,Matrícula
+A00530,ingreso,2026-02-05,Matrícula
+A00531,ingreso,2026-02-05,Matrícula
+A00532,ingreso,2026-02-05,Matrícula
+A00533,ingreso,2026-04-08,Ingreso tardío
+A00534,ingreso,2026-02-05,Matrícula
+A00535,ingreso,2026-02-05,Matrícula
+A00536,ingreso,2026-02-05,Matrícula
+A00537,ingreso,2026-02-05,Matrícula
+A00538,ingreso,2026-04-29,Ingreso tardío
+A00539,ingreso,2026-02-05,Matrícula
+A00540,ingreso,2026-02-05,Matrícula
+A00541,ingreso,2026-02-05,Matrícula
+A00542,ingreso,2026-02-05,Matrícula
+A00543,ingreso,2026-02-05,Matrícula
+A00544,ingreso,2026-02-05,Matrícula
+A00545,ingreso,2026-02-05,Matrícula
+A00546,ingreso,2026-02-05,Matrícula
+A00547,ingreso,2026-02-05,Matrícula
+A00548,ingreso,2026-02-05,Matrícula
+A00549,ingreso,2026-02-05,Matrícula
+A00550,ingreso,2026-02-05,Matrícula
+A00551,ingreso,2026-02-05,Matrícula
+A00552,ingreso,2026-02-05,Matrícula
+A00553,ingreso,2026-02-05,Matrícula
+A00554,ingreso,2026-02-05,Matrícula
+A00555,ingreso,2026-02-05,Matrícula
+A00556,ingreso,2026-02-05,Matrícula

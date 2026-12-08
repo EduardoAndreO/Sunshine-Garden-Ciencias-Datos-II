@@ -1,0 +1,72 @@
+{
+ "modelo_desplegado": "Regresión Logística",
+ "pr_auc_validacion_2025": {
+  "Regresión Logística": 0.5432,
+  "Random Forest": 0.545,
+  "Gradient Boosting": 0.5312
+ },
+ "mejores_parametros": {
+  "Regresión Logística": {
+   "C": 0.05
+  },
+  "Random Forest": {
+   "max_depth": 10,
+   "min_samples_leaf": 5
+  },
+  "Gradient Boosting": {
+   "learning_rate": 0.03,
+   "max_depth": 3,
+   "max_iter": 200
+  }
+ },
+ "umbrales_f1": {
+  "Regresión Logística": 0.39,
+  "Random Forest": 0.39,
+  "Gradient Boosting": 0.43
+ },
+ "umbrales_f2": {
+  "Regresión Logística": 0.26,
+  "Random Forest": 0.23,
+  "Gradient Boosting": 0.2
+ },
+ "umbrales_rojo": {
+  "Regresión Logística": 0.64,
+  "Random Forest": 0.59,
+  "Gradient Boosting": 0.59
+ },
+ "operacion_2026": {
+  "lista_regla_%": 36.2,
+  "regla_vp": 293,
+  "modelo_vp_misma_lista": 321,
+  "regla_precision_%": 53.2,
+  "modelo_precision_misma_lista_%": 58.2,
+  "casos_nuevos_total": 281,
+  "casos_nuevos_detectados_modelo": 95,
+  "amarillo_umbral": 0.39,
+  "amarillo_marcados_%": 59.2,
+  "amarillo_precision_%": 50.9,
+  "amarillo_recall_%": 80.0,
+  "rojo_umbral": 0.64,
+  "rojo_marcados_%": 25.2,
+  "rojo_precision_%": 67.4,
+  "rojo_recall_%": 45.1
+ },
+ "silueta": {
+  "2": 0.42,
+  "3": 0.188,
+  "4": 0.183,
+  "5": 0.184,
+  "6": 0.193
+ },
+ "k": 3,
+ "semaforo_nov_2026": {
+  "Rojo": 68,
+  "Amarillo": 56,
+  "Verde": 49
+ },
+ "prevalencia": {
+  "2024": 32.1,
+  "2025": 25.1,
+  "2026": 37.7
+ }
+}

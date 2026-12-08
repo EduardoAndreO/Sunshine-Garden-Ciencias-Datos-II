@@ -1,0 +1,557 @@
+encargado_id,alumno_id,parentesco,nivel_educativo,ocupacion,num_hermanos,distancia_km,medio_transporte,tiene_telefono,usa_portal
+E00001,A00001,Madre,Primaria completa,Empleo informal,1,1.51,Vehículo propio,True,True
+E00002,A00002,Madre,Primaria completa,Empleo formal,2,2.08,A pie,True,True
+E00003,A00003,Madre,Primaria incompleta,Hogar,3,2.57,A pie,False,False
+E00004,A00004,Otro,Primaria completa,Empleo formal,4,0.52,A pie,True,False
+E00005,A00005,Madre,Primaria completa,Hogar,1,1.41,moto/taxi ,True,True
+E00006,A00006,Padre,Universitaria,Empleo informal,3,1.06,Bus,True,True
+E00007,A00007,Padre,Primaria completa,Empleo informal,1,1.0,A pie,True,False
+E00008,A00008,Padre,Secundaria,Empleo informal,0,0.21,A pie,True,False
+E00009,A00009,Madre,Primaria completa,Hogar,4,0.76,A pie,True,False
+E00010,A00010,Padre,Primaria completa,Empleo informal,1,1.27,Bus,True,True
+E00011,A00011,Madre,Primaria incompleta,Hogar,0,2.08,Bus,True,True
+E00012,A00012,Madre,Secundaria,Hogar,1,1.25,A pie,True,True
+E00013,A00013,Tía/Tío,Secundaria,Hogar,2,1.43,A pie,True,False
+E00014,A00014,Madre,Secundaria,Hogar,0,0.76,A pie,True,False
+E00015,A00015,Madre,Universitaria,Empleo formal,1,1.46,Bus,True,False
+E00016,A00016,Madre,Universitaria,Hogar,1,0.42,A PIE,False,False
+E00017,A00017,Padre,Universitaria,Hogar,1,1.8,A pie,False,False
+E00018,A00018,Madre,Primaria completa,Empleo formal,1,0.7,A pie,False,False
+E00019,A00019,Madre,Primaria completa,Empleo formal,0,0.27,A pie,True,True
+E00020,A00020,Madre,Primaria completa,Empleo informal,3,1.02,Moto/Taxi,True,False
+E00021,A00021,Madre,Primaria incompleta,Empleo formal,1,2.47,A pie,True,True
+E00022,A00022,Madre,Universitaria,Empleo formal,2,1.47,Moto/Taxi,True,False
+E00023,A00023,Madre,Primaria completa,Empleo informal,1,999.0,Bus,True,True
+E00024,A00024,Madre,Universitaria,Hogar,1,1.89,Bus,True,True
+E00025,A00025,Abuela,Primaria incompleta,Empleo informal,2,0.55,A pie,True,False
+E00026,A00026,Madre,Primaria completa,Empleo informal,4,0.37,A pie,True,False
+E00027,A00027,Otro,Primaria completa,Desempleado,1,0.42,A PIE,True,True
+E00028,A00028,Abuela,Secundaria,Empleo informal,4,1.34,Bus,True,False
+E00029,A00029,Madre,Universitaria,Desempleado,1,3.34,Moto/Taxi,True,False
+E00030,A00030,Madre,Primaria completa,Empleo formal,1,0.73,A pie,True,True
+E00031,A00031,Madre,,Empleo informal,0,0.36,A pie,True,False
+E00032,A00032,Madre,Primaria completa,Empleo formal,1,1.58,Bus,True,False
+E00033,A00033,Abuela,Secundaria,Empleo formal,2,1.16,A pie,True,True
+E00034,A00034,Padre,Secundaria,Hogar,1,0.59,A pie,True,True
+E00035,A00035,Madre,Secundaria,Empleo formal,1,1.83,Bus,True,True
+E00036,A00036,Padre,Primaria completa,Hogar,2,0.07,A pie,True,True
+E00037,A00037,Madre,Universitaria,Empleo formal,2,4.84,bus ,True,True
+E00038,A00038,Abuela,Secundaria,Hogar,2,1.82,A pie,True,False
+E00039,A00039,Padre,Universitaria,Empleo informal,1,0.89,Bus,True,True
+E00040,A00040,Madre,Secundaria,Empleo informal,0,1.11,A pie,True,True
+E00041,A00041,Abuela,,Hogar,1,0.54,a pie ,True,True
+E00042,A00042,Madre,Primaria incompleta,Desempleado,0,1.85,Vehículo propio,False,False
+E00043,A00043,Madre,Primaria completa,Hogar,1,1.14,Vehículo propio,True,False
+E00044,A00044,Madre,,Empleo informal,0,1.56,Moto/Taxi,False,False
+E00045,A00045,Otro,Primaria completa,Empleo informal,4,2.52,Bus,True,True
+E00046,A00046,Abuela,Secundaria,Desempleado,1,0.35,A pie,False,False
+E00047,A00047,Abuela,Primaria incompleta,Hogar,1,1.73,Vehículo propio,True,False
+E00048,A00048,Madre,Universitaria,Hogar,3,,A pie,True,False
+E00049,A00049,Abuela,Primaria completa,Empleo informal,0,0.84,Vehículo propio,False,False
+E00050,A00050,Madre,Primaria incompleta,Empleo formal,2,1.25,MOTO/TAXI,True,True
+E00051,A00051,Tía/Tío,Primaria incompleta,Hogar,0,0.88,Moto/Taxi,True,False
+E00052,A00052,Padre,Secundaria,Empleo formal,1,1.5,Bus,True,True
+E00053,A00053,Abuela,Primaria incompleta,Hogar,4,0.88,moto/taxi ,True,True
+E00054,A00054,Madre,Primaria completa,Empleo informal,0,0.55,A pie,True,False
+E00055,A00055,Madre,Primaria completa,Empleo informal,2,0.18,A PIE,True,True
+E00056,A00056,Madre,Secundaria,Empleo formal,1,0.3,Moto/Taxi,True,False
+E00057,A00057,Abuela,Secundaria,Empleo informal,4,2.58,A pie,True,True
+E00058,A00058,Abuela,Secundaria,Hogar,1,0.08,Moto/Taxi,True,True
+E00059,A00059,Madre,Primaria completa,Empleo informal,0,1.02,Vehículo propio,True,False
+E00060,A00060,Madre,Primaria completa,Empleo formal,0,0.08,A pie,True,True
+E00061,A00061,Madre,Primaria completa,Empleo formal,2,1.94,Bus,True,True
+E00062,A00062,Abuela,Universitaria,Desempleado,1,1.0,Bus,True,True
+E00063,A00063,Tía/Tío,Primaria completa,Empleo informal,2,1.14,A pie,True,False
+E00064,A00064,Madre,Secundaria,Empleo formal,1,0.31,A pie,True,True
+E00065,A00065,Madre,Universitaria,Empleo informal,2,0.9,Bus,True,True
+E00066,A00066,Madre,,Empleo formal,1,3.87,Bus,True,False
+E00067,A00067,Madre,Primaria completa,Hogar,4,0.71,A pie,True,False
+E00068,A00068,Tía/Tío,Primaria completa,Empleo formal,1,0.61,A pie,True,False
+E00069,A00069,Padre,Primaria incompleta,Hogar,1,0.98,Vehículo propio,True,True
+E00070,A00070,Madre,Secundaria,Empleo informal,2,0.61,A pie,False,False
+E00071,A00071,Abuela,Secundaria,Empleo informal,2,0.75,A pie,True,False
+E00072,A00072,Tía/Tío,Primaria incompleta,Empleo formal,1,1.81,A pie,False,False
+E00073,A00073,Abuela,Secundaria,Empleo formal,3,1.45,Moto/Taxi,True,False
+E00074,A00074,Madre,Secundaria,Empleo informal,0,,A pie,True,True
+E00075,A00075,Padre,Universitaria,Empleo informal,1,0.29,A pie,True,False
+E00076,A00076,Madre,Secundaria,Empleo informal,0,0.92,A pie,True,False
+E00077,A00077,Madre,Primaria completa,Hogar,2,0.97,Moto/Taxi,True,False
+E00078,A00078,Madre,Primaria completa,Empleo formal,4,0.67,A pie,True,True
+E00079,A00079,Madre,Primaria completa,Hogar,0,2.49,A pie,True,False
+E00080,A00080,Madre,Universitaria,Empleo informal,0,1.51,Moto/Taxi,True,True
+E00081,A00081,Padre,Secundaria,Hogar,1,0.79,a pie ,True,True
+E00082,A00082,Madre,Primaria completa,Empleo informal,2,2.2,Moto/Taxi,True,False
+E00083,A00083,Madre,Primaria completa,Empleo informal,0,1.96,Moto/Taxi,True,True
+E00084,A00084,Abuela,Secundaria,Empleo formal,0,1.21,Bus,True,True
+E00085,A00085,Madre,Primaria completa,Empleo formal,1,1.15,Bus,True,True
+E00086,A00086,Madre,Universitaria,Empleo informal,2,0.71,A pie,True,True
+E00087,A00087,Padre,Primaria completa,Empleo informal,2,0.26,A pie,True,False
+E00088,A00088,Madre,Primaria incompleta,Empleo informal,2,1.13,Bus,True,True
+E00089,A00089,Abuela,,Empleo informal,1,1.03,A pie,True,False
+E00090,A00090,Madre,Primaria incompleta,Hogar,2,2.18,A pie,True,False
+E00091,A00091,Madre,Primaria completa,Empleo informal,0,2.72,Vehículo propio,True,False
+E00092,A00092,Padre,Universitaria,Hogar,1,2.1,Bus,False,False
+E00093,A00093,Abuela,Secundaria,Empleo formal,4,3.8,Moto/Taxi,True,False
+E00094,A00094,Madre,Secundaria,Empleo formal,0,2.68,BUS,True,False
+E00095,A00095,Madre,Secundaria,Empleo formal,1,2.63,BUS,True,False
+E00096,A00096,Madre,Secundaria,Hogar,1,3.2,Bus,True,True
+E00097,A00097,Madre,Primaria incompleta,Empleo informal,1,1.26,Moto/Taxi,True,False
+E00098,A00098,Otro,Secundaria,Empleo formal,2,1.22,Bus,True,False
+E00099,A00099,Madre,Secundaria,Empleo informal,0,1.71,A pie,True,False
+E00100,A00100,Madre,Secundaria,Desempleado,2,1.27,Vehículo propio,True,True
+E00101,A00101,Madre,Primaria completa,Hogar,0,1.48,A pie,True,False
+E00102,A00102,Madre,Secundaria,Empleo informal,2,0.47,A pie,True,True
+E00103,A00103,Madre,Secundaria,Empleo formal,0,1.54,A pie,True,False
+E00104,A00104,Madre,Primaria incompleta,Hogar,1,2.2,a pie ,True,False
+E00105,A00105,Padre,Universitaria,Empleo formal,1,3.45,Bus,True,True
+E00106,A00106,Madre,Primaria completa,Empleo formal,2,1.33,Bus,True,True
+E00107,A00107,Madre,Secundaria,Empleo formal,0,3.04,Bus,True,False
+E00108,A00108,Madre,Primaria completa,Hogar,2,1.78,Vehículo propio,True,False
+E00109,A00109,Padre,Primaria completa,Hogar,1,1.88,Bus,True,True
+E00110,A00110,Madre,Secundaria,Hogar,3,1.17,A pie,True,False
+E00111,A00111,Padre,Primaria completa,Empleo formal,1,0.68,A pie,True,False
+E00112,A00112,Madre,Primaria incompleta,Hogar,4,0.95,BUS,False,False
+E00113,A00113,Madre,Secundaria,Empleo formal,0,3.06,Vehículo propio,True,False
+E00114,A00114,Madre,Universitaria,Empleo informal,3,1.85,A pie,True,False
+E00115,A00115,Madre,Primaria completa,Empleo formal,1,1.3,Vehículo propio,True,False
+E00116,A00116,Madre,,Empleo formal,3,1.54,Bus,True,True
+E00117,A00117,Madre,,Empleo informal,0,0.69,A pie,True,True
+E00118,A00118,Madre,Primaria completa,Empleo informal,1,1.66,Bus,False,False
+E00119,A00119,Madre,Primaria incompleta,Desempleado,0,0.44,A pie,True,True
+E00120,A00120,Padre,Secundaria,Hogar,2,2.45,A pie,True,False
+E00121,A00121,Abuela,Primaria completa,Empleo formal,3,3.88,Bus,True,False
+E00122,A00122,Madre,Primaria completa,Hogar,2,1.96,A PIE,True,True
+E00123,A00123,Padre,Secundaria,Hogar,1,1.61,Vehículo propio,True,True
+E00124,A00124,Madre,Universitaria,Hogar,1,1.3,Moto/Taxi,True,True
+E00125,A00125,Madre,Secundaria,Empleo formal,3,0.66,A pie,True,True
+E00126,A00126,Tía/Tío,Primaria completa,Hogar,1,0.32,A PIE,True,False
+E00127,A00127,Abuela,Primaria incompleta,Desempleado,1,5.35,A pie,True,False
+E00128,A00128,Madre,Secundaria,Empleo formal,1,4.28,Bus,True,True
+E00129,A00129,Madre,Secundaria,Hogar,2,0.97,Moto/Taxi,True,True
+E00130,A00130,Abuela,Secundaria,Hogar,0,0.63,A pie,True,False
+E00131,A00131,Madre,Primaria completa,Hogar,1,4.37,Moto/Taxi,True,False
+E00132,A00132,Padre,Secundaria,Empleo formal,1,2.5,A pie,True,True
+E00133,A00133,Otro,Primaria completa,Empleo informal,2,-1.0,A pie,True,True
+E00134,A00134,Padre,Secundaria,Empleo formal,2,5.08,Vehículo propio,True,True
+E00135,A00135,Padre,Primaria incompleta,Empleo informal,3,8.7,Bus,True,True
+E00136,A00136,Padre,Primaria completa,Desempleado,3,,Moto/Taxi,True,False
+E00137,A00137,Madre,Primaria completa,Empleo formal,1,1.07,Moto/Taxi,True,True
+E00138,A00138,Abuela,Primaria completa,Empleo informal,0,6.95,BUS,True,True
+E00139,A00139,Madre,Secundaria,Hogar,2,1.85,Bus,True,False
+E00140,A00140,Madre,Primaria incompleta,Empleo informal,1,,Bus,True,True
+E00141,A00141,Madre,Universitaria,Desempleado,0,4.55,Bus,True,False
+E00142,A00142,Padre,Secundaria,Desempleado,2,3.0,Vehículo propio,True,False
+E00143,A00143,Tía/Tío,Primaria completa,Empleo informal,0,6.57,Bus,True,True
+E00144,A00144,Padre,Universitaria,Empleo informal,2,5.9,Bus,True,True
+E00145,A00145,Madre,Secundaria,Empleo formal,3,8.53,Vehículo propio,True,False
+E00146,A00146,Padre,Secundaria,Hogar,1,1.12,A pie,True,True
+E00147,A00147,Madre,Secundaria,Empleo formal,2,1.87,Bus,True,False
+E00148,A00148,Madre,Primaria incompleta,Empleo formal,3,2.08,Moto/Taxi,True,False
+E00149,A00149,Madre,Primaria incompleta,Hogar,1,1.41,BUS,True,False
+E00150,A00150,Madre,Secundaria,Empleo informal,2,,bus ,True,True
+E00151,A00151,Otro,Primaria completa,Desempleado,3,6.09,A pie,False,False
+E00152,A00152,Madre,Primaria completa,Hogar,3,2.51,A pie,True,True
+E00153,A00153,Madre,Secundaria,Empleo informal,1,2.44,Moto/Taxi,True,False
+E00154,A00154,Madre,Primaria completa,Empleo informal,0,3.95,A pie,False,False
+E00155,A00155,Padre,Secundaria,Empleo informal,3,1.78,Moto/Taxi,True,False
+E00156,A00156,Padre,Secundaria,Empleo formal,3,3.67,A pie,True,False
+E00157,A00157,Tía/Tío,Secundaria,Hogar,4,6.3,Bus,True,True
+E00158,A00158,Padre,Universitaria,Empleo informal,1,6.04,Bus,True,True
+E00159,A00159,Madre,Universitaria,Empleo informal,0,5.84,Bus,True,True
+E00160,A00160,Madre,Primaria completa,Empleo informal,2,8.45,Moto/Taxi,True,True
+E00161,A00161,Tía/Tío,Secundaria,Empleo informal,0,3.58,Moto/Taxi,True,True
+E00162,A00162,Madre,Primaria completa,Hogar,2,3.69,Bus,True,False
+E00163,A00163,Madre,Universitaria,Empleo formal,0,2.76,A pie,True,True
+E00164,A00164,Madre,Primaria completa,Hogar,1,1.14,A pie,False,False
+E00165,A00165,Madre,Secundaria,Hogar,0,1.16,Vehículo propio,True,False
+E00166,A00166,Abuela,Secundaria,Empleo informal,2,8.61,Vehículo propio,True,True
+E00167,A00167,Padre,Universitaria,Empleo formal,0,1.33,A pie,True,False
+E00168,A00168,Tía/Tío,Secundaria,Empleo formal,1,1.98,Vehículo propio,True,True
+E00169,A00169,Padre,Secundaria,Hogar,2,1.69,Bus,True,True
+E00170,A00170,Padre,Primaria completa,Empleo informal,1,4.06,Moto/Taxi,True,False
+E00171,A00171,Madre,Primaria incompleta,Hogar,1,1.84,BUS,True,False
+E00172,A00172,Tía/Tío,Secundaria,Empleo informal,2,2.21,A pie,True,True
+E00173,A00173,Padre,Secundaria,Empleo formal,3,2.58,Moto/Taxi,True,False
+E00174,A00174,Madre,Secundaria,Empleo informal,0,4.43,Bus,True,True
+E00175,A00175,Madre,Primaria incompleta,Hogar,4,3.06,Bus,True,False
+E00176,A00176,Abuela,Primaria completa,Empleo formal,1,3.4,MOTO/TAXI,True,True
+E00177,A00177,Madre,Universitaria,Empleo informal,3,1.05,Bus,True,True
+E00178,A00178,Madre,Primaria incompleta,Empleo informal,2,4.18,A pie,True,True
+E00179,A00179,Madre,Primaria completa,Hogar,1,,MOTO/TAXI,True,False
+E00180,A00180,Abuela,Primaria incompleta,Hogar,1,1.31,Bus,True,True
+E00181,A00181,Madre,Secundaria,Empleo informal,0,6.06,Bus,True,False
+E00182,A00182,Padre,Primaria incompleta,Hogar,1,1.35,bus ,True,True
+E00183,A00183,Madre,Primaria incompleta,Empleo formal,2,7.42,Bus,True,True
+E00184,A00184,Madre,Secundaria,Empleo formal,2,1.51,Bus,True,True
+E00185,A00185,Madre,Universitaria,Empleo formal,2,0.7,Moto/Taxi,True,False
+E00186,A00186,Madre,Primaria completa,Empleo formal,2,1.59,Moto/Taxi,True,False
+E00187,A00187,Abuela,Secundaria,Hogar,1,0.39,A pie,True,True
+E00188,A00188,Abuela,Secundaria,Hogar,2,0.88,Vehículo propio,True,False
+E00189,A00189,Madre,Secundaria,Desempleado,2,2.55,A pie,True,True
+E00190,A00190,Abuela,Primaria completa,Desempleado,2,0.13,A pie,True,True
+E00191,A00191,Madre,Primaria completa,Empleo informal,2,0.2,A pie,True,False
+E00192,A00192,Abuela,Primaria incompleta,Empleo formal,0,1.81,Bus,True,False
+E00193,A00193,Madre,Secundaria,Hogar,2,1.72,A pie,True,False
+E00194,A00194,Madre,,Empleo formal,2,0.63,Moto/Taxi,True,True
+E00195,A00195,Padre,Primaria completa,Hogar,0,0.86,Moto/Taxi,True,True
+E00196,A00196,Madre,Secundaria,Empleo informal,0,0.65,A pie,True,False
+E00197,A00197,Tía/Tío,Primaria incompleta,Hogar,0,1.53,Vehículo propio,True,False
+E00198,A00198,Madre,Secundaria,Empleo formal,0,0.42,A pie,True,True
+E00199,A00199,Abuela,Secundaria,Hogar,1,0.29,A pie,True,False
+E00200,A00200,Madre,Universitaria,Empleo informal,3,0.8,Vehículo propio,True,True
+E00201,A00201,Madre,Secundaria,Hogar,0,0.32,Moto/Taxi,True,False
+E00202,A00202,Madre,Primaria completa,Empleo formal,1,1.26,A pie,True,True
+E00203,A00203,Abuela,Primaria incompleta,Empleo informal,1,1.3,Bus,True,True
+E00204,A00204,Madre,Primaria completa,Empleo informal,2,0.53,A pie,True,False
+E00205,A00205,Madre,Secundaria,Hogar,1,1.9,Moto/Taxi,False,False
+E00206,A00206,Madre,Primaria incompleta,Hogar,3,1.36,Bus,True,False
+E00207,A00207,Madre,Primaria completa,Empleo informal,1,4.87,Bus,True,True
+E00208,A00208,Madre,Universitaria,Empleo informal,2,3.08,Bus,False,False
+E00209,A00209,Madre,Primaria incompleta,Empleo formal,2,4.07,Moto/Taxi,True,True
+E00210,A00210,Madre,Primaria incompleta,Hogar,1,0.76,A pie,True,False
+E00211,A00211,Madre,,Empleo formal,2,1.73,Bus,True,True
+E00212,A00212,Madre,Universitaria,Empleo informal,1,0.77,Moto/Taxi,True,False
+E00213,A00213,Madre,Secundaria,Empleo informal,2,0.71,Moto/Taxi,True,True
+E00214,A00214,Madre,Universitaria,Empleo formal,1,0.92,A pie,True,True
+E00215,A00215,Madre,Secundaria,Empleo formal,0,1.13,Bus,True,True
+E00216,A00216,Madre,Secundaria,Empleo formal,2,2.0,A pie,True,True
+E00217,A00217,Madre,Universitaria,Desempleado,2,0.19,A pie,True,False
+E00218,A00218,Abuela,Primaria completa,Empleo informal,1,0.34,Moto/Taxi,True,True
+E00219,A00219,Abuela,Primaria completa,Hogar,1,0.34,A pie,True,True
+E00220,A00220,Madre,Primaria incompleta,Desempleado,2,1.71,Moto/Taxi,True,False
+E00221,A00221,Madre,Universitaria,Empleo formal,1,1.58,Moto/Taxi,True,False
+E00222,A00222,Padre,Primaria incompleta,Empleo informal,3,2.2,Bus,True,True
+E00223,A00223,Padre,Secundaria,Empleo formal,2,0.74,A pie,True,False
+E00224,A00224,Madre,Primaria incompleta,Empleo formal,1,1.6,A pie,True,False
+E00225,A00225,Madre,Secundaria,Empleo formal,1,2.48,Bus,True,True
+E00226,A00226,Madre,Secundaria,Empleo formal,1,0.11,A pie,True,False
+E00227,A00227,Madre,Secundaria,Empleo informal,0,0.81,Bus,True,True
+E00228,A00228,Madre,Primaria incompleta,Desempleado,2,-1.0,Vehículo propio,True,False
+E00229,A00229,Madre,Primaria completa,Empleo informal,2,2.38,A PIE,True,True
+E00230,A00230,Otro,Primaria completa,Desempleado,0,2.16,Bus,True,True
+E00231,A00231,Madre,Universitaria,Empleo informal,0,0.97,Moto/Taxi,True,True
+E00232,A00232,Madre,Primaria incompleta,Empleo informal,2,1.73,Bus,True,True
+E00233,A00233,Padre,Secundaria,Hogar,1,0.69,A pie,True,True
+E00234,A00234,Abuela,Universitaria,Desempleado,1,0.65,A pie,True,True
+E00235,A00235,Madre,Primaria completa,Empleo formal,1,0.2,A pie,True,False
+E00236,A00236,Madre,Primaria completa,Empleo informal,0,1.38,Vehículo propio,True,True
+E00237,A00237,Madre,Secundaria,Hogar,3,0.47,A pie,True,True
+E00238,A00238,Madre,Secundaria,Empleo informal,1,0.93,A pie,True,True
+E00239,A00239,Madre,Secundaria,Hogar,0,2.56,A pie,False,False
+E00240,A00240,Abuela,Primaria completa,Empleo informal,1,0.59,A pie,True,True
+E00241,A00241,Padre,Primaria incompleta,Empleo formal,1,0.81,A pie,False,False
+E00242,A00242,Abuela,Secundaria,Empleo informal,3,0.61,A pie,True,True
+E00243,A00243,Tía/Tío,Universitaria,Empleo formal,1,0.43,A pie,True,True
+E00244,A00244,Padre,Secundaria,Empleo informal,2,1.73,Vehículo propio,True,False
+E00245,A00245,Madre,Secundaria,Empleo informal,3,0.67,A pie,True,False
+E00246,A00246,Abuela,Secundaria,Hogar,0,0.89,Vehículo propio,True,False
+E00247,A00247,Madre,Secundaria,Hogar,3,1.06,A PIE,True,False
+E00248,A00248,Abuela,Secundaria,Hogar,1,1.05,Bus,True,True
+E00249,A00249,Tía/Tío,Primaria incompleta,Hogar,1,1.74,Bus,True,True
+E00250,A00250,Madre,Primaria completa,Empleo informal,1,1.48,Moto/Taxi,True,False
+E00251,A00251,Abuela,Universitaria,Empleo informal,1,0.53,A pie,True,False
+E00252,A00252,Madre,Universitaria,Empleo formal,1,0.94,Moto/Taxi,True,False
+E00253,A00253,Madre,Primaria completa,Empleo formal,2,1.92,Moto/Taxi,True,True
+E00254,A00254,Padre,Secundaria,Empleo formal,1,0.86,Bus,True,False
+E00255,A00255,Otro,Secundaria,Empleo informal,3,2.07,Vehículo propio,True,False
+E00256,A00256,Abuela,Primaria completa,Empleo informal,1,1.05,A pie,True,True
+E00257,A00257,Madre,,Empleo formal,1,2.32,A pie,True,False
+E00258,A00258,Madre,Secundaria,Empleo formal,0,2.57,Bus,True,False
+E00259,A00259,Abuela,Primaria completa,Empleo formal,0,0.54,a pie ,True,False
+E00260,A00260,Abuela,Primaria completa,Desempleado,1,1.15,Bus,True,True
+E00261,A00261,Madre,Secundaria,Empleo formal,2,1.42,Moto/Taxi,True,False
+E00262,A00262,Madre,Primaria incompleta,Empleo informal,2,0.56,a pie ,False,False
+E00263,A00263,Madre,Primaria completa,Empleo formal,2,1.06,A pie,True,True
+E00264,A00264,Madre,Primaria completa,Empleo formal,1,1.31,Vehículo propio,False,False
+E00265,A00265,Madre,Primaria completa,Empleo formal,2,1.27,Bus,True,False
+E00266,A00266,Madre,Secundaria,Empleo informal,3,1.55,A pie,True,True
+E00267,A00267,Madre,,Hogar,3,0.27,A pie,True,False
+E00268,A00268,Tía/Tío,Primaria incompleta,Empleo formal,3,0.41,A PIE,True,False
+E00269,A00269,Abuela,Primaria completa,Empleo informal,2,2.65,Bus,True,False
+E00270,A00270,Padre,Universitaria,Hogar,1,0.57,A pie,True,False
+E00271,A00271,Madre,Universitaria,Empleo formal,4,,A pie,True,True
+E00272,A00272,Madre,Universitaria,Empleo formal,2,0.24,A PIE,True,True
+E00273,A00273,Padre,Secundaria,Empleo formal,3,0.5,A pie,True,False
+E00274,A00274,Padre,Secundaria,Empleo formal,3,2.04,Bus,True,True
+E00275,A00275,Padre,Primaria completa,Empleo formal,0,1.1,Moto/Taxi,True,True
+E00276,A00276,Abuela,Primaria incompleta,Hogar,2,1.18,A pie,True,False
+E00277,A00277,Padre,Primaria completa,Empleo formal,4,0.92,Bus,True,True
+E00278,A00278,Madre,Primaria completa,Empleo informal,0,2.4,Bus,True,True
+E00279,A00279,Madre,Secundaria,Empleo informal,1,1.7,Bus,True,True
+E00280,A00280,Madre,Universitaria,Empleo formal,3,0.9,A pie,True,True
+E00281,A00281,Madre,Primaria incompleta,Empleo formal,0,0.36,A pie,True,True
+E00282,A00282,Madre,Primaria completa,Desempleado,0,2.01,Vehículo propio,True,True
+E00283,A00283,Madre,Primaria completa,Desempleado,1,0.94,A pie,False,False
+E00284,A00284,Madre,Secundaria,Empleo formal,1,1.12,A pie,True,False
+E00285,A00285,Padre,Primaria completa,Hogar,2,0.84,A pie,True,True
+E00286,A00286,Madre,Primaria completa,Hogar,4,2.11,A pie,True,True
+E00287,A00287,Otro,Primaria incompleta,Empleo formal,2,3.12,moto/taxi ,True,True
+E00288,A00288,Madre,Primaria completa,Empleo formal,1,1.44,Bus,True,False
+E00289,A00289,Padre,Universitaria,Empleo informal,0,999.0,Bus,True,True
+E00290,A00290,Abuela,Primaria incompleta,Hogar,2,1.6,A pie,True,True
+E00291,A00291,Padre,Primaria completa,Hogar,1,3.7,Bus,True,False
+E00292,A00292,Madre,Universitaria,Empleo formal,3,2.13,A pie,True,False
+E00293,A00293,Padre,Primaria completa,Empleo informal,3,1.31,A pie,True,True
+E00294,A00294,Madre,Primaria incompleta,Empleo informal,0,2.69,Bus,True,False
+E00295,A00295,Madre,Secundaria,Empleo formal,1,1.26,Bus,True,True
+E00296,A00296,Madre,Secundaria,Empleo informal,1,3.2,Bus,True,False
+E00297,A00297,Madre,Secundaria,Empleo informal,3,1.79,Moto/Taxi,True,True
+E00298,A00298,Madre,Primaria incompleta,Empleo informal,3,1.17,A pie,True,False
+E00299,A00299,Madre,Secundaria,Hogar,0,2.6,A pie,True,True
+E00300,A00300,Madre,Secundaria,Hogar,1,1.44,Moto/Taxi,True,False
+E00301,A00301,Madre,,Empleo informal,4,0.72,A pie,True,True
+E00302,A00302,Tía/Tío,,Hogar,1,1.83,Moto/Taxi,True,False
+E00303,A00303,Otro,Primaria incompleta,Empleo formal,0,2.14,Bus,True,True
+E00304,A00304,Madre,Primaria completa,Hogar,3,3.61,Bus,True,True
+E00305,A00305,Madre,Universitaria,Empleo informal,0,1.48,Bus,True,False
+E00306,A00306,Madre,Secundaria,Hogar,0,1.8,Bus,True,False
+E00307,A00307,Madre,Secundaria,Empleo informal,3,1.45,BUS,True,True
+E00308,A00308,Madre,Secundaria,Hogar,1,1.98,A pie,True,True
+E00309,A00309,Madre,Secundaria,Desempleado,1,0.64,A pie,True,True
+E00310,A00310,Tía/Tío,Secundaria,Empleo formal,0,1.46,Bus,True,True
+E00311,A00311,Tía/Tío,Universitaria,Empleo informal,1,1.71,Moto/Taxi,False,False
+E00312,A00312,Madre,Secundaria,Empleo informal,1,1.4,bus ,True,False
+E00313,A00313,Abuela,Primaria incompleta,Empleo formal,2,5.13,vehículo propio ,True,False
+E00314,A00314,Padre,Secundaria,Hogar,1,0.71,A pie,True,False
+E00315,A00315,Madre,Primaria incompleta,Empleo informal,1,5.36,Moto/Taxi,True,True
+E00316,A00316,Madre,Secundaria,Empleo informal,3,7.57,Moto/Taxi,True,False
+E00317,A00317,Madre,Primaria incompleta,Empleo informal,2,1.33,Bus,True,True
+E00318,A00318,Madre,Secundaria,Hogar,1,1.66,Bus,True,True
+E00319,A00319,Madre,Primaria completa,Desempleado,0,1.87,Bus,False,False
+E00320,A00320,Madre,Primaria completa,Empleo informal,1,-1.0,A pie,True,False
+E00321,A00321,Abuela,,Empleo formal,0,6.46,Vehículo propio,True,False
+E00322,A00322,Madre,,Empleo informal,2,1.29,Bus,True,False
+E00323,A00323,Abuela,Primaria completa,Desempleado,2,1.31,A pie,True,False
+E00324,A00324,Madre,Secundaria,Hogar,3,2.1,Bus,True,False
+E00325,A00325,Tía/Tío,Secundaria,Empleo informal,1,0.35,A pie,True,True
+E00326,A00326,Madre,Secundaria,Empleo formal,0,3.13,Moto/Taxi,True,True
+E00327,A00327,Madre,Universitaria,Hogar,1,1.27,Moto/Taxi,True,False
+E00328,A00328,Tía/Tío,Secundaria,Desempleado,2,3.16,Bus,True,True
+E00329,A00329,Madre,Primaria incompleta,Hogar,1,1.05,Bus,True,True
+E00330,A00330,Madre,,Hogar,0,0.85,Bus,True,False
+E00331,A00331,Padre,Primaria completa,Empleo informal,2,0.42,A pie,True,True
+E00332,A00332,Madre,Primaria incompleta,Hogar,0,3.71,Moto/Taxi,True,False
+E00333,A00333,Madre,Secundaria,Desempleado,1,1.64,A pie,True,False
+E00334,A00334,Padre,Universitaria,Empleo informal,1,2.43,Bus,True,True
+E00335,A00335,Madre,,Empleo informal,3,6.36,bus ,True,True
+E00336,A00336,Tía/Tío,Primaria completa,Hogar,1,1.94,Moto/Taxi,True,False
+E00337,A00337,Madre,Universitaria,Hogar,1,3.39,Vehículo propio,True,False
+E00338,A00338,Madre,Universitaria,Empleo formal,1,3.69,Bus,True,True
+E00339,A00339,Madre,Primaria completa,Empleo informal,1,0.44,A pie,True,True
+E00340,A00340,Madre,Primaria completa,Hogar,3,0.77,A PIE,True,True
+E00341,A00341,Madre,Primaria completa,Empleo informal,1,2.35,A pie,True,True
+E00342,A00342,Abuela,Secundaria,Hogar,1,2.88,Moto/Taxi,True,False
+E00343,A00343,Padre,Universitaria,Empleo informal,2,1.25,Vehículo propio,True,True
+E00344,A00344,Madre,,Empleo formal,2,,Bus,True,True
+E00345,A00345,Padre,Universitaria,Empleo formal,1,2.47,A pie,True,False
+E00346,A00346,Padre,Primaria completa,Empleo formal,2,1.47,A pie,True,True
+E00347,A00347,Madre,Primaria completa,Empleo informal,4,2.28,Bus,True,True
+E00348,A00348,Madre,Primaria completa,Empleo formal,1,0.5,A pie,True,True
+E00349,A00349,Tía/Tío,Universitaria,Empleo formal,4,1.7,BUS,True,True
+E00350,A00350,Padre,Primaria completa,Empleo informal,1,1.84,Moto/Taxi,True,False
+E00351,A00351,Madre,,Empleo formal,0,4.39,bus ,True,False
+E00352,A00352,Tía/Tío,Primaria completa,Empleo formal,3,2.32,A pie,True,True
+E00353,A00353,Madre,Secundaria,Desempleado,1,4.74,Bus,True,False
+E00354,A00354,Abuela,Secundaria,Empleo formal,1,,Bus,True,False
+E00355,A00355,Madre,Primaria completa,Empleo formal,0,5.43,Bus,False,False
+E00356,A00356,Padre,Secundaria,Empleo informal,3,4.15,Vehículo propio,True,True
+E00357,A00357,Madre,Primaria completa,Hogar,0,2.98,Moto/Taxi,True,True
+E00358,A00358,Madre,Primaria incompleta,Empleo informal,4,2.9,a pie ,True,True
+E00359,A00359,Abuela,Secundaria,Empleo formal,2,5.2,Bus,True,False
+E00360,A00360,Abuela,Primaria completa,Desempleado,2,4.33,moto/taxi ,False,False
+E00361,A00361,Abuela,Primaria completa,Empleo informal,0,7.41,Bus,True,False
+E00362,A00362,Madre,Secundaria,Hogar,1,2.09,A pie,True,False
+E00363,A00363,Madre,,Hogar,2,0.46,A pie,True,True
+E00364,A00364,Madre,Secundaria,Hogar,1,3.36,Moto/Taxi,True,False
+E00365,A00365,Madre,Secundaria,Hogar,0,0.79,A pie,True,True
+E00366,A00366,Madre,Primaria completa,Desempleado,2,10.47,Bus,True,True
+E00367,A00367,Madre,Secundaria,Hogar,1,0.5,A pie,True,False
+E00368,A00368,Madre,Secundaria,Empleo formal,3,5.41,BUS,True,False
+E00369,A00369,Abuela,Primaria completa,Empleo informal,0,2.97,Vehículo propio,True,True
+E00370,A00370,Madre,Secundaria,Empleo formal,4,0.43,Moto/Taxi,True,True
+E00371,A00371,Abuela,Secundaria,Hogar,3,3.63,A pie,True,False
+E00372,A00372,Madre,Primaria completa,Empleo informal,1,5.07,Moto/Taxi,True,False
+E00373,A00373,Madre,Secundaria,Desempleado,1,1.96,a pie ,True,True
+E00374,A00374,Madre,Primaria completa,Empleo informal,2,2.67,A pie,True,False
+E00375,A00375,Abuela,Universitaria,Empleo informal,0,5.31,Bus,True,True
+E00376,A00376,Madre,Secundaria,Hogar,0,7.08,Bus,True,False
+E00377,A00377,Padre,,Desempleado,1,2.66,A pie,True,True
+E00378,A00378,Madre,Primaria completa,Empleo informal,1,-1.0,A pie,True,True
+E00379,A00379,Madre,Primaria completa,Empleo informal,1,6.08,Bus,True,True
+E00380,A00380,Padre,Primaria completa,Empleo formal,0,0.7,Moto/Taxi,True,True
+E00381,A00381,Madre,Universitaria,Empleo informal,0,9.42,MOTO/TAXI,True,True
+E00382,A00382,Madre,Primaria completa,Empleo informal,0,1.8,Vehículo propio,True,True
+E00383,A00383,Padre,Secundaria,Empleo informal,1,1.44,A pie,True,False
+E00384,A00384,Tía/Tío,Universitaria,Hogar,1,1.06,A pie,True,False
+E00385,A00385,Madre,Primaria incompleta,Empleo informal,1,0.45,A pie,True,False
+E00386,A00386,Madre,Universitaria,Empleo formal,0,0.37,A pie,True,True
+E00387,A00387,Madre,,Hogar,1,0.91,A PIE,True,True
+E00388,A00388,Madre,Secundaria,Empleo informal,2,0.26,A pie,True,False
+E00389,A00389,Padre,Secundaria,Empleo formal,0,1.36,Moto/Taxi,True,True
+E00390,A00390,Madre,Primaria completa,Hogar,0,0.42,A pie,True,True
+E00391,A00391,Padre,Secundaria,Empleo informal,0,1.71,Bus,True,False
+E00392,A00392,Madre,Secundaria,Empleo formal,0,1.63,A pie,True,True
+E00393,A00393,Padre,Secundaria,Empleo informal,1,3.2,Bus,True,True
+E00394,A00394,Madre,Primaria incompleta,Empleo formal,3,0.45,Moto/Taxi,True,False
+E00395,A00395,Abuela,Secundaria,Desempleado,2,0.66,A pie,False,False
+E00396,A00396,Madre,Primaria incompleta,Desempleado,0,0.87,Moto/Taxi,True,True
+E00397,A00397,Madre,Secundaria,Hogar,1,0.07,A pie,True,True
+E00398,A00398,Madre,Primaria completa,Empleo informal,2,1.3,Bus,True,False
+E00399,A00399,Madre,Secundaria,Hogar,4,2.0,Vehículo propio,False,False
+E00400,A00400,Tía/Tío,Secundaria,Empleo formal,1,1.1,Bus,True,False
+E00401,A00401,Otro,Primaria incompleta,Empleo informal,1,1.82,Bus,True,True
+E00402,A00402,Abuela,Secundaria,Empleo informal,4,2.17,Vehículo propio,True,True
+E00403,A00403,Madre,Universitaria,Empleo formal,1,2.13,Bus,True,True
+E00404,A00404,Madre,Primaria incompleta,Empleo informal,1,0.34,A pie,True,True
+E00405,A00405,Madre,Primaria incompleta,Desempleado,0,1.6,Bus,True,False
+E00406,A00406,Madre,Secundaria,Desempleado,0,0.94,Bus,True,False
+E00407,A00407,Abuela,Primaria incompleta,Empleo informal,2,0.9,Vehículo propio,True,False
+E00408,A00408,Tía/Tío,Primaria completa,Empleo informal,3,0.72,A pie,True,False
+E00409,A00409,Abuela,Secundaria,Empleo informal,2,0.56,A pie,True,True
+E00410,A00410,Padre,Primaria incompleta,Empleo informal,0,,Moto/Taxi,True,True
+E00411,A00411,Madre,Secundaria,Hogar,1,1.14,MOTO/TAXI,True,True
+E00412,A00412,Abuela,Secundaria,Empleo informal,2,0.16,A pie,True,False
+E00413,A00413,Madre,Secundaria,Empleo formal,1,999.0,A pie,True,False
+E00414,A00414,Padre,Secundaria,Hogar,2,0.41,A pie,True,True
+E00415,A00415,Madre,Primaria completa,Hogar,2,0.53,A pie,True,False
+E00416,A00416,Madre,Universitaria,Empleo informal,3,2.02,Moto/Taxi,True,True
+E00417,A00417,Madre,Primaria incompleta,Empleo informal,1,0.3,A pie,True,True
+E00418,A00418,Abuela,Secundaria,Empleo informal,3,0.83,A pie,True,False
+E00419,A00419,Madre,Primaria incompleta,Empleo informal,3,1.8,Bus,True,False
+E00420,A00420,Abuela,Secundaria,Empleo informal,0,0.54,Moto/Taxi,True,False
+E00421,A00421,Madre,Primaria completa,Hogar,1,1.9,Moto/Taxi,True,False
+E00422,A00422,Padre,Primaria incompleta,Empleo formal,1,2.46,A pie,True,False
+E00423,A00423,Madre,Secundaria,Hogar,1,0.83,Bus,False,False
+E00424,A00424,Madre,Secundaria,Empleo informal,4,1.08,Bus,True,False
+E00425,A00425,Madre,Primaria completa,Empleo formal,0,1.6,Moto/Taxi,True,True
+E00426,A00426,Madre,Secundaria,Empleo informal,1,0.95,Moto/Taxi,True,True
+E00427,A00427,Madre,Secundaria,Hogar,0,1.0,Bus,True,True
+E00428,A00428,Madre,Secundaria,Hogar,1,3.09,Bus,True,True
+E00429,A00429,Madre,Primaria completa,Hogar,1,0.62,A pie,True,False
+E00430,A00430,Padre,Primaria completa,Empleo formal,0,1.31,MOTO/TAXI,True,True
+E00431,A00431,Abuela,Universitaria,Desempleado,1,1.42,A pie,False,False
+E00432,A00432,Madre,Universitaria,Empleo informal,2,0.82,A pie,True,True
+E00433,A00433,Madre,Primaria completa,Empleo informal,1,1.43,Bus,False,False
+E00434,A00434,Madre,Secundaria,Empleo formal,4,0.84,A pie,True,True
+E00435,A00435,Madre,Primaria completa,Empleo informal,2,1.03,Bus,True,False
+E00436,A00436,Madre,Universitaria,Empleo informal,1,1.17,Bus,True,True
+E00437,A00437,Padre,Universitaria,Hogar,1,,A pie,True,True
+E00438,A00438,Madre,Primaria completa,Hogar,0,1.45,BUS,True,False
+E00439,A00439,Abuela,,Hogar,0,0.15,A pie,True,False
+E00440,A00440,Madre,Secundaria,Hogar,1,1.43,A pie,True,True
+E00441,A00441,Padre,Primaria completa,Desempleado,2,1.65,A pie,True,False
+E00442,A00442,Abuela,Secundaria,Hogar,2,0.87,Bus,True,True
+E00443,A00443,Madre,Primaria completa,Empleo formal,0,0.1,A pie,True,False
+E00444,A00444,Tía/Tío,Secundaria,Desempleado,1,0.65,A pie,True,False
+E00445,A00445,Madre,Secundaria,Hogar,2,0.9,A pie,True,True
+E00446,A00446,Madre,Primaria completa,Desempleado,3,0.92,A pie,True,True
+E00447,A00447,Madre,Primaria completa,Hogar,1,0.74,A pie,True,True
+E00448,A00448,Padre,Secundaria,Empleo formal,0,1.52,Vehículo propio,True,True
+E00449,A00449,Madre,Secundaria,Empleo informal,1,1.78,Bus,True,True
+E00450,A00450,Madre,Primaria completa,Empleo informal,1,1.6,Bus,True,False
+E00451,A00451,Padre,Primaria completa,Empleo formal,2,1.53,A pie,False,False
+E00452,A00452,Madre,Primaria completa,Empleo informal,0,2.63,A pie,True,True
+E00453,A00453,Madre,Primaria completa,Empleo formal,3,0.95,A pie,False,False
+E00454,A00454,Madre,Primaria completa,Hogar,1,1.68,Moto/Taxi,True,False
+E00455,A00455,Abuela,Secundaria,Hogar,4,4.51,Moto/Taxi,True,False
+E00456,A00456,Padre,Primaria completa,Empleo informal,1,4.08,Bus,True,True
+E00457,A00457,Madre,Universitaria,Empleo informal,1,0.09,Moto/Taxi,True,True
+E00458,A00458,Madre,Primaria completa,Empleo informal,2,0.48,Moto/Taxi,True,False
+E00459,A00459,Abuela,Secundaria,Empleo formal,1,0.57,A pie,True,True
+E00460,A00460,Padre,Secundaria,Hogar,0,1.01,Bus,True,False
+E00461,A00461,Madre,Primaria incompleta,Hogar,3,0.37,A pie,True,False
+E00462,A00462,Tía/Tío,Primaria completa,Hogar,0,1.42,Bus,True,False
+E00463,A00463,Abuela,Secundaria,Empleo informal,1,1.98,Vehículo propio,True,False
+E00464,A00464,Madre,Primaria incompleta,Hogar,2,0.73,A pie,True,True
+E00465,A00465,Tía/Tío,Primaria incompleta,Empleo formal,4,-1.0,A pie,True,False
+E00466,A00466,Madre,Secundaria,Hogar,0,1.18,Bus,True,False
+E00467,A00467,Madre,Secundaria,Hogar,1,0.68,A pie,True,True
+E00468,A00468,Madre,Primaria incompleta,Empleo informal,1,,Vehículo propio,True,False
+E00469,A00469,Madre,Secundaria,Hogar,2,2.43,A pie,True,True
+E00470,A00470,Madre,Primaria incompleta,Empleo formal,0,1.18,A pie,True,True
+E00471,A00471,Abuela,Secundaria,Empleo informal,1,1.11,Vehículo propio,True,True
+E00472,A00472,Madre,Secundaria,Hogar,1,0.58,A pie,False,False
+E00473,A00473,Madre,Secundaria,Empleo formal,0,0.93,A pie,False,False
+E00474,A00474,Madre,Secundaria,Hogar,2,1.13,Bus,True,False
+E00475,A00475,Madre,Primaria completa,Empleo informal,1,0.82,A pie,True,True
+E00476,A00476,Tía/Tío,Primaria incompleta,Empleo formal,2,1.35,Moto/Taxi,True,False
+E00477,A00477,Madre,Secundaria,Hogar,1,,Moto/Taxi,True,True
+E00478,A00478,Madre,Primaria completa,Empleo formal,1,0.59,A pie,False,False
+E00479,A00479,Abuela,,Hogar,2,1.12,Vehículo propio,True,False
+E00480,A00480,Abuela,Secundaria,Hogar,1,5.11,A pie,True,True
+E00481,A00481,Madre,Secundaria,Empleo formal,4,2.54,vehículo propio ,True,False
+E00482,A00482,Padre,Secundaria,Empleo informal,2,2.88,A pie,True,False
+E00483,A00483,Padre,Secundaria,Desempleado,2,0.65,A pie,True,True
+E00484,A00484,Abuela,Secundaria,Empleo informal,1,,A pie,True,False
+E00485,A00485,Madre,Primaria completa,Hogar,1,1.48,Bus,True,False
+E00486,A00486,Otro,Primaria completa,Empleo informal,1,1.34,Bus,True,False
+E00487,A00487,Madre,Secundaria,Hogar,0,1.32,A PIE,True,True
+E00488,A00488,Abuela,Secundaria,Hogar,2,3.17,Moto/Taxi,True,True
+E00489,A00489,Madre,Primaria incompleta,Empleo formal,2,3.65,BUS,True,False
+E00490,A00490,Padre,Secundaria,Empleo formal,2,2.36,A pie,True,False
+E00491,A00491,Madre,Secundaria,Hogar,0,0.33,A pie,True,False
+E00492,A00492,Madre,Primaria completa,Empleo informal,1,2.65,Bus,True,True
+E00493,A00493,Otro,Primaria incompleta,Empleo formal,1,1.53,A pie,True,True
+E00494,A00494,Tía/Tío,Secundaria,Empleo informal,0,,A pie,True,True
+E00495,A00495,Madre,Primaria completa,Hogar,4,2.1,Moto/Taxi,True,False
+E00496,A00496,Madre,Primaria incompleta,Empleo informal,1,1.66,A pie,True,True
+E00497,A00497,Tía/Tío,Secundaria,Empleo formal,2,0.6,A pie,True,False
+E00498,A00498,Otro,Secundaria,Empleo informal,0,1.71,Moto/Taxi,True,False
+E00499,A00499,Abuela,Primaria incompleta,Empleo informal,3,2.62,A pie,True,True
+E00500,A00500,Madre,Primaria completa,Empleo informal,0,6.76,Bus,True,True
+E00501,A00501,Madre,Primaria completa,Empleo informal,1,2.2,A pie,True,True
+E00502,A00502,Padre,Secundaria,Empleo formal,1,,A pie,True,False
+E00503,A00503,Madre,,Empleo formal,0,0.3,A PIE,True,False
+E00504,A00504,Madre,Secundaria,Empleo informal,1,3.25,Vehículo propio,True,True
+E00505,A00505,Madre,Primaria completa,Hogar,2,1.85,A pie,True,True
+E00506,A00506,Madre,Primaria completa,Empleo informal,0,4.75,Bus,True,True
+E00507,A00507,Abuela,Primaria incompleta,Empleo informal,1,2.66,Bus,True,False
+E00508,A00508,Padre,Secundaria,Empleo informal,2,5.46,bus ,True,False
+E00509,A00509,Madre,,Empleo informal,2,4.37,Bus,True,True
+E00510,A00510,Madre,Primaria completa,Hogar,0,2.07,A pie,True,False
+E00511,A00511,Abuela,Secundaria,Empleo informal,0,2.23,A pie,True,False
+E00512,A00512,Madre,Secundaria,Hogar,3,5.45,Bus,True,False
+E00513,A00513,Tía/Tío,Secundaria,Empleo formal,0,7.71,Bus,True,False
+E00514,A00514,Abuela,Secundaria,Hogar,2,1.28,Bus,False,False
+E00515,A00515,Abuela,Primaria incompleta,Empleo informal,4,2.77,Bus,True,True
+E00516,A00516,Madre,Secundaria,Hogar,1,2.88,Bus,True,True
+E00517,A00517,Madre,Universitaria,Empleo informal,1,2.53,A pie,True,False
+E00518,A00518,Madre,Primaria completa,Empleo informal,2,4.08,Bus,True,True
+E00519,A00519,Madre,Primaria incompleta,Empleo formal,1,2.14,A pie,True,True
+E00520,A00520,Madre,Secundaria,Empleo formal,1,5.24,Moto/Taxi,True,True
+E00521,A00521,Padre,Primaria completa,Hogar,1,2.02,bus ,True,True
+E00522,A00522,Padre,Secundaria,Empleo informal,1,3.94,Bus,True,False
+E00523,A00523,Madre,Primaria completa,Empleo formal,1,8.81,Bus,False,False
+E00524,A00524,Padre,Primaria completa,Empleo informal,0,12.09,Bus,True,False
+E00525,A00525,Madre,Secundaria,Empleo informal,1,4.5,A pie,True,True
+E00526,A00526,Madre,Primaria completa,Empleo formal,1,2.54,A pie,True,True
+E00527,A00527,Madre,Primaria completa,Empleo formal,2,2.01,Vehículo propio,True,True
+E00528,A00528,Madre,Primaria incompleta,Empleo formal,1,3.72,Moto/Taxi,True,False
+E00529,A00529,Abuela,Secundaria,Empleo formal,2,4.43,Moto/Taxi,True,False
+E00530,A00530,Tía/Tío,Primaria completa,Empleo informal,1,3.04,Moto/Taxi,True,True
+E00531,A00531,Madre,Primaria completa,Hogar,1,4.31,BUS,False,False
+E00532,A00532,Madre,Secundaria,Empleo formal,0,1.12,Bus,True,True
+E00533,A00533,Madre,Secundaria,Empleo informal,2,1.33,Bus,True,False
+E00534,A00534,Padre,,Hogar,2,4.79,Moto/Taxi,False,False
+E00535,A00535,Madre,Secundaria,Hogar,1,2.26,Bus,True,True
+E00536,A00536,Madre,Primaria incompleta,Empleo formal,0,3.65,Vehículo propio,True,True
+E00537,A00537,Padre,Secundaria,Desempleado,2,4.49,Bus,True,True
+E00538,A00538,Padre,,Empleo formal,1,2.71,Bus,True,False
+E00539,A00539,Madre,Primaria incompleta,Empleo formal,1,1.57,Moto/Taxi,True,True
+E00540,A00540,Abuela,Secundaria,Desempleado,2,5.75,Bus,True,False
+E00541,A00541,Madre,Primaria completa,Empleo formal,2,,Moto/Taxi,True,False
+E00542,A00542,Madre,Primaria completa,Empleo formal,2,0.63,A pie,True,True
+E00543,A00543,Tía/Tío,Primaria completa,Empleo informal,2,1.66,Bus,True,True
+E00544,A00544,Madre,Secundaria,Empleo informal,1,2.86,A pie,False,False
+E00545,A00545,Madre,Secundaria,Hogar,0,0.86,Moto/Taxi,True,True
+E00546,A00546,Madre,Universitaria,Empleo formal,2,2.5,Bus,True,True
+E00547,A00547,Otro,Secundaria,Desempleado,3,0.14,Moto/Taxi,True,True
+E00548,A00548,Padre,Secundaria,Empleo informal,1,0.69,A pie,True,False
+E00549,A00549,Abuela,Primaria completa,Empleo informal,1,3.04,moto/taxi ,True,True
+E00550,A00550,Madre,Primaria incompleta,Empleo formal,0,0.87,Bus,True,False
+E00551,A00551,Madre,Universitaria,Empleo formal,1,2.26,Vehículo propio,True,False
+E00552,A00552,Abuela,Primaria completa,Empleo formal,0,7.22,Moto/Taxi,True,True
+E00553,A00553,Madre,Primaria completa,Empleo informal,0,4.43,VEHÍCULO PROPIO,True,False
+E00554,A00554,Madre,Primaria completa,Empleo formal,0,5.75,Vehículo propio,True,False
+E00555,A00555,Madre,Secundaria,Empleo formal,1,2.89,Bus,True,True
+E00556,A00556,Abuela,Primaria incompleta,Empleo informal,4,5.63,A pie,True,True
