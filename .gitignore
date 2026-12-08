@@ -1,0 +1,7 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+# Nunca subir datos reales de menores: solo se versionan datos sintéticos
+_contexto/
+datos_reales/
