@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alerta de ausentismo · Sunshine Garden</title>
+<meta name="claude:search" content="Dashboard de alerta temprana de ausentismo crónico en centros de educación prebásica, con datos sintéticos. Muestra una lista de alumnos con semáforo de riesgo, motivos y acción recomendada, métricas del modelo de clasificación, curva de ganancia y segmentos K-Means. Se filtra por centro y semáforo y se compara la alerta con lo que pasó el mes siguiente.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sereno y clínico, como la mesa de gráficos de un buen diario; la directora debe actuar en un minuto.
+   IDEA: el libro de asistencia del jardín convertido en una lista de llamadas con semáforo.
+   PICTURE: la lista priorizada es la pieza central; arriba, la curva de ganancia que prueba que ordenar sirve.
+   COLOUR and TYPE: blanco, tinta #101418, amarillo sol #ffd84a solo tras la cifra clave; semáforo rojo/ámbar/verde. Manrope.
+   LAYOUT: cifra y hallazgo arriba, lista de la directora, luego modelo y exploración; una columna en móvil. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mut:light-dark(#5b6670,#a4adb6);
+--line:light-dark(#e3e6ea,#2a3138);--card:light-dark(#f6f7f9,#171d23);--sun:#ffd84a;--sunInk:#101418;
+--rojo:light-dark(#c62828,#ff6b62);--amar:light-dark(#b97800,#ffc24a);--verde:light-dark(#2e7d4f,#5fd08f);--azul:light-dark(#2f6db5,#7fb0ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.6vw,48px);line-height:1.05;margin:.2em 0 .35em;text-wrap:balance;font-weight:800}
+h2{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:0 0 .4em;text-wrap:balance}
+h3{font-size:17px;margin:0 0 .5em}
+p{max-width:70ch}.mut{color:var(--mut)}.small{font-size:13px}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:14px}
+nav a:hover,nav a:focus-visible{border-color:var(--ink)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+html{scroll-padding-top:72px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,40px);align-items:start}
+.key{display:inline-block;background:var(--sun);color:var(--sunInk);padding:6px 14px 8px;border-radius:6px;font-size:clamp(44px,7vw,72px);font-weight:800;line-height:1}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:18px}
+.kpi{border-top:2px solid var(--ink);padding-top:8px}.kpi b{display:block;font-size:26px;line-height:1.1;white-space:nowrap}.kpi span{font-size:13px;color:var(--mut)}
+.fig{position:relative;min-height:320px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig.short{min-height:260px}
+svg text{fill:var(--mut);font:12px Manrope,system-ui,sans-serif}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.box{background:var(--card);border-radius:10px;padding:18px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0 14px}
+select,input[type=search]{font:16px Manrope,system-ui,sans-serif;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+button{font:600 15px Manrope,system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer}
+button.sec{background:transparent;color:var(--ink)}
+:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+label.chk{display:flex;gap:8px;align-items:center;min-height:44px;font-size:15px}
+label.chk input{width:20px;height:20px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;white-space:nowrap}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
+.Rojo{background:var(--rojo)}.Amarillo{background:var(--amar)}.Verde{background:var(--verde)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:700}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.row{cursor:pointer}tr.row:hover{background:var(--card)}tr.done td{opacity:.5}
+.list-wrap{max-height:620px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+.list-wrap thead th{position:sticky;top:0;background:var(--bg);z-index:1}
+.bars .r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bars .t{height:14px;background:var(--line);border-radius:3px;overflow:hidden}.bars .t i{display:block;height:100%;background:var(--azul)}
+.cm{display:grid;grid-template-columns:auto 1fr 1fr;gap:4px;font-size:14px;max-width:420px}
+.cm div{padding:12px;border-radius:6px;text-align:center}.cm .h{background:none;color:var(--mut);font-size:13px;padding:6px}
+.cm .ok{background:light-dark(#dff1e6,#16351f)}.cm .bad{background:light-dark(#fbe3e1,#3a1a18)}
+.cm b{display:block;font-size:22px}
+.detail{border-left:4px solid var(--ink);padding:10px 16px;margin:12px 0;background:var(--card);border-radius:0 8px 8px 0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:3px;vertical-align:middle;margin-right:5px}
+details{margin-top:14px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
+footer{border-top:1px solid var(--line)}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+@media(max-width:860px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.bars .r{grid-template-columns:minmax(0,8em) minmax(0,1fr) 4em}.list-wrap thead th{position:static}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="scroll" aria-label="Secciones"><a href="#panel">Lista de la directora</a><a href="#modelo">Modelo y métricas</a><a href="#datos">Exploración</a><a href="#segmentos">Segmentos</a><a href="#recomendaciones">Recomendaciones</a></nav>
+
+<header class="band">
+  <p class="mut small">Sunshine Garden · componente de Ciencia de Datos · Ciencia de Datos II, CEUTEC · datos 100 % sintéticos</p>
+  <div class="hero">
+    <div>
+      <h1>Llamar primero a los alumnos en rojo alcanza a casi la mitad de los casos de ausentismo del mes siguiente</h1>
+      <p><span class="key" id="kRojo">–</span></p>
+      <p id="kRojoTxt" class="mut"></p>
+      <div class="kpis" id="kpis"></div>
+    </div>
+    <div>
+      <h3>% de casos reales alcanzados según el % de alumnos contactados cada mes (prueba 2026)</h3>
+      <div class="fig" id="figGan"><svg role="img" aria-label="Curva de ganancia acumulada"></svg></div>
+      <div class="legend"><span><i style="background:var(--verde)"></i>Modelo</span><span><i style="background:var(--mut)"></i>Al azar</span><span><i style="background:var(--ink);height:10px;width:10px;border-radius:50%"></i>Regla actual (solo los que ya son crónicos)</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="panel">
+  <h2>Lista de la directora: riesgo para noviembre 2026 (cierre de octubre)</h2>
+  <p class="mut">Simulación honesta: el modelo se entrenó solo con 2024‑2025 y puntuó a los alumnos al cierre de octubre 2026. Active “resultado real” para ver qué pasó después. Toque una fila para ver el detalle; “atendido” se guarda solo en este navegador.</p>
+  <div class="chips" id="chips"></div>
+  <div class="controls">
+    <select id="fCentro" aria-label="Centro"></select>
+    <select id="fSem" aria-label="Semáforo"><option value="">Todos los semáforos</option><option>Rojo</option><option>Amarillo</option><option>Verde</option></select>
+    <input type="search" id="fBus" placeholder="Buscar alumno (A00…)" aria-label="Buscar alumno">
+    <label class="chk"><input type="checkbox" id="fReal"> Mostrar resultado real</label>
+    <button class="sec" id="btnCopiar" type="button">Copiar lista</button>
+  </div>
+  <div id="detalle"></div>
+  <div class="list-wrap"><table class="stack" id="tabla"><thead><tr><th>Alumno</th><th>Centro</th><th class="n">Riesgo</th><th>Semáforo</th><th>Motivos</th><th>Acción recomendada</th><th class="real">Resultado real</th></tr></thead><tbody></tbody></table></div>
+  <p class="small mut" id="cuenta"></p>
+  <h3 style="margin-top:28px">Riesgo por centro</h3>
+  <div class="bars" id="barCentros"></div>
+</section>
+
+<section class="band" id="modelo">
+  <h2>Con el mismo número de llamadas, el modelo acierta más que la regla actual</h2>
+  <p class="mut" id="modeloTxt"></p>
+  <div class="scroll"><table id="tMetricas"><thead><tr><th>Modelo</th><th class="n">Umbral</th><th class="n">Recall</th><th class="n">Precisión</th><th class="n">F1</th><th class="n">ROC‑AUC</th><th class="n">PR‑AUC</th><th class="n">% marcados</th></tr></thead><tbody></tbody></table></div>
+  <div class="grid2" style="margin-top:26px">
+    <div><h3>Matriz de confusión · prueba 2026</h3><div id="cmRegla"></div><div id="cmModelo" style="margin-top:14px"></div></div>
+    <div><h3>Variables que más pesan (caída del PR‑AUC al desordenarlas)</h3><div class="bars" id="barImp"></div></div>
+  </div>
+</section>
+
+<section class="band" id="datos">
+  <h2>La ausencia sube con la lluvia: junio, julio y octubre son los meses críticos</h2>
+  <div class="grid2">
+    <div><h3>% de ausencia diaria por mes y año lectivo</h3><div class="fig short" id="figMes"><svg role="img" aria-label="Ausencia mensual por año"></svg></div><div class="legend" id="legMes"></div></div>
+    <div><h3>2026: puntaje medio del modelo frente a lo ocurrido</h3><div class="fig short" id="figCal"><svg role="img" aria-label="Riesgo pronosticado frente a real por mes"></svg></div><div class="legend"><span><i style="background:var(--azul)"></i>Puntaje medio (sobreestima: pesos balanceados)</span><span><i style="background:var(--rojo)"></i>% real crónico el mes siguiente</span></div></div>
+  </div>
+</section>
+
+<section class="band" id="segmentos">
+  <h2>Tres perfiles de ausencia piden tres respuestas distintas</h2>
+  <p class="mut">K‑Means (k = 3) sobre el patrón anual de cada alumno. La silueta es baja (≈0,19): son niveles de un continuo más que grupos separados, útiles para dosificar el apoyo.</p>
+  <div class="scroll"><table class="stack" id="tSeg"><thead><tr><th>Segmento</th><th class="n">Alumnos</th><th class="n">Ausencia anual</th><th class="n">Temporada alta</th><th class="n">Racha máx. (días)</th><th>Respuesta sugerida</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section class="band" id="recomendaciones">
+  <h2>Qué hacer con estos resultados</h2>
+  <ol>
+    <li><b>Cada cierre de mes</b>, llamar a todas las familias en rojo y enviar mensaje a las amarillas; marcar “atendido” en el panel.</li>
+    <li><b>Antes de junio y de septiembre</b>, reforzar recordatorios: la lluvia y la temporada de enfermedades anticipan el alza.</li>
+    <li><b>Centros rurales y alumnos que llegan en bus o a pie desde más de 5 km</b>: gestionar con la Dirección Distrital apoyo de transporte o flexibilidad de horario.</li>
+    <li><b>Promover el portal de padres</b>: en los datos, las familias que lo usan tienen menos riesgo (supuesto a confirmar con datos reales).</li>
+    <li><b>Medir</b> si los alumnos atendidos bajan su ausencia el mes siguiente; con datos reales, reentrenar el modelo cada año.</li>
+  </ol>
+  <details><summary>Cómo se calcula y de dónde salen los datos</summary>
+    <p>Datos generados por <code>src/generar_dataset.py</code> (semilla 2026): 8 centros, 3 años lectivos, 108 108 registros diarios limpios; ningún dato real de menores. ETL en Python con 14 reglas de limpieza y almacén SQLite en estrella. Validación temporal: ajuste 2024→2025 y prueba única en 2026. Umbral amarillo = máximo F1 en 2025; umbral rojo = 15 % de mayor riesgo en 2025. Archivo de datos de esta página: <code>dashboard/datos.json</code>, generado por el notebook.</p>
+  </details>
+</section>
+<footer class="band small mut" id="pie"></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script id="sg-datos" type="application/json">__DATOS__</script>
+<script>
+{
+const D = JSON.parse(document.getElementById("sg-datos").textContent);
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = (v, d = 0) => (Number(v)).toFixed(d).replace('.', ',') + ' %';
+const MES = ['', 'Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov'];
+const R = D.riesgo, OP = D.operacion;
+let atendidos = {};
+try { atendidos = JSON.parse(localStorage.getItem('sg-atendidos') || '{}'); } catch (e) { atendidos = {}; }
+const guardar = () => { try { localStorage.setItem('sg-atendidos', JSON.stringify(atendidos)); } catch (e) {} };
+const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('on'); setTimeout(() => el.classList.remove('on'), 1800); };
+
+// Hero
+const cnt = s => R.filter(r => r.semaforo === s).length;
+const rojosReal = R.filter(r => r.semaforo === 'Rojo' && r.resultado_real === 'Crónico').length;
+$('#kRojo').textContent = cnt('Rojo') + ' en rojo';
+$('#kRojoTxt').textContent = `de ${R.length} alumnos activos al cierre de octubre 2026. En la prueba sobre todo 2026, la lista roja marcó al ${pct(OP.rojo_marcados_pct ?? OP['rojo_marcados_%'])} de los alumnos y acertó en ${pct(OP['rojo_precision_%'])} de los casos; en esta demo, ${rojosReal} de ${cnt('Rojo')} rojos faltaron de forma crónica en noviembre.`;
+const mM = D.metricas.find(m => m.Modelo === D.modelo), mR = D.metricas[0];
+$('#kpis').innerHTML = [
+  [pct(mM['Recall'] * 100), `Recall del modelo (regla actual ${pct(mR['Recall'] * 100)})`],
+  [String(mM['ROC-AUC']).replace('.', ','), 'ROC‑AUC en 2026 (año no visto)'],
+  [`${OP.casos_nuevos_detectados_modelo} de ${OP.casos_nuevos_total}`, 'casos nuevos que la regla actual no ve'],
+  [pct(D.kpis.tasa_ausencia_global, 2), 'ausencia diaria global 2024‑2026'],
+].map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+
+// SVG helpers
+function lineas(svgSel, series, opts) {
+  const s = document.querySelector(svgSel);
+  const draw = () => {
+    const W = s.clientWidth, H = s.clientHeight, m = {l: 40, r: 12, t: 12, b: 30};
+    if (!W || !H) return;
+    const xs = opts.x, [x0, x1] = [Math.min(...xs), Math.max(...xs)], ymax = opts.ymax;
+    const X = v => m.l + 8 + (v - x0) / (x1 - x0) * (W - m.l - m.r - 24), Yp = v => H - m.b - v / ymax * (H - m.t - m.b);
+    const narrow = W < 520;
+    let g = '';
+    for (const t of opts.yt) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Yp(t)}" y2="${Yp(t)}" stroke="var(--line)"/><text x="${m.l - 6}" y="${Yp(t) + 4}" text-anchor="end">${t}</text>`;
+    xs.forEach((v, i) => { if (!narrow || i % 2 === 0) g += `<text x="${X(v)}" y="${H - 10}" text-anchor="middle">${esc(opts.xl(v))}</text>`; });
+    for (const se of series) {
+      if (se.dash) g += `<path d="${se.pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]) + ' ' + Yp(p[1])).join('')}" fill="none" stroke="${se.c}" stroke-width="2" stroke-dasharray="6 5"/>`;
+      else g += `<path d="${se.pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]) + ' ' + Yp(p[1])).join('')}" fill="none" stroke="${se.c}" stroke-width="2.5"/>` +
+        se.pts.map(p => `<circle cx="${X(p[0])}" cy="${Yp(p[1])}" r="3.5" fill="${se.c}"/>`).join('') +
+        (se.lab ? se.pts.map(p => `<text x="${X(p[0])}" y="${Yp(p[1]) - 9}" text-anchor="middle" style="fill:var(--ink);font-weight:700">${Math.round(p[1])}%</text>`).join('') : '');
+    }
+    if (opts.punto) g += `<circle cx="${X(opts.punto[0])}" cy="${Yp(opts.punto[1])}" r="6" fill="var(--ink)"/><text x="${X(opts.punto[0]) + 10}" y="${Yp(opts.punto[1]) + 16}">Regla actual</text>`;
+    s.innerHTML = g;
+  };
+  new ResizeObserver(draw).observe(s); draw();
+}
+const cap = D.captura;
+lineas('#figGan svg', [
+  {pts: cap.map(c => [c['lista_%'], c['captura_modelo_%']]), c: 'var(--verde)', lab: true},
+  {pts: cap.map(c => [c['lista_%'], c['captura_azar_%']]), c: 'var(--mut)', dash: true}],
+  {x: cap.map(c => c['lista_%']), xl: v => v + ' %', ymax: 100, yt: [0, 25, 50, 75, 100], punto: [D.regla_punto.lista, D.regla_punto.captura]});
+
+const anios = [...new Set(D.mensual_hist.map(r => r.anio))];
+const colA = ['var(--azul)', 'var(--verde)', 'var(--amar)'];
+lineas('#figMes svg', anios.map((a, i) => ({pts: D.mensual_hist.filter(r => r.anio === a).map(r => [r.mes, r.aus]), c: colA[i]})),
+  {x: [...new Set(D.mensual_hist.map(r => r.mes))], xl: v => MES[v], ymax: 14, yt: [0, 4, 8, 12]});
+$('#legMes').innerHTML = anios.map((a, i) => `<span><i style="background:${colA[i]}"></i>${a}</span>`).join('');
+lineas('#figCal svg', [
+  {pts: D.mensual_test.map(r => [r.mes, r.pred]), c: 'var(--azul)'},
+  {pts: D.mensual_test.map(r => [r.mes, r.real]), c: 'var(--rojo)'}],
+  {x: D.mensual_test.map(r => r.mes), xl: v => MES[v], ymax: 70, yt: [0, 20, 40, 60]});
+
+// Panel
+const centros = [...new Set(R.map(r => r.centro_id))].sort();
+$('#fCentro').innerHTML = '<option value="">Todos los centros</option>' + centros.map(c => `<option>${esc(c)}</option>`).join('');
+$('#chips').innerHTML = ['Rojo', 'Amarillo', 'Verde'].map(s => `<span class="chip"><span class="dot ${s}"></span>${s}: ${cnt(s)}</span>`).join('');
+let sel = null;
+function filtrados() {
+  const c = $('#fCentro').value, s = $('#fSem').value, b = $('#fBus').value.trim().toUpperCase();
+  return R.filter(r => (!c || r.centro_id === c) && (!s || r.semaforo === s) && (!b || r.alumno_id.includes(b)));
+}
+function render() {
+  const real = $('#fReal').checked, f = filtrados();
+  document.querySelectorAll('.real').forEach(e => e.style.display = real ? '' : 'none');
+  $('#tabla tbody').innerHTML = f.map(r => `<tr class="row ${atendidos[r.alumno_id] ? 'done' : ''}" data-id="${esc(r.alumno_id)}" tabindex="0">
+    <td><b>${esc(r.alumno_id)}</b>${atendidos[r.alumno_id] ? ' ✓' : ''}</td><td>${esc(r.centro_id)} · ${esc(r.zona)}</td>
+    <td class="n">${pct(r.prob)}</td><td><span class="chip"><span class="dot ${esc(r.semaforo)}"></span>${esc(r.semaforo)}</span></td>
+    <td>${esc(r.motivos)}</td><td>${esc(r.accion_recomendada)}</td>
+    <td class="real" style="display:${real ? '' : 'none'}">${esc(r.resultado_real)}</td></tr>`).join('') ||
+    '<tr><td colspan="7">Ningún alumno coincide con el filtro.</td></tr>';
+  const ok = f.filter(r => r.semaforo !== 'Verde');
+  $('#cuenta').textContent = `${f.length} alumnos en la vista · ${ok.length} con alerta` +
+    (real ? ` · de ellos, ${ok.filter(r => r.resultado_real === 'Crónico').length} fueron crónicos en noviembre` : '');
+  if (sel) mostrar(sel);
+}
+function mostrar(id) {
+  const r = R.find(x => x.alumno_id === id); if (!r) return; sel = id;
+  $('#detalle').innerHTML = `<div class="detail"><h3>${esc(r.alumno_id)} · ${esc(r.centro_id)} (${esc(r.zona)}), grado ${esc(r.grado)}</h3>
+    <p>Riesgo de ausentismo crónico en noviembre: <b>${pct(r.prob)}</b> (${esc(r.semaforo)}). En octubre faltó ${pct(r.tasa_ausencia)} de los días.</p>
+    <p><b>Por qué:</b> ${esc(r.motivos)}.<br><b>Qué hacer:</b> ${esc(r.accion_recomendada)}.<br><b>Perfil anual:</b> ${esc(r.segmento_nombre || 'sin perfil (pocos días registrados)')} · ${esc(r.medio_transporte)}, ${esc(r.distancia_km)} km · portal: ${r.usa_portal ? 'sí' : 'no'}</p>
+    <div class="controls"><button type="button" id="btnAt">${atendidos[id] ? 'Quitar “atendido”' : 'Marcar como atendido'}</button><button type="button" class="sec" id="btnCerrar">Cerrar</button></div></div>`;
+  $('#btnAt').onclick = () => { if (atendidos[id]) delete atendidos[id]; else atendidos[id] = new Date().toLocaleDateString('es-HN'); guardar(); render(); };
+  $('#btnCerrar').onclick = () => { sel = null; $('#detalle').innerHTML = ''; };
+}
+$('#tabla').addEventListener('click', e => { const tr = e.target.closest('tr.row'); if (tr) mostrar(tr.dataset.id); });
+$('#tabla').addEventListener('keydown', e => { const tr = e.target.closest('tr.row'); if (tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); mostrar(tr.dataset.id); } });
+['#fCentro', '#fSem', '#fReal'].forEach(s => $(s).addEventListener('change', render));
+$('#fBus').addEventListener('input', render);
+$('#btnCopiar').addEventListener('click', async () => {
+  const t = ['alumno\tcentro\triesgo\tsemaforo\tmotivos\taccion'].concat(filtrados().map(r => [r.alumno_id, r.centro_id, r.prob, r.semaforo, r.motivos, r.accion_recomendada].join('\t'))).join('\n');
+  try { await navigator.clipboard.writeText(t); toast('Lista copiada'); } catch (e) { toast('No se pudo copiar en este navegador'); }
+});
+render();
+
+// Barras
+const barras = (sel, rows, max, fmt, color) => { document.querySelector(sel).innerHTML = rows.map(([l, v]) =>
+  `<div class="r"><span>${esc(l)}</span><span class="t"><i style="width:${Math.max(1, v / max * 100)}%;${color ? 'background:' + color(v) : ''}"></i></span><span class="n" style="text-align:right">${fmt(v)}</span></div>`).join(''); };
+barras('#barCentros', D.centros.map(c => [`${c.centro_id} · ${c.zona} (${c.rojos} rojos)`, c.prob_media]), 100, v => pct(v, 1),
+  v => v >= 65 ? 'var(--rojo)' : v >= 50 ? 'var(--amar)' : 'var(--verde)');
+barras('#barImp', D.importancia.map(i => [i.variable.replaceAll('_', ' '), i.valor]), D.importancia[0].valor, v => v.toFixed(3).replace('.', ','));
+
+// Métricas
+$('#modeloTxt').textContent = `Modelo desplegado: ${D.modelo}. Se eligió con datos de 2025 (empate técnico con Random Forest; ante empate se prefiere el modelo más simple e interpretable) y se probó una sola vez con 2026. Con una lista del mismo tamaño que la regla actual (${pct(OP['lista_regla_%'], 1)} de los alumnos), el modelo acierta ${OP.modelo_vp_misma_lista} casos frente a ${OP.regla_vp} y detecta ${OP.casos_nuevos_detectados_modelo} alumnos que aún no eran crónicos.`;
+$('#tMetricas tbody').innerHTML = D.metricas.map(m => `<tr${m.Modelo === D.modelo ? ' style="font-weight:700"' : ''}><td>${esc(m.Modelo)}</td><td class="n">${esc(m.Umbral)}</td><td class="n">${pct(m.Recall * 100)}</td><td class="n">${pct(m['Precisión'] * 100)}</td><td class="n">${m.F1.toFixed(3)}</td><td class="n">${m['ROC-AUC'].toFixed(3)}</td><td class="n">${m['PR-AUC'].toFixed(3)}</td><td class="n">${pct(m['% alumnos marcados'])}</td></tr>`).join('');
+const cm = (sel, t, m) => { document.querySelector(sel).innerHTML = `<p class="small mut">${esc(t)}</p><div class="cm"><div class="h"></div><div class="h">Alertado</div><div class="h">No alertado</div>
+  <div class="h">Fue crónico</div><div class="ok"><b>${m.VP}</b>detectados</div><div class="bad"><b>${m.FN}</b>no detectados</div>
+  <div class="h">No fue crónico</div><div class="bad"><b>${m.FP}</b>falsas alarmas</div><div class="ok"><b>${m.VN}</b>correctos</div></div>`; };
+cm('#cmRegla', 'Regla actual: alertar solo a quien ya es crónico', D.matriz_regla);
+cm('#cmModelo', `${D.modelo} · umbral amarillo ${D.kpis.umbral}`, D.matriz_rf);
+
+// Segmentos
+const resp = ['Seguimiento normal y refuerzo positivo', 'Recordatorios antes de la temporada de lluvia y enfermedades', 'Plan individual con la familia y la Dirección Distrital'];
+$('#tSeg tbody').innerHTML = D.segmentos.map((s, i) => `<tr><td><b>${esc(s.segmento_nombre)}</b></td><td class="n">${s.alumnos}</td><td class="n">${pct(s.tasa_anual * 100, 1)}</td><td class="n">${pct(s.tasa_temporada_alta * 100, 1)}</td><td class="n">${s.racha_max.toFixed(1).replace('.', ',')}</td><td>${esc(resp[i] || '')}</td></tr>`).join('');
+$('#pie').textContent = `Generado el ${D.generado} por el notebook SunshineGarden_CD2_Final.ipynb. Eduardo André Orellana Mejía · Ciencia de Datos II, Sec. 773 · Ing. Naomy Zoey Rios Reyes. Datos sintéticos: no describen a ningún niño real.`;
+}
+</script>
+</body>
+</html>
