@@ -1,0 +1,5 @@
+expression CarpetaDatos = "C:\Sunshine_Garden_CD2\powerbi\datos\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 23f9b0d0-f16e-5296-8210-7bb3c2dde9bd
+
+	annotation PBI_ResultType = Text
+

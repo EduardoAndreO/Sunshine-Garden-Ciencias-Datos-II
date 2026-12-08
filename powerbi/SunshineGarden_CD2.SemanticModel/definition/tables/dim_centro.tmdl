@@ -1,0 +1,46 @@
+table dim_centro
+	lineageTag: 70b76144-7e64-51ab-bbfb-b74090cef9e5
+
+	column centro_id
+		dataType: string
+		lineageTag: 5bb679fe-d3d1-5495-9acb-b8c69630f6cb
+		summarizeBy: none
+		sourceColumn: centro_id
+
+	column nombre
+		dataType: string
+		lineageTag: aea76f3e-543d-5cc6-9a0b-59c85e3a9b92
+		summarizeBy: none
+		sourceColumn: nombre
+
+	column zona
+		dataType: string
+		lineageTag: fc6785fc-c717-5c1d-877d-ae8deef9a3bb
+		summarizeBy: none
+		sourceColumn: zona
+
+	column jornada
+		dataType: string
+		lineageTag: d1902372-efac-523f-a97d-6c1c4a88b71b
+		summarizeBy: none
+		sourceColumn: jornada
+
+	column docentes
+		dataType: int64
+		formatString: 0
+		lineageTag: 80421b6d-92f9-5637-b286-02a72b45c9d8
+		summarizeBy: sum
+		sourceColumn: docentes
+
+	partition dim_centro = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "dim_centro.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"centro_id", type text}, {"nombre", type text}, {"zona", type text}, {"jornada", type text}, {"docentes", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

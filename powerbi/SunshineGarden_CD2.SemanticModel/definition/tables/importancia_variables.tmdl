@@ -1,0 +1,28 @@
+table importancia_variables
+	lineageTag: 6928e426-24f7-5b8d-a421-df216d291660
+
+	column variable
+		dataType: string
+		lineageTag: 374bb48d-608f-5e90-a00a-385daa545a67
+		summarizeBy: none
+		sourceColumn: variable
+
+	column caida_pr_auc
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 19eb00e5-8013-5c8f-aedd-f0c5816c50a5
+		summarizeBy: sum
+		sourceColumn: caida_pr_auc
+
+	partition importancia_variables = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "importancia_variables.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"variable", type text}, {"caida_pr_auc", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

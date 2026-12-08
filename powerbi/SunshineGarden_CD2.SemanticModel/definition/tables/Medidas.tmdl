@@ -1,0 +1,88 @@
+table Medidas
+	lineageTag: d9c312bf-b654-5533-ba1f-b8bf52befced
+
+	measure Alumnos = DISTINCTCOUNT(dim_alumno[alumno_id])
+		formatString: #,0
+		lineageTag: cc3c1338-9b99-5e80-adc6-55a194132ce0
+
+	measure 'Registros de asistencia' = COUNTROWS(fact_asistencia)
+		formatString: #,0
+		lineageTag: 5bca60a2-57c4-5510-b2b1-44a59ef3a796
+
+	measure '% Ausencia' = DIVIDE(SUM(fact_asistencia[ausente]), COUNTROWS(fact_asistencia))
+		formatString: 0.0%
+		lineageTag: 3165d5a9-67b0-5fcb-9ce0-a71d6252889a
+
+	measure '% Tardanza' = DIVIDE(SUM(fact_asistencia[tarde]), COUNTROWS(fact_asistencia))
+		formatString: 0.0%
+		lineageTag: 6f2ec497-4a97-5526-9f38-24f67e546e5f
+
+	measure '% Meses crónicos' = AVERAGE(fact_alumno_mes[cronico_mes])
+		formatString: 0.0%
+		lineageTag: 35b976b6-5100-5622-9f91-aa60bd75911f
+
+	measure '% Crónico mes siguiente (real)' = AVERAGE(fact_alumno_mes[cronico_mes_siguiente])
+		formatString: 0.0%
+		lineageTag: 180b26ce-bbba-5af6-80c0-b00a1a8cd82c
+
+	measure 'Riesgo medio pronosticado' = AVERAGE(fact_alumno_mes[probabilidad])
+		formatString: 0.0%
+		lineageTag: fcad9eb5-cff4-5ad3-8b5f-31e7f076694e
+
+	measure 'Lluvia total (mm)' = SUM(dim_fecha[lluvia_mm])
+		formatString: #,0
+		lineageTag: eb4b14ae-1a8d-57db-909e-1db3f3d307ad
+
+	measure 'Alumnos evaluados (oct)' = COUNTROWS(fact_riesgo_octubre)
+		formatString: #,0
+		lineageTag: 3c2cb3ac-a882-5a33-b33b-3501986572bf
+
+	measure 'Alumnos en rojo' = CALCULATE(COUNTROWS(fact_riesgo_octubre), fact_riesgo_octubre[semaforo] = "Rojo")
+		formatString: #,0
+		lineageTag: ddf8c907-1e42-56ba-8eb7-09aa2e4ff7c9
+
+	measure 'Alumnos en amarillo' = CALCULATE(COUNTROWS(fact_riesgo_octubre), fact_riesgo_octubre[semaforo] = "Amarillo")
+		formatString: #,0
+		lineageTag: 5bf25f4a-0ac7-50e0-852a-a67a63014113
+
+	measure 'Acierto de la alerta' = DIVIDE(CALCULATE(COUNTROWS(fact_riesgo_octubre), fact_riesgo_octubre[resultado_real] = "Crónico"), COUNTROWS(fact_riesgo_octubre))
+		formatString: 0.0%
+		lineageTag: 55b65130-99e7-5611-a8ff-b39970f6137c
+
+	measure 'Riesgo medio (oct)' = AVERAGE(fact_riesgo_octubre[probabilidad])
+		formatString: 0.0%
+		lineageTag: 37bcbc75-edfa-598e-acb2-19098a4c4d08
+
+	measure 'Recall modelo' = CALCULATE(MAX(metricas_modelos[Recall]), metricas_modelos[Modelo] = "Regresión Logística")
+		formatString: 0.0%
+		lineageTag: f1a1a450-d4e5-5421-a91e-1f43cff79592
+
+	measure 'Recall regla actual' = CALCULATE(MAX(metricas_modelos[Recall]), metricas_modelos[orden] = 1)
+		formatString: 0.0%
+		lineageTag: 23097e57-d501-51a7-9283-5a000cf28a7b
+
+	measure 'PR-AUC modelo' = CALCULATE(MAX(metricas_modelos[PR_AUC]), metricas_modelos[Modelo] = "Regresión Logística")
+		formatString: 0.000
+		lineageTag: 3a99a4f9-e0a3-5ff4-ad8b-ef2bf367a146
+
+	measure 'ROC-AUC modelo' = CALCULATE(MAX(metricas_modelos[ROC_AUC]), metricas_modelos[Modelo] = "Regresión Logística")
+		formatString: 0.000
+		lineageTag: 3344c00e-5582-55a0-bbc8-18773871b5c8
+
+	column Columna
+		dataType: string
+		isHidden
+		lineageTag: 20aab00b-b730-5846-96cb-a93737f2b58d
+		summarizeBy: none
+		sourceColumn: Columna
+
+	partition Medidas = m
+		mode: import
+		source =
+				let
+				    Origen = #table(type table [Columna = text], {})
+				in
+				    Origen
+
+	annotation PBI_ResultType = Table
+

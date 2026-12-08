@@ -1,0 +1,557 @@
+alumno_id,centro_id,anio_lectivo,grado,sexo,edad_meses,distancia_km,medio_transporte,nivel_educativo,ocupacion,num_hermanos,tiene_telefono,usa_portal,segmento_nombre,portal,rango_distancia
+A00001,C01,2024,1,M,45,1.51,Vehículo propio,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00002,C01,2024,1,M,41,2.08,A pie,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00003,C01,2024,3,M,66,2.57,A pie,Primaria incompleta,Hogar,3,0,0,1 · Asistencia regular,No usa portal,2-3 km
+A00004,C01,2024,2,F,55,0.52,A pie,Primaria completa,Empleo formal,4,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00005,C01,2024,3,F,68,1.41,Moto/Taxi,Primaria completa,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00006,C01,2024,1,M,46,1.06,Bus,Universitaria,Empleo informal,3,1,1,Sin perfil (pocos días),Usa portal,1-2 km
+A00007,C01,2024,3,F,64,1.0,A pie,Primaria completa,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00008,C01,2024,1,F,45,0.21,A pie,Secundaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00009,C01,2024,2,F,59,0.76,A pie,Primaria completa,Hogar,4,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00010,C01,2024,2,F,55,1.27,Bus,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00011,C01,2024,2,M,50,2.08,Bus,Primaria incompleta,Hogar,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00012,C01,2024,2,F,53,1.25,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00013,C01,2024,3,M,67,1.43,A pie,Secundaria,Hogar,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00014,C01,2024,3,F,64,0.76,A pie,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00015,C01,2024,3,F,62,1.46,Bus,Universitaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00016,C01,2024,1,F,42,0.42,A pie,Universitaria,Hogar,1,0,0,1 · Asistencia regular,No usa portal,<1 km
+A00017,C01,2024,3,M,65,1.8,A pie,Universitaria,Hogar,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00018,C01,2024,1,M,39,0.7,A pie,Primaria completa,Empleo formal,1,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00019,C01,2024,3,F,70,0.27,A pie,Primaria completa,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00020,C01,2024,2,M,55,1.02,Moto/Taxi,Primaria completa,Empleo informal,3,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00021,C01,2024,2,M,58,2.47,A pie,Primaria incompleta,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00022,C01,2024,1,F,42,1.47,Moto/Taxi,Universitaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00023,C02,2024,3,M,70,1.11,Bus,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00024,C02,2024,2,F,54,1.89,Bus,Universitaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00025,C02,2024,1,M,39,0.55,A pie,Primaria incompleta,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00026,C02,2024,3,F,71,0.37,A pie,Primaria completa,Empleo informal,4,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00027,C02,2024,3,F,65,0.42,A pie,Primaria completa,Desempleado,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00028,C02,2024,1,F,46,1.34,Bus,Secundaria,Empleo informal,4,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00029,C02,2024,2,F,50,3.34,Moto/Taxi,Universitaria,Desempleado,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00030,C02,2024,2,F,58,0.73,A pie,Primaria completa,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00031,C02,2024,1,F,44,0.36,A pie,No registrado,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00032,C02,2024,2,M,51,1.58,Bus,Primaria completa,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00033,C02,2024,1,F,43,1.16,A pie,Secundaria,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00034,C02,2024,3,M,69,0.59,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00035,C02,2024,3,M,70,1.83,Bus,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00036,C02,2024,2,F,57,0.07,A pie,Primaria completa,Hogar,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00037,C02,2024,3,F,68,4.84,Bus,Universitaria,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00038,C02,2024,1,F,40,1.82,A pie,Secundaria,Hogar,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00039,C02,2024,2,M,53,0.89,Bus,Universitaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00040,C02,2024,1,F,45,1.11,A pie,Secundaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00041,C02,2024,3,F,71,0.54,A pie,No registrado,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00042,C02,2024,2,M,59,1.85,Vehículo propio,Primaria incompleta,Desempleado,0,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00043,C02,2024,3,M,71,1.14,Vehículo propio,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00044,C02,2024,2,F,57,1.56,Moto/Taxi,No registrado,Empleo informal,0,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00045,C02,2024,3,M,62,2.52,Bus,Primaria completa,Empleo informal,4,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00046,C02,2024,2,M,54,0.35,A pie,Secundaria,Desempleado,1,0,0,3 · Ausentismo persistente,No usa portal,<1 km
+A00047,C02,2024,2,M,50,1.73,Vehículo propio,Primaria incompleta,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00048,C02,2024,3,M,65,1.11,A pie,Universitaria,Hogar,3,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00049,C02,2024,2,F,53,0.84,Vehículo propio,Primaria completa,Empleo informal,0,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00050,C02,2024,1,F,37,1.25,Moto/Taxi,Primaria incompleta,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00051,C02,2024,3,M,63,0.88,Moto/Taxi,Primaria incompleta,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00052,C02,2024,3,F,67,1.5,Bus,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00053,C03,2024,3,M,64,0.88,Moto/Taxi,Primaria incompleta,Hogar,4,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00054,C03,2024,2,F,52,0.55,A pie,Primaria completa,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00055,C03,2024,1,M,47,0.18,A pie,Primaria completa,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00056,C03,2024,2,M,57,0.3,Moto/Taxi,Secundaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00057,C03,2024,2,F,53,2.58,A pie,Secundaria,Empleo informal,4,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00058,C03,2024,3,F,64,0.08,Moto/Taxi,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00059,C03,2024,3,M,65,1.02,Vehículo propio,Primaria completa,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00060,C03,2024,1,M,43,0.08,A pie,Primaria completa,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00061,C03,2024,2,M,59,1.94,Bus,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00062,C03,2024,3,M,65,1.0,Bus,Universitaria,Desempleado,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00063,C03,2024,2,F,58,1.14,A pie,Primaria completa,Empleo informal,2,1,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00064,C03,2024,3,M,69,0.31,A pie,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00065,C03,2024,3,M,68,0.9,Bus,Universitaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00066,C03,2024,1,F,43,3.87,Bus,No registrado,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00067,C03,2024,3,F,61,0.71,A pie,Primaria completa,Hogar,4,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00068,C03,2024,1,M,42,0.61,A pie,Primaria completa,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00069,C03,2024,2,F,51,0.98,Vehículo propio,Primaria incompleta,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00070,C03,2024,3,F,67,0.61,A pie,Secundaria,Empleo informal,2,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00071,C03,2024,3,M,62,0.75,A pie,Secundaria,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00072,C03,2024,3,F,63,1.81,A pie,Primaria incompleta,Empleo formal,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00073,C03,2024,1,F,37,1.45,Moto/Taxi,Secundaria,Empleo formal,3,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00074,C04,2024,2,M,54,1.12,A pie,Secundaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00075,C04,2024,1,M,38,0.29,A pie,Universitaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00076,C04,2024,3,F,71,0.92,A pie,Secundaria,Empleo informal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00077,C04,2024,2,M,57,0.97,Moto/Taxi,Primaria completa,Hogar,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00078,C04,2024,3,F,68,0.67,A pie,Primaria completa,Empleo formal,4,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00079,C04,2024,3,F,70,2.49,A pie,Primaria completa,Hogar,0,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00080,C04,2024,3,F,65,1.51,Moto/Taxi,Universitaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00081,C04,2024,1,F,47,0.79,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00082,C04,2024,3,M,65,2.2,Moto/Taxi,Primaria completa,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00083,C04,2024,2,F,55,1.96,Moto/Taxi,Primaria completa,Empleo informal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00084,C04,2024,2,F,59,1.21,Bus,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00085,C04,2024,3,M,64,1.15,Bus,Primaria completa,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00086,C04,2024,2,F,58,0.71,A pie,Universitaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00087,C04,2024,1,F,45,0.26,A pie,Primaria completa,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00088,C04,2024,2,M,58,1.13,Bus,Primaria incompleta,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00089,C04,2024,2,M,51,1.03,A pie,No registrado,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00090,C04,2024,1,F,45,2.18,A pie,Primaria incompleta,Hogar,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00091,C04,2024,3,M,61,2.72,Vehículo propio,Primaria completa,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00092,C04,2024,3,F,64,2.1,Bus,Universitaria,Hogar,1,0,0,1 · Asistencia regular,No usa portal,2-3 km
+A00093,C05,2024,2,M,50,3.8,Moto/Taxi,Secundaria,Empleo formal,4,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00094,C05,2024,2,F,59,2.68,Bus,Secundaria,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00095,C05,2024,2,M,53,2.63,Bus,Secundaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00096,C05,2024,3,M,69,3.2,Bus,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00097,C05,2024,2,F,58,1.26,Moto/Taxi,Primaria incompleta,Empleo informal,1,1,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00098,C05,2024,3,M,68,1.22,Bus,Secundaria,Empleo formal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00099,C05,2024,3,M,70,1.71,A pie,Secundaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00100,C05,2024,3,F,68,1.27,Vehículo propio,Secundaria,Desempleado,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00101,C05,2024,3,M,69,1.48,A pie,Primaria completa,Hogar,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00102,C05,2024,1,M,41,0.47,A pie,Secundaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00103,C05,2024,3,F,68,1.54,A pie,Secundaria,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00104,C05,2024,1,F,41,2.2,A pie,Primaria incompleta,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00105,C05,2024,3,M,70,3.45,Bus,Universitaria,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00106,C05,2024,1,M,41,1.33,Bus,Primaria completa,Empleo formal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00107,C05,2024,3,M,67,3.04,Bus,Secundaria,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00108,C05,2024,2,M,51,1.78,Vehículo propio,Primaria completa,Hogar,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00109,C05,2024,2,M,55,1.88,Bus,Primaria completa,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00110,C05,2024,2,M,56,1.17,A pie,Secundaria,Hogar,3,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00111,C05,2024,3,M,62,0.68,A pie,Primaria completa,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00112,C05,2024,3,M,66,0.95,Bus,Primaria incompleta,Hogar,4,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00113,C06,2024,1,M,43,3.06,Vehículo propio,Secundaria,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00114,C06,2024,3,M,67,1.85,A pie,Universitaria,Empleo informal,3,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00115,C06,2024,2,M,52,1.3,Vehículo propio,Primaria completa,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00116,C06,2024,3,M,69,1.54,Bus,No registrado,Empleo formal,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00117,C06,2024,3,F,63,0.69,A pie,No registrado,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00118,C06,2024,2,F,53,1.66,Bus,Primaria completa,Empleo informal,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00119,C06,2024,1,F,46,0.44,A pie,Primaria incompleta,Desempleado,0,1,1,3 · Ausentismo persistente,Usa portal,<1 km
+A00120,C06,2024,3,M,64,2.45,A pie,Secundaria,Hogar,2,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00121,C06,2024,2,M,50,3.88,Bus,Primaria completa,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00122,C06,2024,1,F,41,1.96,A pie,Primaria completa,Hogar,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00123,C06,2024,2,M,58,1.61,Vehículo propio,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00124,C06,2024,2,M,57,1.3,Moto/Taxi,Universitaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00125,C06,2024,2,F,54,0.66,A pie,Secundaria,Empleo formal,3,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00126,C06,2024,3,F,66,0.32,A pie,Primaria completa,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00127,C06,2024,2,M,52,5.35,A pie,Primaria incompleta,Desempleado,1,1,0,3 · Ausentismo persistente,No usa portal,5-8 km
+A00128,C06,2024,3,F,67,4.28,Bus,Secundaria,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00129,C06,2024,3,F,70,0.97,Moto/Taxi,Secundaria,Hogar,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00130,C06,2024,1,M,44,0.63,A pie,Secundaria,Hogar,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00131,C06,2024,2,F,54,4.37,Moto/Taxi,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00132,C06,2024,2,F,51,2.5,A pie,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00133,C06,2024,3,F,66,1.85,A pie,Primaria completa,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00134,C07,2024,3,F,66,5.08,Vehículo propio,Secundaria,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,5-8 km
+A00135,C07,2024,2,M,51,8.7,Bus,Primaria incompleta,Empleo informal,3,1,1,3 · Ausentismo persistente,Usa portal,>8 km
+A00136,C07,2024,2,M,57,3.0,Moto/Taxi,Primaria completa,Desempleado,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00137,C07,2024,3,M,63,1.07,Moto/Taxi,Primaria completa,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00138,C07,2024,3,F,62,6.95,Bus,Primaria completa,Empleo informal,0,1,1,3 · Ausentismo persistente,Usa portal,5-8 km
+A00139,C07,2024,3,F,70,1.85,Bus,Secundaria,Hogar,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00140,C07,2024,1,M,42,3.0,Bus,Primaria incompleta,Empleo informal,1,1,1,3 · Ausentismo persistente,Usa portal,2-3 km
+A00141,C07,2024,2,F,57,4.55,Bus,Universitaria,Desempleado,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00142,C07,2024,2,M,53,3.0,Vehículo propio,Secundaria,Desempleado,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00143,C07,2024,1,M,47,6.57,Bus,Primaria completa,Empleo informal,0,1,1,3 · Ausentismo persistente,Usa portal,5-8 km
+A00144,C07,2024,2,F,49,5.9,Bus,Universitaria,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00145,C07,2024,2,M,53,8.53,Vehículo propio,Secundaria,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,>8 km
+A00146,C07,2024,2,F,56,1.12,A pie,Secundaria,Hogar,1,1,1,3 · Ausentismo persistente,Usa portal,1-2 km
+A00147,C07,2024,1,M,38,1.87,Bus,Secundaria,Empleo formal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00148,C07,2024,1,F,38,2.08,Moto/Taxi,Primaria incompleta,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00149,C07,2024,1,F,39,1.41,Bus,Primaria incompleta,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00150,C07,2024,2,M,56,3.0,Bus,Secundaria,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00151,C07,2024,3,M,64,6.09,A pie,Primaria completa,Desempleado,3,0,0,3 · Ausentismo persistente,No usa portal,5-8 km
+A00152,C07,2024,2,F,53,2.51,A pie,Primaria completa,Hogar,3,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00153,C07,2024,3,F,68,2.44,Moto/Taxi,Secundaria,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00154,C07,2024,3,F,64,3.95,A pie,Primaria completa,Empleo informal,0,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00155,C08,2024,2,M,50,1.78,Moto/Taxi,Secundaria,Empleo informal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00156,C08,2024,2,M,57,3.67,A pie,Secundaria,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00157,C08,2024,3,F,62,6.3,Bus,Secundaria,Hogar,4,1,1,1 · Asistencia regular,Usa portal,5-8 km
+A00158,C08,2024,1,F,45,6.04,Bus,Universitaria,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00159,C08,2024,3,F,69,5.84,Bus,Universitaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,5-8 km
+A00160,C08,2024,2,M,56,8.45,Moto/Taxi,Primaria completa,Empleo informal,2,1,1,3 · Ausentismo persistente,Usa portal,>8 km
+A00161,C08,2024,1,M,44,3.58,Moto/Taxi,Secundaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00162,C08,2024,3,M,70,3.69,Bus,Primaria completa,Hogar,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00163,C08,2024,2,M,56,2.76,A pie,Universitaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00164,C08,2024,2,M,56,1.14,A pie,Primaria completa,Hogar,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00165,C08,2024,2,F,58,1.16,Vehículo propio,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00166,C08,2024,2,F,52,8.61,Vehículo propio,Secundaria,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,>8 km
+A00167,C08,2024,1,F,42,1.33,A pie,Universitaria,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00168,C08,2024,2,M,58,1.98,Vehículo propio,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00169,C08,2024,1,M,44,1.69,Bus,Secundaria,Hogar,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00170,C08,2024,2,M,58,4.06,Moto/Taxi,Primaria completa,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00171,C08,2024,3,F,70,1.84,Bus,Primaria incompleta,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00172,C08,2024,1,F,38,2.21,A pie,Secundaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00173,C08,2024,2,M,50,2.58,Moto/Taxi,Secundaria,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00174,C08,2024,2,M,57,4.43,Bus,Secundaria,Empleo informal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00175,C08,2024,3,M,65,3.06,Bus,Primaria incompleta,Hogar,4,1,0,3 · Ausentismo persistente,No usa portal,3-5 km
+A00176,C08,2024,2,M,54,3.4,Moto/Taxi,Primaria completa,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00177,C08,2024,3,M,65,1.05,Bus,Universitaria,Empleo informal,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00178,C08,2024,1,M,38,4.18,A pie,Primaria incompleta,Empleo informal,2,1,1,3 · Ausentismo persistente,Usa portal,3-5 km
+A00179,C08,2024,3,M,68,2.76,Moto/Taxi,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00180,C08,2024,2,F,52,1.31,Bus,Primaria incompleta,Hogar,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00181,C08,2024,3,F,62,6.06,Bus,Secundaria,Empleo informal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00182,C08,2024,1,F,38,1.35,Bus,Primaria incompleta,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00183,C08,2024,3,F,71,7.42,Bus,Primaria incompleta,Empleo formal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00184,C08,2024,2,F,56,1.51,Bus,Secundaria,Empleo formal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00185,C01,2025,3,M,63,0.7,Moto/Taxi,Universitaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00186,C01,2025,2,F,57,1.59,Moto/Taxi,Primaria completa,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00187,C01,2025,3,M,65,0.39,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00188,C01,2025,3,F,69,0.88,Vehículo propio,Secundaria,Hogar,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00189,C01,2025,3,F,70,2.55,A pie,Secundaria,Desempleado,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00190,C01,2025,2,M,52,0.13,A pie,Primaria completa,Desempleado,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00191,C01,2025,2,M,55,0.2,A pie,Primaria completa,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00192,C01,2025,3,F,67,1.81,Bus,Primaria incompleta,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00193,C01,2025,3,F,69,1.72,A pie,Secundaria,Hogar,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00194,C01,2025,1,M,41,0.63,Moto/Taxi,No registrado,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00195,C01,2025,1,F,38,0.86,Moto/Taxi,Primaria completa,Hogar,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00196,C01,2025,3,M,68,0.65,A pie,Secundaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00197,C01,2025,2,M,51,1.53,Vehículo propio,Primaria incompleta,Hogar,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00198,C01,2025,3,M,63,0.42,A pie,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00199,C01,2025,1,M,42,0.29,A pie,Secundaria,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00200,C01,2025,3,M,71,0.8,Vehículo propio,Universitaria,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00201,C01,2025,1,M,47,0.32,Moto/Taxi,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00202,C01,2025,3,M,66,1.26,A pie,Primaria completa,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00203,C01,2025,1,F,43,1.3,Bus,Primaria incompleta,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00204,C01,2025,3,F,69,0.53,A pie,Primaria completa,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00205,C02,2025,1,M,46,1.9,Moto/Taxi,Secundaria,Hogar,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00206,C02,2025,2,F,51,1.36,Bus,Primaria incompleta,Hogar,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00207,C02,2025,3,M,70,4.87,Bus,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00208,C02,2025,3,F,66,3.08,Bus,Universitaria,Empleo informal,2,0,0,1 · Asistencia regular,No usa portal,3-5 km
+A00209,C02,2025,1,M,38,4.07,Moto/Taxi,Primaria incompleta,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00210,C02,2025,1,F,43,0.76,A pie,Primaria incompleta,Hogar,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00211,C02,2025,3,F,71,1.73,Bus,No registrado,Empleo formal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00212,C02,2025,3,M,64,0.77,Moto/Taxi,Universitaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00213,C02,2025,2,F,58,0.71,Moto/Taxi,Secundaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00214,C02,2025,1,F,42,0.92,A pie,Universitaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00215,C02,2025,2,M,54,1.13,Bus,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00216,C02,2025,1,M,45,2.0,A pie,Secundaria,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00217,C02,2025,1,M,38,0.19,A pie,Universitaria,Desempleado,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00218,C02,2025,1,M,38,0.34,Moto/Taxi,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00219,C02,2025,2,F,56,0.34,A pie,Primaria completa,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00220,C02,2025,1,F,42,1.71,Moto/Taxi,Primaria incompleta,Desempleado,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00221,C02,2025,1,M,46,1.58,Moto/Taxi,Universitaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00222,C02,2025,3,M,68,2.2,Bus,Primaria incompleta,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00223,C02,2025,3,M,63,0.74,A pie,Secundaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00224,C02,2025,1,M,40,1.6,A pie,Primaria incompleta,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00225,C02,2025,3,F,65,2.48,Bus,Secundaria,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00226,C02,2025,3,M,69,0.11,A pie,Secundaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00227,C02,2025,2,M,58,0.81,Bus,Secundaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00228,C02,2025,2,M,52,1.11,Vehículo propio,Primaria incompleta,Desempleado,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00229,C02,2025,3,F,67,2.38,A pie,Primaria completa,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00230,C02,2025,2,M,56,2.16,Bus,Primaria completa,Desempleado,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00231,C02,2025,3,F,62,0.97,Moto/Taxi,Universitaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00232,C02,2025,3,M,70,1.73,Bus,Primaria incompleta,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00233,C03,2025,3,M,68,0.69,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00234,C03,2025,2,F,49,0.65,A pie,Universitaria,Desempleado,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00235,C03,2025,2,M,58,0.2,A pie,Primaria completa,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00236,C03,2025,1,M,38,1.38,Vehículo propio,Primaria completa,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00237,C03,2025,2,F,58,0.47,A pie,Secundaria,Hogar,3,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00238,C03,2025,3,F,70,0.93,A pie,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00239,C03,2025,3,M,64,2.56,A pie,Secundaria,Hogar,0,0,0,1 · Asistencia regular,No usa portal,2-3 km
+A00240,C03,2025,3,F,62,0.59,A pie,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00241,C03,2025,3,M,69,0.81,A pie,Primaria incompleta,Empleo formal,1,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00242,C03,2025,2,M,54,0.61,A pie,Secundaria,Empleo informal,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00243,C03,2025,3,F,62,0.43,A pie,Universitaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00244,C03,2025,3,M,71,1.73,Vehículo propio,Secundaria,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00245,C03,2025,1,F,43,0.67,A pie,Secundaria,Empleo informal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00246,C03,2025,1,M,47,0.89,Vehículo propio,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00247,C03,2025,1,M,39,1.06,A pie,Secundaria,Hogar,3,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00248,C03,2025,2,F,51,1.05,Bus,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00249,C03,2025,2,F,57,1.74,Bus,Primaria incompleta,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00250,C03,2025,3,M,64,1.48,Moto/Taxi,Primaria completa,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00251,C03,2025,2,M,53,0.53,A pie,Universitaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00252,C03,2025,1,M,47,0.94,Moto/Taxi,Universitaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00253,C03,2025,3,M,62,1.92,Moto/Taxi,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00254,C03,2025,3,M,65,0.86,Bus,Secundaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00255,C03,2025,2,F,55,2.07,Vehículo propio,Secundaria,Empleo informal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00256,C03,2025,1,F,42,1.05,A pie,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00257,C03,2025,3,M,67,2.32,A pie,No registrado,Empleo formal,1,1,0,Sin perfil (pocos días),No usa portal,2-3 km
+A00258,C03,2025,3,F,63,2.57,Bus,Secundaria,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00259,C03,2025,3,M,68,0.54,A pie,Primaria completa,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00260,C03,2025,3,M,64,1.15,Bus,Primaria completa,Desempleado,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00261,C03,2025,2,F,51,1.42,Moto/Taxi,Secundaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00262,C04,2025,2,F,50,0.56,A pie,Primaria incompleta,Empleo informal,2,0,0,1 · Asistencia regular,No usa portal,<1 km
+A00263,C04,2025,2,M,53,1.06,A pie,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00264,C04,2025,2,M,53,1.31,Vehículo propio,Primaria completa,Empleo formal,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00265,C04,2025,3,F,65,1.27,Bus,Primaria completa,Empleo formal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00266,C04,2025,2,M,52,1.55,A pie,Secundaria,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00267,C04,2025,2,M,56,0.27,A pie,No registrado,Hogar,3,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00268,C04,2025,3,M,71,0.41,A pie,Primaria incompleta,Empleo formal,3,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00269,C04,2025,2,F,57,2.65,Bus,Primaria completa,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00270,C04,2025,3,F,70,0.57,A pie,Universitaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00271,C04,2025,3,F,68,1.12,A pie,Universitaria,Empleo formal,4,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00272,C04,2025,1,F,43,0.24,A pie,Universitaria,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00273,C04,2025,3,M,62,0.5,A pie,Secundaria,Empleo formal,3,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00274,C04,2025,3,M,64,2.04,Bus,Secundaria,Empleo formal,3,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00275,C04,2025,2,M,49,1.1,Moto/Taxi,Primaria completa,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00276,C04,2025,3,F,71,1.18,A pie,Primaria incompleta,Hogar,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00277,C04,2025,3,M,69,0.92,Bus,Primaria completa,Empleo formal,4,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00278,C04,2025,2,F,53,2.4,Bus,Primaria completa,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00279,C04,2025,3,F,65,1.7,Bus,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00280,C04,2025,1,F,41,0.9,A pie,Universitaria,Empleo formal,3,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00281,C04,2025,2,F,59,0.36,A pie,Primaria incompleta,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00282,C04,2025,2,F,52,2.01,Vehículo propio,Primaria completa,Desempleado,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00283,C04,2025,1,F,46,0.94,A pie,Primaria completa,Desempleado,1,0,0,3 · Ausentismo persistente,No usa portal,<1 km
+A00284,C04,2025,1,M,45,1.12,A pie,Secundaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00285,C04,2025,2,F,54,0.84,A pie,Primaria completa,Hogar,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00286,C04,2025,2,M,58,2.11,A pie,Primaria completa,Hogar,4,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00287,C05,2025,3,M,63,3.12,Moto/Taxi,Primaria incompleta,Empleo formal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00288,C05,2025,2,M,59,1.44,Bus,Primaria completa,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00289,C05,2025,2,F,53,1.51,Bus,Universitaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00290,C05,2025,1,F,42,1.6,A pie,Primaria incompleta,Hogar,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00291,C05,2025,3,M,66,3.7,Bus,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00292,C05,2025,2,F,52,2.13,A pie,Universitaria,Empleo formal,3,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00293,C05,2025,3,M,71,1.31,A pie,Primaria completa,Empleo informal,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00294,C05,2025,3,M,71,2.69,Bus,Primaria incompleta,Empleo informal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00295,C05,2025,2,F,51,1.26,Bus,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00296,C05,2025,3,M,67,3.2,Bus,Secundaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00297,C05,2025,2,M,52,1.79,Moto/Taxi,Secundaria,Empleo informal,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00298,C05,2025,3,F,69,1.17,A pie,Primaria incompleta,Empleo informal,3,1,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00299,C05,2025,2,M,56,2.6,A pie,Secundaria,Hogar,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00300,C05,2025,1,F,39,1.44,Moto/Taxi,Secundaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00301,C05,2025,2,F,58,0.72,A pie,No registrado,Empleo informal,4,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00302,C05,2025,2,F,57,1.83,Moto/Taxi,No registrado,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00303,C05,2025,3,M,67,2.14,Bus,Primaria incompleta,Empleo formal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00304,C05,2025,2,F,58,3.61,Bus,Primaria completa,Hogar,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00305,C05,2025,1,M,46,1.48,Bus,Universitaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00306,C05,2025,3,F,64,1.8,Bus,Secundaria,Hogar,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00307,C05,2025,2,F,56,1.45,Bus,Secundaria,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00308,C05,2025,2,M,59,1.98,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00309,C05,2025,2,M,54,0.64,A pie,Secundaria,Desempleado,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00310,C05,2025,2,F,54,1.46,Bus,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00311,C05,2025,3,F,62,1.71,Moto/Taxi,Universitaria,Empleo informal,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00312,C06,2025,3,M,62,1.4,Bus,Secundaria,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00313,C06,2025,2,F,54,5.13,Vehículo propio,Primaria incompleta,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,5-8 km
+A00314,C06,2025,3,M,62,0.71,A pie,Secundaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00315,C06,2025,3,F,71,5.36,Moto/Taxi,Primaria incompleta,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00316,C06,2025,1,M,38,7.57,Moto/Taxi,Secundaria,Empleo informal,3,1,0,1 · Asistencia regular,No usa portal,5-8 km
+A00317,C06,2025,2,M,57,1.33,Bus,Primaria incompleta,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00318,C06,2025,2,F,53,1.66,Bus,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00319,C06,2025,2,M,52,1.87,Bus,Primaria completa,Desempleado,0,0,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00320,C06,2025,3,F,65,1.85,A pie,Primaria completa,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00321,C06,2025,2,F,52,6.46,Vehículo propio,No registrado,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,5-8 km
+A00322,C06,2025,2,F,59,1.29,Bus,No registrado,Empleo informal,2,1,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00323,C06,2025,3,F,70,1.31,A pie,Primaria completa,Desempleado,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00324,C06,2025,2,M,51,2.1,Bus,Secundaria,Hogar,3,1,0,3 · Ausentismo persistente,No usa portal,2-3 km
+A00325,C06,2025,2,F,53,0.35,A pie,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00326,C06,2025,3,F,63,3.13,Moto/Taxi,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00327,C06,2025,3,F,65,1.27,Moto/Taxi,Universitaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00328,C06,2025,1,M,41,3.16,Bus,Secundaria,Desempleado,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00329,C06,2025,2,M,58,1.05,Bus,Primaria incompleta,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00330,C06,2025,3,F,69,0.85,Bus,No registrado,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00331,C06,2025,1,M,47,0.42,A pie,Primaria completa,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00332,C06,2025,1,M,41,3.71,Moto/Taxi,Primaria incompleta,Hogar,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00333,C06,2025,2,M,56,1.64,A pie,Secundaria,Desempleado,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00334,C06,2025,2,F,57,2.43,Bus,Universitaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00335,C06,2025,2,F,58,6.36,Bus,No registrado,Empleo informal,3,1,1,3 · Ausentismo persistente,Usa portal,5-8 km
+A00336,C06,2025,2,F,52,1.94,Moto/Taxi,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00337,C06,2025,3,M,69,3.39,Vehículo propio,Universitaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00338,C06,2025,2,F,54,3.69,Bus,Universitaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00339,C06,2025,2,M,49,0.44,A pie,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00340,C06,2025,1,M,43,0.77,A pie,Primaria completa,Hogar,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00341,C07,2025,3,M,69,2.35,A pie,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00342,C07,2025,1,M,41,2.88,Moto/Taxi,Secundaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00343,C07,2025,2,F,53,1.25,Vehículo propio,Universitaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00344,C07,2025,3,M,65,3.0,Bus,No registrado,Empleo formal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00345,C07,2025,2,M,53,2.47,A pie,Universitaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00346,C07,2025,2,F,50,1.47,A pie,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00347,C07,2025,3,M,61,2.28,Bus,Primaria completa,Empleo informal,4,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00348,C07,2025,3,M,67,0.5,A pie,Primaria completa,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00349,C07,2025,1,F,47,1.7,Bus,Universitaria,Empleo formal,4,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00350,C07,2025,1,M,42,1.84,Moto/Taxi,Primaria completa,Empleo informal,1,1,0,Sin perfil (pocos días),No usa portal,1-2 km
+A00351,C07,2025,3,M,71,4.39,Bus,No registrado,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00352,C07,2025,3,M,63,2.32,A pie,Primaria completa,Empleo formal,3,1,1,Sin perfil (pocos días),Usa portal,2-3 km
+A00353,C07,2025,3,F,65,4.74,Bus,Secundaria,Desempleado,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00354,C07,2025,1,F,40,3.0,Bus,Secundaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00355,C07,2025,3,F,69,5.43,Bus,Primaria completa,Empleo formal,0,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00356,C07,2025,2,F,56,4.15,Vehículo propio,Secundaria,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00357,C07,2025,2,M,58,2.98,Moto/Taxi,Primaria completa,Hogar,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00358,C07,2025,1,M,39,2.9,A pie,Primaria incompleta,Empleo informal,4,1,1,3 · Ausentismo persistente,Usa portal,2-3 km
+A00359,C07,2025,2,M,52,5.2,Bus,Secundaria,Empleo formal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00360,C07,2025,1,F,42,4.33,Moto/Taxi,Primaria completa,Desempleado,2,0,0,3 · Ausentismo persistente,No usa portal,3-5 km
+A00361,C07,2025,3,M,70,7.41,Bus,Primaria completa,Empleo informal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00362,C08,2025,3,M,71,2.09,A pie,Secundaria,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00363,C08,2025,3,F,62,0.46,A pie,No registrado,Hogar,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00364,C08,2025,3,M,62,3.36,Moto/Taxi,Secundaria,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00365,C08,2025,1,F,42,0.79,A pie,Secundaria,Hogar,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00366,C08,2025,3,F,69,10.47,Bus,Primaria completa,Desempleado,2,1,1,3 · Ausentismo persistente,Usa portal,>8 km
+A00367,C08,2025,2,M,51,0.5,A pie,Secundaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00368,C08,2025,2,M,50,5.41,Bus,Secundaria,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00369,C08,2025,1,F,44,2.97,Vehículo propio,Primaria completa,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00370,C08,2025,3,M,69,0.43,Moto/Taxi,Secundaria,Empleo formal,4,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00371,C08,2025,2,F,55,3.63,A pie,Secundaria,Hogar,3,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00372,C08,2025,2,M,53,5.07,Moto/Taxi,Primaria completa,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00373,C08,2025,3,F,62,1.96,A pie,Secundaria,Desempleado,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00374,C08,2025,2,F,49,2.67,A pie,Primaria completa,Empleo informal,2,1,0,3 · Ausentismo persistente,No usa portal,2-3 km
+A00375,C08,2025,2,F,59,5.31,Bus,Universitaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,5-8 km
+A00376,C08,2025,3,M,71,7.08,Bus,Secundaria,Hogar,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00377,C08,2025,1,M,38,2.66,A pie,No registrado,Desempleado,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00378,C08,2025,2,F,50,2.76,A pie,Primaria completa,Empleo informal,1,1,1,3 · Ausentismo persistente,Usa portal,2-3 km
+A00379,C08,2025,2,M,55,6.08,Bus,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00380,C08,2025,2,F,57,0.7,Moto/Taxi,Primaria completa,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00381,C08,2025,3,M,65,9.42,Moto/Taxi,Universitaria,Empleo informal,0,1,1,3 · Ausentismo persistente,Usa portal,>8 km
+A00382,C08,2025,2,F,57,1.8,Vehículo propio,Primaria completa,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00383,C01,2026,2,F,50,1.44,A pie,Secundaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00384,C01,2026,2,F,58,1.06,A pie,Universitaria,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00385,C01,2026,3,F,62,0.45,A pie,Primaria incompleta,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00386,C01,2026,3,M,66,0.37,A pie,Universitaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00387,C01,2026,1,M,45,0.91,A pie,No registrado,Hogar,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00388,C01,2026,3,M,65,0.26,A pie,Secundaria,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00389,C01,2026,3,M,63,1.36,Moto/Taxi,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00390,C01,2026,3,F,64,0.42,A pie,Primaria completa,Hogar,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00391,C01,2026,1,M,44,1.71,Bus,Secundaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00392,C01,2026,2,M,50,1.63,A pie,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00393,C01,2026,3,F,69,3.2,Bus,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00394,C01,2026,1,M,37,0.45,Moto/Taxi,Primaria incompleta,Empleo formal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00395,C01,2026,3,F,63,0.66,A pie,Secundaria,Desempleado,2,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00396,C01,2026,1,M,43,0.87,Moto/Taxi,Primaria incompleta,Desempleado,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00397,C01,2026,2,M,57,0.07,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00398,C01,2026,3,M,70,1.3,Bus,Primaria completa,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00399,C01,2026,1,M,43,2.0,Vehículo propio,Secundaria,Hogar,4,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00400,C01,2026,3,M,68,1.1,Bus,Secundaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00401,C01,2026,1,F,38,1.82,Bus,Primaria incompleta,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00402,C01,2026,1,F,45,2.17,Vehículo propio,Secundaria,Empleo informal,4,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00403,C01,2026,1,F,45,2.13,Bus,Universitaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00404,C01,2026,1,F,40,0.34,A pie,Primaria incompleta,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00405,C01,2026,1,M,46,1.6,Bus,Primaria incompleta,Desempleado,0,1,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00406,C02,2026,1,M,45,0.94,Bus,Secundaria,Desempleado,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00407,C02,2026,1,F,42,0.9,Vehículo propio,Primaria incompleta,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00408,C02,2026,3,F,63,0.72,A pie,Primaria completa,Empleo informal,3,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00409,C02,2026,3,F,64,0.56,A pie,Secundaria,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00410,C02,2026,2,M,51,1.11,Moto/Taxi,Primaria incompleta,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00411,C02,2026,1,F,42,1.14,Moto/Taxi,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00412,C02,2026,2,F,59,0.16,A pie,Secundaria,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00413,C02,2026,3,M,69,1.11,A pie,Secundaria,Empleo formal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00414,C02,2026,3,M,69,0.41,A pie,Secundaria,Hogar,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00415,C02,2026,1,F,45,0.53,A pie,Primaria completa,Hogar,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00416,C02,2026,3,M,68,2.02,Moto/Taxi,Universitaria,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00417,C02,2026,2,M,52,0.3,A pie,Primaria incompleta,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00418,C02,2026,2,M,54,0.83,A pie,Secundaria,Empleo informal,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00419,C02,2026,3,F,70,1.8,Bus,Primaria incompleta,Empleo informal,3,1,0,3 · Ausentismo persistente,No usa portal,1-2 km
+A00420,C02,2026,2,M,55,0.54,Moto/Taxi,Secundaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00421,C02,2026,2,M,57,1.9,Moto/Taxi,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00422,C02,2026,2,F,50,2.46,A pie,Primaria incompleta,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00423,C02,2026,2,M,55,0.83,Bus,Secundaria,Hogar,1,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00424,C02,2026,2,F,55,1.08,Bus,Secundaria,Empleo informal,4,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00425,C02,2026,2,M,53,1.6,Moto/Taxi,Primaria completa,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00426,C02,2026,2,F,50,0.95,Moto/Taxi,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00427,C02,2026,2,M,50,1.0,Bus,Secundaria,Hogar,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00428,C02,2026,3,F,70,3.09,Bus,Secundaria,Hogar,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00429,C02,2026,3,M,66,0.62,A pie,Primaria completa,Hogar,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00430,C03,2026,2,M,51,1.31,Moto/Taxi,Primaria completa,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00431,C03,2026,3,M,64,1.42,A pie,Universitaria,Desempleado,1,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00432,C03,2026,3,F,66,0.82,A pie,Universitaria,Empleo informal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00433,C03,2026,3,M,63,1.43,Bus,Primaria completa,Empleo informal,1,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00434,C03,2026,1,F,39,0.84,A pie,Secundaria,Empleo formal,4,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00435,C03,2026,3,F,63,1.03,Bus,Primaria completa,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00436,C03,2026,1,F,38,1.17,Bus,Universitaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00437,C03,2026,3,F,71,0.935,A pie,Universitaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00438,C03,2026,2,M,57,1.45,Bus,Primaria completa,Hogar,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00439,C03,2026,3,F,65,0.15,A pie,No registrado,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00440,C03,2026,2,M,51,1.43,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00441,C03,2026,3,M,66,1.65,A pie,Primaria completa,Desempleado,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00442,C03,2026,2,F,54,0.87,Bus,Secundaria,Hogar,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00443,C03,2026,3,M,66,0.1,A pie,Primaria completa,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00444,C03,2026,2,F,50,0.65,A pie,Secundaria,Desempleado,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00445,C03,2026,1,F,43,0.9,A pie,Secundaria,Hogar,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00446,C03,2026,1,F,47,0.92,A pie,Primaria completa,Desempleado,3,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00447,C03,2026,3,M,65,0.74,A pie,Primaria completa,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00448,C03,2026,3,M,69,1.52,Vehículo propio,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00449,C03,2026,3,M,63,1.78,Bus,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00450,C03,2026,2,F,58,1.6,Bus,Primaria completa,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00451,C04,2026,3,F,61,1.53,A pie,Primaria completa,Empleo formal,2,0,0,1 · Asistencia regular,No usa portal,1-2 km
+A00452,C04,2026,3,M,64,2.63,A pie,Primaria completa,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00453,C04,2026,2,M,58,0.95,A pie,Primaria completa,Empleo formal,3,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00454,C04,2026,1,F,39,1.68,Moto/Taxi,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00455,C04,2026,3,F,68,4.51,Moto/Taxi,Secundaria,Hogar,4,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00456,C04,2026,3,M,64,4.08,Bus,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00457,C04,2026,3,M,71,0.09,Moto/Taxi,Universitaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00458,C04,2026,3,F,62,0.48,Moto/Taxi,Primaria completa,Empleo informal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00459,C04,2026,2,M,55,0.57,A pie,Secundaria,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00460,C04,2026,3,M,69,1.01,Bus,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00461,C04,2026,3,F,68,0.37,A pie,Primaria incompleta,Hogar,3,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00462,C04,2026,1,F,44,1.42,Bus,Primaria completa,Hogar,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00463,C04,2026,1,M,41,1.98,Vehículo propio,Secundaria,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00464,C04,2026,2,M,55,0.73,A pie,Primaria incompleta,Hogar,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00465,C04,2026,2,M,59,1.12,A pie,Primaria incompleta,Empleo formal,4,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00466,C04,2026,1,F,41,1.18,Bus,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00467,C04,2026,2,M,54,0.68,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00468,C04,2026,3,M,63,1.12,Vehículo propio,Primaria incompleta,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00469,C04,2026,3,M,64,2.43,A pie,Secundaria,Hogar,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00470,C04,2026,2,F,56,1.18,A pie,Primaria incompleta,Empleo formal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00471,C04,2026,2,F,54,1.11,Vehículo propio,Secundaria,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00472,C05,2026,2,F,52,0.58,A pie,Secundaria,Hogar,1,0,0,1 · Asistencia regular,No usa portal,<1 km
+A00473,C05,2026,2,F,50,0.93,A pie,Secundaria,Empleo formal,0,0,0,1 · Asistencia regular,No usa portal,<1 km
+A00474,C05,2026,2,F,51,1.13,Bus,Secundaria,Hogar,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00475,C05,2026,3,F,62,0.82,A pie,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00476,C05,2026,2,F,50,1.35,Moto/Taxi,Primaria incompleta,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00477,C05,2026,3,M,63,1.51,Moto/Taxi,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00478,C05,2026,1,M,42,0.59,A pie,Primaria completa,Empleo formal,1,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00479,C05,2026,3,F,62,1.12,Vehículo propio,No registrado,Hogar,2,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00480,C05,2026,3,M,70,5.11,A pie,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,5-8 km
+A00481,C05,2026,1,F,41,2.54,Vehículo propio,Secundaria,Empleo formal,4,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00482,C05,2026,2,F,50,2.88,A pie,Secundaria,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00483,C05,2026,1,F,40,0.65,A pie,Secundaria,Desempleado,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00484,C05,2026,3,F,66,1.51,A pie,Secundaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00485,C05,2026,2,M,51,1.48,Bus,Primaria completa,Hogar,1,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00486,C05,2026,3,F,68,1.34,Bus,Primaria completa,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00487,C05,2026,1,M,44,1.32,A pie,Secundaria,Hogar,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00488,C05,2026,3,M,62,3.17,Moto/Taxi,Secundaria,Hogar,2,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00489,C05,2026,3,F,65,3.65,Bus,Primaria incompleta,Empleo formal,2,1,0,3 · Ausentismo persistente,No usa portal,3-5 km
+A00490,C06,2026,3,F,70,2.36,A pie,Secundaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00491,C06,2026,2,M,56,0.33,A pie,Secundaria,Hogar,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00492,C06,2026,2,F,54,2.65,Bus,Primaria completa,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00493,C06,2026,2,M,51,1.53,A pie,Primaria incompleta,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00494,C06,2026,3,M,66,1.85,A pie,Secundaria,Empleo informal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00495,C06,2026,3,F,64,2.1,Moto/Taxi,Primaria completa,Hogar,4,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00496,C06,2026,2,F,54,1.66,A pie,Primaria incompleta,Empleo informal,1,1,1,3 · Ausentismo persistente,Usa portal,1-2 km
+A00497,C06,2026,3,M,64,0.6,A pie,Secundaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00498,C06,2026,1,M,47,1.71,Moto/Taxi,Secundaria,Empleo informal,0,1,0,1 · Asistencia regular,No usa portal,1-2 km
+A00499,C06,2026,2,M,57,2.62,A pie,Primaria incompleta,Empleo informal,3,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00500,C06,2026,2,F,57,6.76,Bus,Primaria completa,Empleo informal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00501,C06,2026,2,F,54,2.2,A pie,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00502,C06,2026,1,F,44,1.85,A pie,Secundaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00503,C06,2026,2,M,50,0.3,A pie,No registrado,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00504,C06,2026,1,F,39,3.25,Vehículo propio,Secundaria,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00505,C06,2026,1,M,41,1.85,A pie,Primaria completa,Hogar,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00506,C06,2026,1,M,43,4.75,Bus,Primaria completa,Empleo informal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00507,C06,2026,2,M,50,2.66,Bus,Primaria incompleta,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00508,C07,2026,3,M,68,5.46,Bus,Secundaria,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00509,C07,2026,3,F,67,4.37,Bus,No registrado,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00510,C07,2026,3,F,69,2.07,A pie,Primaria completa,Hogar,0,1,0,1 · Asistencia regular,No usa portal,2-3 km
+A00511,C07,2026,3,F,66,2.23,A pie,Secundaria,Empleo informal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00512,C07,2026,2,F,58,5.45,Bus,Secundaria,Hogar,3,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00513,C07,2026,3,F,68,7.71,Bus,Secundaria,Empleo formal,0,1,0,3 · Ausentismo persistente,No usa portal,5-8 km
+A00514,C07,2026,2,F,49,1.28,Bus,Secundaria,Hogar,2,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00515,C07,2026,3,F,66,2.77,Bus,Primaria incompleta,Empleo informal,4,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00516,C07,2026,1,M,38,2.88,Bus,Secundaria,Hogar,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00517,C07,2026,1,F,38,2.53,A pie,Universitaria,Empleo informal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00518,C07,2026,2,M,54,4.08,Bus,Primaria completa,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00519,C07,2026,2,M,51,2.14,A pie,Primaria incompleta,Empleo formal,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00520,C07,2026,1,M,43,5.24,Moto/Taxi,Secundaria,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00521,C07,2026,3,M,64,2.02,Bus,Primaria completa,Hogar,1,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00522,C07,2026,1,F,44,3.94,Bus,Secundaria,Empleo informal,1,1,0,3 · Ausentismo persistente,No usa portal,3-5 km
+A00523,C07,2026,2,M,51,8.81,Bus,Primaria completa,Empleo formal,1,0,0,3 · Ausentismo persistente,No usa portal,>8 km
+A00524,C07,2026,1,M,42,12.09,Bus,Primaria completa,Empleo informal,0,1,0,3 · Ausentismo persistente,No usa portal,>8 km
+A00525,C07,2026,2,F,55,4.5,A pie,Secundaria,Empleo informal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,3-5 km
+A00526,C07,2026,3,M,69,2.54,A pie,Primaria completa,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00527,C07,2026,2,F,52,2.01,Vehículo propio,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00528,C07,2026,2,M,54,3.72,Moto/Taxi,Primaria incompleta,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00529,C07,2026,3,F,63,4.43,Moto/Taxi,Secundaria,Empleo formal,2,1,0,1 · Asistencia regular,No usa portal,3-5 km
+A00530,C07,2026,3,F,64,3.04,Moto/Taxi,Primaria completa,Empleo informal,1,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00531,C07,2026,3,M,71,4.31,Bus,Primaria completa,Hogar,1,0,0,1 · Asistencia regular,No usa portal,3-5 km
+A00532,C08,2026,3,F,69,1.12,Bus,Secundaria,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,1-2 km
+A00533,C08,2026,1,M,45,1.33,Bus,Secundaria,Empleo informal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,1-2 km
+A00534,C08,2026,2,F,57,4.79,Moto/Taxi,No registrado,Hogar,2,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,3-5 km
+A00535,C08,2026,3,F,67,2.26,Bus,Secundaria,Hogar,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00536,C08,2026,3,F,71,3.65,Vehículo propio,Primaria incompleta,Empleo formal,0,1,1,1 · Asistencia regular,Usa portal,3-5 km
+A00537,C08,2026,2,M,59,4.49,Bus,Secundaria,Desempleado,2,1,1,3 · Ausentismo persistente,Usa portal,3-5 km
+A00538,C08,2026,2,M,52,2.71,Bus,No registrado,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00539,C08,2026,1,M,40,1.57,Moto/Taxi,Primaria incompleta,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00540,C08,2026,1,F,42,5.75,Bus,Secundaria,Desempleado,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,5-8 km
+A00541,C08,2026,2,F,50,2.76,Moto/Taxi,Primaria completa,Empleo formal,2,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00542,C08,2026,3,F,66,0.63,A pie,Primaria completa,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00543,C08,2026,2,F,50,1.66,Bus,Primaria completa,Empleo informal,2,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,1-2 km
+A00544,C08,2026,2,F,56,2.86,A pie,Secundaria,Empleo informal,1,0,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00545,C08,2026,3,M,64,0.86,Moto/Taxi,Secundaria,Hogar,0,1,1,1 · Asistencia regular,Usa portal,<1 km
+A00546,C08,2026,3,M,69,2.5,Bus,Universitaria,Empleo formal,2,1,1,1 · Asistencia regular,Usa portal,2-3 km
+A00547,C08,2026,3,M,67,0.14,Moto/Taxi,Secundaria,Desempleado,3,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,<1 km
+A00548,C08,2026,1,F,44,0.69,A pie,Secundaria,Empleo informal,1,1,0,1 · Asistencia regular,No usa portal,<1 km
+A00549,C08,2026,1,F,43,3.04,Moto/Taxi,Primaria completa,Empleo informal,1,1,1,3 · Ausentismo persistente,Usa portal,3-5 km
+A00550,C08,2026,3,F,68,0.87,Bus,Primaria incompleta,Empleo formal,0,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,<1 km
+A00551,C08,2026,2,M,53,2.26,Vehículo propio,Universitaria,Empleo formal,1,1,0,2 · Ausentismo moderado (sube en temporada),No usa portal,2-3 km
+A00552,C08,2026,2,F,58,7.22,Moto/Taxi,Primaria completa,Empleo formal,0,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,5-8 km
+A00553,C08,2026,1,F,39,4.43,Vehículo propio,Primaria completa,Empleo informal,0,1,0,3 · Ausentismo persistente,No usa portal,3-5 km
+A00554,C08,2026,2,F,51,5.75,Vehículo propio,Primaria completa,Empleo formal,0,1,0,1 · Asistencia regular,No usa portal,5-8 km
+A00555,C08,2026,1,F,46,2.89,Bus,Secundaria,Empleo formal,1,1,1,2 · Ausentismo moderado (sube en temporada),Usa portal,2-3 km
+A00556,C08,2026,2,M,54,5.63,A pie,Primaria incompleta,Empleo informal,4,1,1,3 · Ausentismo persistente,Usa portal,5-8 km

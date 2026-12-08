@@ -1,0 +1,90 @@
+table fact_alumno_mes
+	lineageTag: c0c39a02-691f-546a-8eb6-51326dfa90a3
+
+	column alumno_id
+		dataType: string
+		lineageTag: 3e825dda-d7a0-53d8-9c96-ecf538748c6f
+		summarizeBy: none
+		sourceColumn: alumno_id
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 0a4d0d78-8912-54e0-9d44-ffc0e5612e0a
+		summarizeBy: none
+		sourceColumn: anio
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 2f7b0f82-7eb5-5e49-99b9-b42844baf494
+		summarizeBy: none
+		sourceColumn: mes
+
+	column dias
+		dataType: int64
+		formatString: 0
+		lineageTag: ab7f5d0a-63a0-5102-9511-a75f224216ed
+		summarizeBy: sum
+		sourceColumn: dias
+
+	column ausencias
+		dataType: int64
+		formatString: 0
+		lineageTag: accce356-6855-5bbd-82c2-f82127063d7e
+		summarizeBy: sum
+		sourceColumn: ausencias
+
+	column tasa_ausencia
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 90380fff-a80f-5196-b507-235bebeb05c3
+		summarizeBy: sum
+		sourceColumn: tasa_ausencia
+
+	column cronico_mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b6d11b8-8b92-554f-9062-4ec33c2d94e1
+		summarizeBy: sum
+		sourceColumn: cronico_mes
+
+	column cronico_mes_siguiente
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 14169ffb-71e8-5100-8749-097194680211
+		summarizeBy: sum
+		sourceColumn: cronico_mes_siguiente
+
+	column probabilidad
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 3df3512d-8537-59d9-b2b9-3e0d37354a3e
+		summarizeBy: sum
+		sourceColumn: probabilidad
+
+	column semaforo
+		dataType: string
+		lineageTag: 1bd5f6e3-c54d-5aa6-94fb-d77f140a33af
+		summarizeBy: none
+		sourceColumn: semaforo
+
+	column mes_nombre
+		dataType: string
+		lineageTag: c51165bf-2bc8-5455-a08d-7631ebbe6c9b
+		summarizeBy: none
+		sourceColumn: mes_nombre
+		sortByColumn: mes
+
+	partition fact_alumno_mes = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "fact_alumno_mes.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"alumno_id", type text}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"dias", Int64.Type}, {"ausencias", Int64.Type}, {"tasa_ausencia", type number}, {"cronico_mes", Int64.Type}, {"cronico_mes_siguiente", type number}, {"probabilidad", type number}, {"semaforo", type text}, {"mes_nombre", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

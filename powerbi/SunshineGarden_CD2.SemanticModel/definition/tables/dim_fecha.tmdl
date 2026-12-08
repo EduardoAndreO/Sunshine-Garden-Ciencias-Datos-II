@@ -1,0 +1,76 @@
+table dim_fecha
+	lineageTag: 391a52fb-c46c-5324-a207-9ee8158ccfde
+
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 301c78a4-46fa-5f22-b8f5-32bc3b11ec0f
+		summarizeBy: none
+		sourceColumn: fecha
+
+		variation Variation
+			isDefault
+			relationship: 41495a91-a5e3-4be6-8870-2931297207c7
+			defaultHierarchy: LocalDateTable_5d8a1a99-1025-4614-beab-5a5bc2561aa6.'Jerarquía de fechas'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: c9b5eb36-7fa8-59a2-95fc-52ad9ff910fa
+		summarizeBy: sum
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: cb430dbb-2a65-523f-92c8-d3980539455f
+		summarizeBy: sum
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column dia_semana
+		dataType: int64
+		formatString: 0
+		lineageTag: 9aeee86b-1192-5515-add3-f2fef4b857fc
+		summarizeBy: sum
+		sourceColumn: dia_semana
+
+		annotation SummarizationSetBy = Automatic
+
+	column lluvia_mm
+		dataType: double
+		formatString: #,0.00
+		lineageTag: c6d4d4cb-66ce-5191-a292-da9b9879055a
+		summarizeBy: sum
+		sourceColumn: lluvia_mm
+
+	column mes_nombre
+		dataType: string
+		lineageTag: 9c855f3e-0947-5994-9536-3277970abfd9
+		summarizeBy: none
+		sourceColumn: mes_nombre
+		sortByColumn: mes
+
+	column dia_nombre
+		dataType: string
+		lineageTag: 41c1b47a-72da-5507-9b52-0bea341bbe58
+		summarizeBy: none
+		sourceColumn: dia_nombre
+
+	partition dim_fecha = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "dim_fecha.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"fecha", type date}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"dia_semana", Int64.Type}, {"lluvia_mm", type number}, {"mes_nombre", type text}, {"dia_nombre", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

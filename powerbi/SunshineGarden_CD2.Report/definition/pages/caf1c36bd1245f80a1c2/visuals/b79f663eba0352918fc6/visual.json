@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "b79f663eba0352918fc6",
+  "position": {
+    "x": 20,
+    "y": 205,
+    "z": 7000,
+    "width": 860,
+    "height": 500,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_riesgo_octubre"
+                    }
+                  },
+                  "Property": "alumno_id"
+                }
+              },
+              "queryRef": "fact_riesgo_octubre.alumno_id",
+              "nativeQueryRef": "alumno_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_centro"
+                    }
+                  },
+                  "Property": "nombre"
+                }
+              },
+              "queryRef": "dim_centro.nombre",
+              "nativeQueryRef": "nombre"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_riesgo_octubre"
+                    }
+                  },
+                  "Property": "semaforo"
+                }
+              },
+              "queryRef": "fact_riesgo_octubre.semaforo",
+              "nativeQueryRef": "semaforo"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fact_riesgo_octubre"
+                        }
+                      },
+                      "Property": "probabilidad"
+                    }
+                  },
+                  "Function": 4
+                }
+              },
+              "queryRef": "Max(fact_riesgo_octubre.probabilidad)",
+              "nativeQueryRef": "Riesgo"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_riesgo_octubre"
+                    }
+                  },
+                  "Property": "motivos"
+                }
+              },
+              "queryRef": "fact_riesgo_octubre.motivos",
+              "nativeQueryRef": "motivos"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_riesgo_octubre"
+                    }
+                  },
+                  "Property": "accion_recomendada"
+                }
+              },
+              "queryRef": "fact_riesgo_octubre.accion_recomendada",
+              "nativeQueryRef": "accion_recomendada"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_riesgo_octubre"
+                    }
+                  },
+                  "Property": "resultado_real"
+                }
+              },
+              "queryRef": "fact_riesgo_octubre.resultado_real",
+              "nativeQueryRef": "resultado_real"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Alumnos a contactar (ordene por Riesgo)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

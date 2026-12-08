@@ -1,0 +1,174 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "c9b0c2c28e9c5cd6a8a0",
+  "position": {
+    "x": 20,
+    "y": 205,
+    "z": 5000,
+    "width": 740,
+    "height": 200,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "metricas_modelos"
+                    }
+                  },
+                  "Property": "Modelo"
+                }
+              },
+              "queryRef": "metricas_modelos.Modelo",
+              "nativeQueryRef": "Modelo"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "metricas_modelos"
+                        }
+                      },
+                      "Property": "Recall"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(metricas_modelos.Recall)",
+              "nativeQueryRef": "Recall"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "metricas_modelos"
+                        }
+                      },
+                      "Property": "Precision"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(metricas_modelos.Precision)",
+              "nativeQueryRef": "Precision"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "metricas_modelos"
+                        }
+                      },
+                      "Property": "F1"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(metricas_modelos.F1)",
+              "nativeQueryRef": "F1"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "metricas_modelos"
+                        }
+                      },
+                      "Property": "PR_AUC"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(metricas_modelos.PR_AUC)",
+              "nativeQueryRef": "PR_AUC"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "metricas_modelos"
+                        }
+                      },
+                      "Property": "ROC_AUC"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(metricas_modelos.ROC_AUC)",
+              "nativeQueryRef": "ROC_AUC"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "metricas_modelos"
+                        }
+                      },
+                      "Property": "Pct_marcados"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(metricas_modelos.Pct_marcados)",
+              "nativeQueryRef": "Pct_marcados"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Comparación en el conjunto de prueba 2026'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

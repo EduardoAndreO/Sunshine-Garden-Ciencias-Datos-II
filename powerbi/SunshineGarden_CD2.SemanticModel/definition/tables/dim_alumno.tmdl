@@ -1,0 +1,118 @@
+table dim_alumno
+	lineageTag: 03a7169c-d33f-59a8-8a94-1950f44d03af
+
+	column alumno_id
+		dataType: string
+		lineageTag: f52e3318-d3b6-5d6e-a843-87072bf131dd
+		summarizeBy: none
+		sourceColumn: alumno_id
+
+	column centro_id
+		dataType: string
+		lineageTag: 6ab0ddcd-4468-52af-8e49-85c9cccfe048
+		summarizeBy: none
+		sourceColumn: centro_id
+
+	column anio_lectivo
+		dataType: int64
+		formatString: 0
+		lineageTag: 42ece7f5-f810-5281-a4cf-1243935bad55
+		summarizeBy: none
+		sourceColumn: anio_lectivo
+
+	column grado
+		dataType: int64
+		formatString: 0
+		lineageTag: bcbbe4bf-276e-51a7-aeb1-bce41725d1ad
+		summarizeBy: none
+		sourceColumn: grado
+
+	column sexo
+		dataType: string
+		lineageTag: f7def330-ffed-5763-9249-ceb563264171
+		summarizeBy: none
+		sourceColumn: sexo
+
+	column edad_meses
+		dataType: int64
+		formatString: 0
+		lineageTag: f40a6d09-fd42-5a87-b5df-7a901d84e601
+		summarizeBy: sum
+		sourceColumn: edad_meses
+
+	column distancia_km
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 1cd4c035-70ea-51e8-bb44-e9c437c06851
+		summarizeBy: sum
+		sourceColumn: distancia_km
+
+	column medio_transporte
+		dataType: string
+		lineageTag: e5eea03a-96d7-5d03-b790-f26ecab48f92
+		summarizeBy: none
+		sourceColumn: medio_transporte
+
+	column nivel_educativo
+		dataType: string
+		lineageTag: 837ea42d-622d-5456-8cf0-676cb7493a1a
+		summarizeBy: none
+		sourceColumn: nivel_educativo
+
+	column ocupacion
+		dataType: string
+		lineageTag: 21a24f4e-e42a-5a8c-9bec-c8692d12a96e
+		summarizeBy: none
+		sourceColumn: ocupacion
+
+	column num_hermanos
+		dataType: int64
+		formatString: 0
+		lineageTag: 63a0bf62-75e0-54d1-9222-b14150bed595
+		summarizeBy: sum
+		sourceColumn: num_hermanos
+
+	column tiene_telefono
+		dataType: int64
+		formatString: 0
+		lineageTag: d7ff110a-a32c-5be3-b5fc-fe1a4b839380
+		summarizeBy: sum
+		sourceColumn: tiene_telefono
+
+	column usa_portal
+		dataType: int64
+		formatString: 0
+		lineageTag: 95961c5c-a6af-5259-a5b5-5e784bdff85e
+		summarizeBy: sum
+		sourceColumn: usa_portal
+
+	column segmento_nombre
+		dataType: string
+		lineageTag: 536d23a2-ef45-5ddb-8c2d-6d064499ca7c
+		summarizeBy: none
+		sourceColumn: segmento_nombre
+
+	column portal
+		dataType: string
+		lineageTag: fa86a5d4-3db6-5fea-a9f6-47664f943d96
+		summarizeBy: none
+		sourceColumn: portal
+
+	column rango_distancia
+		dataType: string
+		lineageTag: 0ce154d6-617a-58d7-9001-15452a1ccab3
+		summarizeBy: none
+		sourceColumn: rango_distancia
+
+	partition dim_alumno = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "dim_alumno.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"alumno_id", type text}, {"centro_id", type text}, {"anio_lectivo", Int64.Type}, {"grado", Int64.Type}, {"sexo", type text}, {"edad_meses", Int64.Type}, {"distancia_km", type number}, {"medio_transporte", type text}, {"nivel_educativo", type text}, {"ocupacion", type text}, {"num_hermanos", Int64.Type}, {"tiene_telefono", Int64.Type}, {"usa_portal", Int64.Type}, {"segmento_nombre", type text}, {"portal", type text}, {"rango_distancia", type text}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,107 @@
+table metricas_modelos
+	lineageTag: b40ebf4b-3906-5ee4-80e7-c01acb9795e0
+
+	column orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e6d91d62-55b7-55d4-b862-c175ba2201db
+		summarizeBy: none
+		sourceColumn: orden
+
+	column Modelo
+		dataType: string
+		lineageTag: 67361f5f-211e-5b42-ad5a-4ca2a272c581
+		summarizeBy: none
+		sourceColumn: Modelo
+		sortByColumn: orden
+
+	column Umbral
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 549f5e9f-1242-599f-9549-5b7522e206dd
+		summarizeBy: sum
+		sourceColumn: Umbral
+
+	column Recall
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 1e70be41-53c8-5414-879a-9d13ebeac337
+		summarizeBy: sum
+		sourceColumn: Recall
+
+	column Precision
+		dataType: double
+		formatString: 0.0%
+		lineageTag: b2950427-a8e9-530c-bbb5-4a46c8380730
+		summarizeBy: sum
+		sourceColumn: Precision
+
+	column F1
+		dataType: double
+		formatString: #,0.00
+		lineageTag: bd635f6c-9066-5292-a867-d45f39e31324
+		summarizeBy: sum
+		sourceColumn: F1
+
+	column ROC_AUC
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b77df28e-c5d3-5969-ad76-ec05d2700a0f
+		summarizeBy: sum
+		sourceColumn: ROC_AUC
+
+	column PR_AUC
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0bc3c09b-9df2-5b6a-b1d3-48167f0bc897
+		summarizeBy: sum
+		sourceColumn: PR_AUC
+
+	column Pct_marcados
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 61df2269-cbe1-5fa0-947d-afcf0ea09782
+		summarizeBy: sum
+		sourceColumn: Pct_marcados
+
+	column VP
+		dataType: int64
+		formatString: 0
+		lineageTag: 015bdd2a-4314-5319-bf52-2585a5e5976a
+		summarizeBy: sum
+		sourceColumn: VP
+
+	column FP
+		dataType: int64
+		formatString: 0
+		lineageTag: 025e5d39-8e69-5392-8f50-76f3184bb598
+		summarizeBy: sum
+		sourceColumn: FP
+
+	column FN
+		dataType: int64
+		formatString: 0
+		lineageTag: acf05141-8a84-56c7-b358-9678cbd5d7f2
+		summarizeBy: sum
+		sourceColumn: FN
+
+	column VN
+		dataType: int64
+		formatString: 0
+		lineageTag: 540ec294-3f54-5359-a85d-205381226cba
+		summarizeBy: sum
+		sourceColumn: VN
+
+	partition metricas_modelos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "metricas_modelos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"orden", Int64.Type}, {"Modelo", type text}, {"Umbral", type number}, {"Recall", type number}, {"Precision", type number}, {"F1", type number}, {"ROC_AUC", type number}, {"PR_AUC", type number}, {"Pct_marcados", type number}, {"VP", Int64.Type}, {"FP", Int64.Type}, {"FN", Int64.Type}, {"VN", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

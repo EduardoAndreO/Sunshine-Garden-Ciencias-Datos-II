@@ -1,0 +1,30 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-ES
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["dim_centro","dim_alumno","dim_fecha","fact_asistencia","fact_alumno_mes","fact_riesgo_octubre","metricas_modelos","ganancia_lista","importancia_variables","segmentos","Medidas","CarpetaDatos"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_centro
+ref table dim_alumno
+ref table dim_fecha
+ref table fact_asistencia
+ref table fact_alumno_mes
+ref table fact_riesgo_octubre
+ref table metricas_modelos
+ref table ganancia_lista
+ref table importancia_variables
+ref table segmentos
+ref table Medidas
+ref table DateTableTemplate_002d9c24-0e12-400b-8aee-5f067c032877
+ref table LocalDateTable_5d8a1a99-1025-4614-beab-5a5bc2561aa6
+
+ref cultureInfo es-ES
+

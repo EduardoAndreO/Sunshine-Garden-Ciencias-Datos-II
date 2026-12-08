@@ -1,0 +1,103 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "347860d9af4e5d79bda0",
+  "position": {
+    "x": 775,
+    "y": 205,
+    "z": 6000,
+    "height": 200,
+    "width": 485,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ganancia_lista"
+                    }
+                  },
+                  "Property": "lista_pct"
+                }
+              },
+              "queryRef": "ganancia_lista.lista_pct",
+              "nativeQueryRef": "lista_pct",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ganancia_lista"
+                        }
+                      },
+                      "Property": "captura_modelo"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ganancia_lista.captura_modelo)",
+              "nativeQueryRef": "Modelo"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "ganancia_lista"
+                        }
+                      },
+                      "Property": "captura_azar"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(ganancia_lista.captura_azar)",
+              "nativeQueryRef": "Al azar"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Curva de ganancia: % de casos captados vs % de la lista'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

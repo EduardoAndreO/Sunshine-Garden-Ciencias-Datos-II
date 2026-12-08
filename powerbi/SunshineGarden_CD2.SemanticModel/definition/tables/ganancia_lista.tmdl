@@ -1,0 +1,43 @@
+table ganancia_lista
+	lineageTag: a725c28e-a1ad-50c0-84d4-900f3b486eaf
+
+	column lista_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 1c1b6cdd-4f15-5e27-9593-00f35f9738c8
+		summarizeBy: none
+		sourceColumn: lista_pct
+
+	column captura_modelo
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7de2bc08-bd86-5ee1-a93f-f98a4240f8f2
+		summarizeBy: sum
+		sourceColumn: captura_modelo
+
+	column captura_azar
+		dataType: double
+		formatString: 0.0%
+		lineageTag: bd2aa289-b91e-50e5-8074-95d1fc89b0b5
+		summarizeBy: sum
+		sourceColumn: captura_azar
+
+	column precision_lista
+		dataType: double
+		formatString: 0.0%
+		lineageTag: dfff5a73-6237-563b-b6f8-3869aed5e38f
+		summarizeBy: sum
+		sourceColumn: precision_lista
+
+	partition ganancia_lista = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "ganancia_lista.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"lista_pct", Int64.Type}, {"captura_modelo", type number}, {"captura_azar", type number}, {"precision_lista", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,77 @@
+table segmentos
+	lineageTag: fb17030a-2af7-5180-97d0-3170f8463dbe
+
+	column segmento_nombre
+		dataType: string
+		lineageTag: 5344717e-966f-57a1-b974-5b1865dad6fd
+		summarizeBy: none
+		sourceColumn: segmento_nombre
+
+	column alumnos
+		dataType: int64
+		formatString: 0
+		lineageTag: a3e10b60-9d38-50d3-a934-ac2d340679a6
+		summarizeBy: sum
+		sourceColumn: alumnos
+
+	column tasa_anual
+		dataType: double
+		formatString: 0.0%
+		lineageTag: b6513030-2b7b-585d-85b6-42e97ce38153
+		summarizeBy: sum
+		sourceColumn: tasa_anual
+
+	column tasa_temporada_alta
+		dataType: double
+		formatString: 0.0%
+		lineageTag: a24c2a0a-a27e-5457-966c-667ce1b500dd
+		summarizeBy: sum
+		sourceColumn: tasa_temporada_alta
+
+	column tasa_temporada_baja
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 65de270f-1ab0-5910-889c-ba8bee603da9
+		summarizeBy: sum
+		sourceColumn: tasa_temporada_baja
+
+	column prop_lunes_viernes
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 26514552-a8a2-51ae-9801-7dd31ac87be2
+		summarizeBy: sum
+		sourceColumn: prop_lunes_viernes
+
+	column prop_injustificadas
+		dataType: double
+		formatString: 0.0%
+		lineageTag: fd00885d-553e-51c3-8c85-3d7c1a54c20d
+		summarizeBy: sum
+		sourceColumn: prop_injustificadas
+
+	column racha_max
+		dataType: double
+		formatString: #,0.00
+		lineageTag: aa3c9523-fc1a-53cc-8cf4-82c6ab18d892
+		summarizeBy: sum
+		sourceColumn: racha_max
+
+	column tasa_tardanza
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 7ac8c5ce-0219-5d85-b5da-119277172a64
+		summarizeBy: sum
+		sourceColumn: tasa_tardanza
+
+	partition segmentos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "segmentos.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"segmento_nombre", type text}, {"alumnos", Int64.Type}, {"tasa_anual", type number}, {"tasa_temporada_alta", type number}, {"tasa_temporada_baja", type number}, {"prop_lunes_viernes", type number}, {"prop_injustificadas", type number}, {"racha_max", type number}, {"tasa_tardanza", type number}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

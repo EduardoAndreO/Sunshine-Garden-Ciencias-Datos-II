@@ -1,0 +1,25 @@
+relationship d85904c8-2f5a-53d5-a9aa-769ef2804586
+	fromColumn: fact_asistencia.alumno_id
+	toColumn: dim_alumno.alumno_id
+
+relationship 2dd6537d-2671-5926-a0fc-cbfd9cf68b4a
+	fromColumn: fact_asistencia.fecha
+	toColumn: dim_fecha.fecha
+
+relationship 4eb7fdb0-e8da-5224-b2f0-f2ffa6c49880
+	fromColumn: dim_alumno.centro_id
+	toColumn: dim_centro.centro_id
+
+relationship 8ab3027b-ecb2-58b5-8606-9527e9ff3988
+	fromColumn: fact_alumno_mes.alumno_id
+	toColumn: dim_alumno.alumno_id
+
+relationship 21b2e511-164d-56ce-9f70-e1cb41cee8ac
+	fromColumn: fact_riesgo_octubre.alumno_id
+	toColumn: dim_alumno.alumno_id
+
+relationship 41495a91-a5e3-4be6-8870-2931297207c7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: dim_fecha.fecha
+	toColumn: LocalDateTable_5d8a1a99-1025-4614-beab-5a5bc2561aa6.Date
+

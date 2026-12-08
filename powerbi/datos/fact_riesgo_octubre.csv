@@ -1,0 +1,174 @@
+alumno_id,centro_id,mes,mes_pronosticado,tasa_ausencia,probabilidad,semaforo,motivos,accion_recomendada,resultado_real,orden_semaforo
+A00524,C07,10,11,0.2105263157894736,0.9926385530655034,Rojo,faltó 21% de los días este mes; 8 meses crónicos previos este año; vive a 12.1 km,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00537,C08,10,11,0.3684210526315789,0.992566828244757,Rojo,faltó 37% de los días este mes; 8 meses crónicos previos este año; racha de 5 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00523,C07,10,11,0.4736842105263157,0.9828745039202572,Rojo,faltó 47% de los días este mes; 5 meses crónicos previos este año; racha de 7 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00513,C07,10,11,0.3157894736842105,0.9787076730509208,Rojo,faltó 32% de los días este mes; 7 meses crónicos previos este año; racha de 4 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00405,C01,10,11,0.4444444444444444,0.9700688502236076,Rojo,faltó 44% de los días este mes; 8 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00522,C07,10,11,0.1052631578947368,0.9666229043310892,Rojo,faltó 11% de los días este mes; 8 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00556,C08,10,11,0.1052631578947368,0.9663827412203106,Rojo,faltó 11% de los días este mes; 7 meses crónicos previos este año; vive a 5.6 km,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00549,C08,10,11,0.4736842105263157,0.9613261201729072,Rojo,faltó 47% de los días este mes; 8 meses crónicos previos este año; racha de 5 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00489,C05,10,11,0.2105263157894736,0.9473521593748554,Rojo,faltó 21% de los días este mes; 6 meses crónicos previos este año; llega en bus,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00496,C06,10,11,0.2631578947368421,0.9365759854324628,Rojo,faltó 26% de los días este mes; 7 meses crónicos previos este año; 5 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00419,C02,10,11,0.2105263157894736,0.934701484919524,Rojo,faltó 21% de los días este mes; 7 meses crónicos previos este año; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00508,C07,10,11,0.2631578947368421,0.929893284507432,Rojo,faltó 26% de los días este mes; 6 meses crónicos previos este año; vive a 5.5 km,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00547,C08,10,11,0.3157894736842105,0.929402552343607,Rojo,faltó 32% de los días este mes; 6 meses crónicos previos este año; racha de 4 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00553,C08,10,11,0.1578947368421052,0.9168074223915412,Rojo,faltó 16% de los días este mes; 7 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00465,C04,10,11,0.2631578947368421,0.915560801835164,Rojo,faltó 26% de los días este mes; 7 meses crónicos previos este año; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00538,C08,10,11,0.1052631578947368,0.9147931757562184,Rojo,faltó 11% de los días este mes; 5 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00540,C08,10,11,0.2105263157894736,0.9105651747900756,Rojo,faltó 21% de los días este mes; 4 meses crónicos previos este año; vive a 5.8 km,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00555,C08,10,11,0.1666666666666666,0.8948492884702297,Rojo,faltó 17% de los días este mes; 7 meses crónicos previos este año; llega en bus,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00533,C08,10,11,0.1052631578947368,0.8809738515001697,Rojo,faltó 11% de los días este mes; 4 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00518,C07,10,11,0.1578947368421052,0.8786987513685713,Rojo,faltó 16% de los días este mes; 6 meses crónicos previos este año; llega en bus,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00512,C07,10,11,0.1052631578947368,0.8682498758286792,Rojo,faltó 11% de los días este mes; 5 meses crónicos previos este año; vive a 5.5 km,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00511,C07,10,11,0.1578947368421052,0.8537697010470141,Rojo,faltó 16% de los días este mes; 5 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00482,C05,10,11,0.0526315789473684,0.8504628383141025,Rojo,4 meses crónicos previos este año; llega a pie; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,1
+A00418,C02,10,11,0.3684210526315789,0.8450922546323255,Rojo,faltó 37% de los días este mes; 5 meses crónicos previos este año; racha de 4 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00550,C08,10,11,0.2105263157894736,0.8426440553806152,Rojo,faltó 21% de los días este mes; 5 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00528,C07,10,11,0.1052631578947368,0.8407468218358684,Rojo,faltó 11% de los días este mes; 5 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,1
+A00434,C03,10,11,0.1578947368421052,0.8354825335282798,Rojo,faltó 16% de los días este mes; 7 meses crónicos previos este año; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00395,C01,10,11,0.1052631578947368,0.8296002116248421,Rojo,faltó 11% de los días este mes; 4 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00433,C03,10,11,0.0526315789473684,0.8275979469372117,Rojo,4 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,1
+A00541,C08,10,11,0.0526315789473684,0.8272149085422583,Rojo,6 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00502,C06,10,11,0.1052631578947368,0.8209081412091261,Rojo,faltó 11% de los días este mes; 5 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00495,C06,10,11,0.2105263157894736,0.8167545506111111,Rojo,faltó 21% de los días este mes; 5 meses crónicos previos este año; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00515,C07,10,11,0.1578947368421052,0.8131578869935598,Rojo,faltó 16% de los días este mes; 4 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00517,C07,10,11,0.0526315789473684,0.802138588473842,Rojo,4 meses crónicos previos este año; llega a pie; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00552,C08,10,11,0.4210526315789473,0.8011933979369136,Rojo,faltó 42% de los días este mes; 3 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00520,C07,10,11,0.2105263157894736,0.79748012176526,Rojo,faltó 21% de los días este mes; 5 meses crónicos previos este año; vive a 5.2 km,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00453,C04,10,11,0.1578947368421052,0.7957425034624698,Rojo,faltó 16% de los días este mes; 5 meses crónicos previos este año; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00401,C01,10,11,0.0526315789473684,0.7831648911480364,Rojo,5 meses crónicos previos este año,Coordinar apoyo de transporte u horario con la familia,No crónico,1
+A00548,C08,10,11,0.2631578947368421,0.7809773393435682,Rojo,faltó 26% de los días este mes; 3 meses crónicos previos este año; 4 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00506,C06,10,11,0.0526315789473684,0.7768815783398154,Rojo,5 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00500,C06,10,11,0.0526315789473684,0.7751959487441874,Rojo,4 meses crónicos previos este año; vive a 6.8 km; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00535,C08,10,11,0.2631578947368421,0.7718762989850565,Rojo,faltó 26% de los días este mes; 4 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00486,C05,10,11,0.0,0.7580425235429884,Rojo,3 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00543,C08,10,11,0.2631578947368421,0.7561382673734939,Rojo,faltó 26% de los días este mes; 3 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00544,C08,10,11,0.1052631578947368,0.7499800041104029,Rojo,faltó 11% de los días este mes; 2 meses crónicos previos este año; llega a pie,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00514,C07,10,11,0.0526315789473684,0.7395759880130924,Rojo,3 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00507,C06,10,11,0.0555555555555555,0.7357078291619953,Rojo,3 meses crónicos previos este año; llega en bus; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,1
+A00444,C03,10,11,0.1578947368421052,0.7267574322863914,Rojo,faltó 16% de los días este mes; 4 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00526,C07,10,11,0.1578947368421052,0.7252841990708634,Rojo,faltó 16% de los días este mes; 4 meses crónicos previos este año; llega a pie,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00456,C04,10,11,0.2777777777777778,0.7242001006034215,Rojo,faltó 28% de los días este mes; 5 meses crónicos previos este año; llega en bus,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00534,C08,10,11,0.1578947368421052,0.7143838398583887,Rojo,faltó 16% de los días este mes; 3 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,1
+A00429,C02,10,11,0.1052631578947368,0.7132492033989538,Rojo,faltó 11% de los días este mes; 5 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00509,C07,10,11,0.0526315789473684,0.707247487593428,Rojo,3 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00505,C06,10,11,0.1578947368421052,0.6995671885688707,Rojo,faltó 16% de los días este mes; 3 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00551,C08,10,11,0.0526315789473684,0.6975480839725754,Rojo,5 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,1
+A00492,C06,10,11,0.1052631578947368,0.6855627121599333,Rojo,faltó 11% de los días este mes; 4 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,Crónico,1
+A00539,C08,10,11,0.1052631578947368,0.6821964064649553,Rojo,faltó 11% de los días este mes; 3 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00400,C01,10,11,0.0526315789473684,0.6801357024401972,Rojo,3 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,1
+A00441,C03,10,11,0.1578947368421052,0.6783050280565629,Rojo,faltó 16% de los días este mes; 2 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00478,C05,10,11,0.0,0.6750242469512536,Rojo,2 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00504,C06,10,11,0.1764705882352941,0.6708189205827875,Rojo,faltó 18% de los días este mes; 5 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,No crónico,1
+A00394,C01,10,11,0.0,0.6707039289450877,Rojo,4 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00498,C06,10,11,0.2105263157894736,0.6669824497712583,Rojo,faltó 21% de los días este mes; 4 faltas sin justificar; la familia no usa el portal,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00473,C05,10,11,0.0526315789473684,0.6656623388844903,Rojo,3 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,1
+A00446,C03,10,11,0.1052631578947368,0.6547055734202603,Rojo,faltó 11% de los días este mes; 4 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,1
+A00475,C05,10,11,0.1052631578947368,0.6523699934743675,Rojo,faltó 11% de los días este mes; 4 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,Crónico,1
+A00387,C01,10,11,0.2631578947368421,0.6503194208211823,Rojo,faltó 26% de los días este mes; 4 meses crónicos previos este año; racha de 3 días seguidos ausente,Llamar al encargado esta semana y acordar compromiso,Crónico,1
+A00493,C06,10,11,0.1052631578947368,0.6415779620387904,Rojo,faltó 11% de los días este mes; 2 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,Crónico,1
+A00531,C07,10,11,0.1052631578947368,0.6378693362256043,Amarillo,faltó 11% de los días este mes; llega en bus; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00385,C01,10,11,0.1052631578947368,0.6352337506954846,Amarillo,faltó 11% de los días este mes; 3 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00455,C04,10,11,0.0,0.6349755035259663,Amarillo,5 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00485,C05,10,11,0.0526315789473684,0.630406924857944,Amarillo,2 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00487,C05,10,11,0.1578947368421052,0.6301356962326856,Amarillo,faltó 16% de los días este mes; 4 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00417,C02,10,11,0.1176470588235294,0.6257846661011928,Amarillo,faltó 12% de los días este mes; 5 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,Crónico,2
+A00510,C07,10,11,0.1666666666666666,0.6212941717747499,Amarillo,faltó 17% de los días este mes; llega a pie; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00450,C03,10,11,0.1052631578947368,0.6210284041437321,Amarillo,faltó 11% de los días este mes; 3 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00516,C07,10,11,0.0,0.6157954343211193,Amarillo,3 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00443,C03,10,11,0.1052631578947368,0.5882083762229131,Amarillo,faltó 11% de los días este mes; 3 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00525,C07,10,11,0.1578947368421052,0.5856180162293136,Amarillo,faltó 16% de los días este mes; llega a pie,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00470,C04,10,11,0.0526315789473684,0.5844639127586319,Amarillo,4 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,Crónico,2
+A00406,C02,10,11,0.0526315789473684,0.5827045804539324,Amarillo,3 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00451,C04,10,11,0.0,0.5818479856160178,Amarillo,3 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00519,C07,10,11,0.1052631578947368,0.5813550182269843,Amarillo,faltó 11% de los días este mes; llega a pie,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00546,C08,10,11,0.1578947368421052,0.5730947209099239,Amarillo,faltó 16% de los días este mes; llega en bus; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00474,C05,10,11,0.2222222222222222,0.5691231555627752,Amarillo,faltó 22% de los días este mes; 3 faltas sin justificar; la familia no usa el portal,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00481,C05,10,11,0.2105263157894736,0.5661878519703445,Amarillo,faltó 21% de los días este mes; 4 faltas sin justificar; la familia no usa el portal,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00499,C06,10,11,0.0,0.5365620942599735,Amarillo,llega a pie,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00483,C05,10,11,0.0526315789473684,0.5363932462504868,Amarillo,historial y contexto del hogar,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00529,C07,10,11,0.1578947368421052,0.5359666091470712,Amarillo,faltó 16% de los días este mes; 2 faltas sin justificar; la familia no usa el portal,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00472,C05,10,11,0.0,0.5334342741946777,Amarillo,2 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00396,C01,10,11,0.1578947368421052,0.5271882978328641,Amarillo,faltó 16% de los días este mes; 3 meses crónicos previos este año; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00554,C08,10,11,0.0526315789473684,0.5244819931996307,Amarillo,vive a 5.8 km; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00542,C08,10,11,0.0526315789473684,0.5243587653464894,Amarillo,historial y contexto del hogar,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00480,C05,10,11,0.0,0.523102170208393,Amarillo,3 meses crónicos previos este año; vive a 5.1 km; llega a pie,Coordinar apoyo de transporte u horario con la familia,Crónico,2
+A00422,C02,10,11,0.2105263157894736,0.5223968050498238,Amarillo,faltó 21% de los días este mes; llega a pie; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00501,C06,10,11,0.2105263157894736,0.5197770294503358,Amarillo,faltó 21% de los días este mes; llega a pie; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00521,C07,10,11,0.2631578947368421,0.5195130681469624,Amarillo,faltó 26% de los días este mes; llega en bus; 4 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00490,C06,10,11,0.1052631578947368,0.5181359804917659,Amarillo,faltó 11% de los días este mes; llega a pie; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00388,C01,10,11,0.1052631578947368,0.5137054449215006,Amarillo,faltó 11% de los días este mes; 2 faltas sin justificar; la familia no usa el portal,Llamar al encargado esta semana y acordar compromiso,Crónico,2
+A00424,C02,10,11,0.0526315789473684,0.5131870739925134,Amarillo,la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00464,C04,10,11,0.0526315789473684,0.5082658926354299,Amarillo,3 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00415,C02,10,11,0.0526315789473684,0.5066154351451362,Amarillo,2 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00462,C04,10,11,0.1578947368421052,0.5009021253301397,Amarillo,faltó 16% de los días este mes; 3 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,Crónico,2
+A00476,C05,10,11,0.0,0.4888336362160634,Amarillo,la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00431,C03,10,11,0.0,0.4885407272600819,Amarillo,2 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00497,C06,10,11,0.0,0.4849043307678305,Amarillo,la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00384,C01,10,11,0.0,0.479612110547337,Amarillo,4 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00423,C02,10,11,0.1052631578947368,0.4776416408373306,Amarillo,faltó 11% de los días este mes; 2 meses crónicos previos este año; la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,Crónico,2
+A00494,C06,10,11,0.0526315789473684,0.4738785375429573,Amarillo,2 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,No crónico,2
+A00408,C02,10,11,0.0526315789473684,0.4634036945350859,Amarillo,la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00503,C06,10,11,0.1052631578947368,0.4391425746462725,Amarillo,faltó 11% de los días este mes; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00428,C02,10,11,0.0526315789473684,0.4355759357077617,Amarillo,3 meses crónicos previos este año; llega en bus,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00413,C02,10,11,0.1052631578947368,0.4317267044551941,Amarillo,faltó 11% de los días este mes; 2 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00484,C05,10,11,0.0,0.4313880036914511,Amarillo,la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00463,C04,10,11,0.1578947368421052,0.4280700503171796,Amarillo,faltó 16% de los días este mes; 2 meses crónicos previos este año; 3 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00383,C01,10,11,0.0,0.4248145520383156,Amarillo,la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00398,C01,10,11,0.0526315789473684,0.4247238937037698,Amarillo,la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,Crónico,2
+A00438,C03,10,11,0.0526315789473684,0.4240605081170701,Amarillo,la familia no usa el portal,Coordinar apoyo de transporte u horario con la familia,No crónico,2
+A00439,C03,10,11,0.1052631578947368,0.4194572484389755,Amarillo,faltó 11% de los días este mes; 3 meses crónicos previos este año; la familia no usa el portal,Activar el portal de padres y enviar recordatorios,Crónico,2
+A00404,C01,10,11,0.0526315789473684,0.4181317090443392,Amarillo,2 meses crónicos previos este año,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,Crónico,2
+A00466,C04,10,11,0.1111111111111111,0.4132328352253951,Amarillo,faltó 11% de los días este mes; 2 faltas sin justificar; la familia no usa el portal,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00491,C06,10,11,0.0,0.4127393111707687,Amarillo,la familia no usa el portal,Activar el portal de padres y enviar recordatorios,No crónico,2
+A00409,C02,10,11,0.2105263157894736,0.4049313481252117,Amarillo,faltó 21% de los días este mes; 2 faltas sin justificar,Llamar al encargado esta semana y acordar compromiso,No crónico,2
+A00452,C04,10,11,0.0526315789473684,0.4002635062183776,Amarillo,2 meses crónicos previos este año; llega a pie,Mensaje preventivo al encargado y revisar al cierre de la 2.ª semana,Crónico,2
+A00412,C02,10,11,0.0,0.3858374884624475,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00389,C01,10,11,0.0555555555555555,0.3847735272309693,Verde,4 meses crónicos previos este año,Seguimiento normal,No crónico,3
+A00445,C03,10,11,0.0526315789473684,0.3822444189925374,Verde,2 meses crónicos previos este año,Seguimiento normal,No crónico,3
+A00403,C01,10,11,0.1578947368421052,0.3813840372099023,Verde,faltó 16% de los días este mes; 2 meses crónicos previos este año; llega en bus,Seguimiento normal,No crónico,3
+A00442,C03,10,11,0.1052631578947368,0.3777534133673218,Verde,faltó 11% de los días este mes; 2 meses crónicos previos este año,Seguimiento normal,Crónico,3
+A00436,C03,10,11,0.0526315789473684,0.367454342008345,Verde,2 meses crónicos previos este año,Seguimiento normal,No crónico,3
+A00435,C03,10,11,0.0,0.363065143334962,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00402,C01,10,11,0.0526315789473684,0.3586201775434473,Verde,2 meses crónicos previos este año,Seguimiento normal,Crónico,3
+A00530,C07,10,11,0.0,0.3561474306286734,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00391,C01,10,11,0.0,0.3526721571596517,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00527,C07,10,11,0.0,0.3426076979830352,Verde,historial y contexto del hogar,Seguimiento normal,Crónico,3
+A00449,C03,10,11,0.1111111111111111,0.3400359753850159,Verde,faltó 11% de los días este mes,Seguimiento normal,No crónico,3
+A00399,C01,10,11,0.0526315789473684,0.3363641968448114,Verde,la familia no usa el portal,Seguimiento normal,Crónico,3
+A00461,C04,10,11,0.0,0.3337729857450208,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00407,C02,10,11,0.0,0.3185584655689775,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00468,C04,10,11,0.1578947368421052,0.3176240123054359,Verde,faltó 16% de los días este mes; 3 faltas sin justificar; la familia no usa el portal,Seguimiento normal,Crónico,3
+A00447,C03,10,11,0.0,0.3143991780164346,Verde,2 meses crónicos previos este año,Seguimiento normal,No crónico,3
+A00469,C04,10,11,0.0526315789473684,0.311590791664206,Verde,llega a pie,Seguimiento normal,No crónico,3
+A00411,C02,10,11,0.0526315789473684,0.3055729759264522,Verde,3 meses crónicos previos este año,Seguimiento normal,No crónico,3
+A00397,C01,10,11,0.0526315789473684,0.3051944571776249,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00532,C08,10,11,0.0,0.3026481765963553,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00425,C02,10,11,0.0,0.3005629687725971,Verde,2 meses crónicos previos este año,Seguimiento normal,No crónico,3
+A00414,C02,10,11,0.0526315789473684,0.2983167880974597,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00421,C02,10,11,0.0,0.2982338628933703,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00454,C04,10,11,0.1052631578947368,0.2979194414208863,Verde,faltó 11% de los días este mes; la familia no usa el portal,Seguimiento normal,No crónico,3
+A00477,C05,10,11,0.0,0.2929813985860497,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00536,C08,10,11,0.0,0.2912570057702006,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00440,C03,10,11,0.0,0.28697080849981,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00420,C02,10,11,0.0,0.2852029356149119,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00467,C04,10,11,0.0526315789473684,0.2834971215499474,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00488,C05,10,11,0.0526315789473684,0.2786806320920079,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00393,C01,10,11,0.0,0.2699358597338672,Verde,llega en bus,Seguimiento normal,No crónico,3
+A00392,C01,10,11,0.0,0.2674409368310781,Verde,historial y contexto del hogar,Seguimiento normal,Crónico,3
+A00430,C03,10,11,0.1052631578947368,0.2621680630024842,Verde,faltó 11% de los días este mes; 2 meses crónicos previos este año,Seguimiento normal,Crónico,3
+A00460,C04,10,11,0.0,0.261699299639664,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00459,C04,10,11,0.0526315789473684,0.2616778355174398,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00432,C03,10,11,0.0555555555555555,0.2595621261168827,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00545,C08,10,11,0.0526315789473684,0.2592462935553055,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00427,C02,10,11,0.0,0.2473420284725517,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00390,C01,10,11,0.0526315789473684,0.2382573295397473,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00437,C03,10,11,0.1052631578947368,0.2188234071884537,Verde,faltó 11% de los días este mes,Seguimiento normal,No crónico,3
+A00386,C01,10,11,0.0,0.2083754006590747,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00479,C05,10,11,0.0,0.2074584748131452,Verde,la familia no usa el portal,Seguimiento normal,No crónico,3
+A00410,C02,10,11,0.0526315789473684,0.2069190538244224,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00416,C02,10,11,0.0526315789473684,0.2055360054165913,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00457,C04,10,11,0.0526315789473684,0.1804678343212473,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00426,C02,10,11,0.0,0.1751090138627243,Verde,historial y contexto del hogar,Seguimiento normal,Crónico,3
+A00448,C03,10,11,0.0,0.1258300806949164,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3
+A00471,C04,10,11,0.0,0.1188792980257233,Verde,historial y contexto del hogar,Seguimiento normal,No crónico,3

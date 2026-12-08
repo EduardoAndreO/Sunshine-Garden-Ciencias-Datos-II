@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "0d564ace25cf5ef48e6c",
+  "position": {
+    "x": 895,
+    "y": 205,
+    "z": 8000,
+    "height": 240,
+    "width": 365,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "donutChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_riesgo_octubre"
+                    }
+                  },
+                  "Property": "semaforo"
+                }
+              },
+              "queryRef": "fact_riesgo_octubre.semaforo",
+              "nativeQueryRef": "semaforo",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Medidas"
+                    }
+                  },
+                  "Property": "Alumnos evaluados (oct)"
+                }
+              },
+              "queryRef": "Medidas.Alumnos evaluados (oct)",
+              "nativeQueryRef": "Alumnos evaluados (oct)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Alumnos por semáforo'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

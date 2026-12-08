@@ -1,0 +1,63 @@
+table fact_asistencia
+	lineageTag: de0f5c53-ab32-5fd1-bb85-4f19faa3715f
+
+	column alumno_id
+		dataType: string
+		lineageTag: 34fb10f2-d294-509d-a2be-f0ea44bc2be9
+		summarizeBy: none
+		sourceColumn: alumno_id
+
+	column fecha
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 3979250a-42bf-5fc2-adcc-54fd954c6afc
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column estado
+		dataType: string
+		lineageTag: cb9f1727-98e8-54ff-b095-9be40353bd59
+		summarizeBy: none
+		sourceColumn: estado
+
+	column justificada
+		dataType: int64
+		formatString: 0
+		lineageTag: d2114c38-4e52-55c6-b842-98a4cd28ccd1
+		summarizeBy: sum
+		sourceColumn: justificada
+
+	column motivo
+		dataType: string
+		lineageTag: 69137003-c0fa-53a7-a832-b0ce8a3695c9
+		summarizeBy: none
+		sourceColumn: motivo
+
+	column ausente
+		dataType: int64
+		formatString: 0
+		lineageTag: 460b140f-7dc5-534f-9808-1d68de2ee33c
+		summarizeBy: sum
+		sourceColumn: ausente
+
+	column tarde
+		dataType: int64
+		formatString: 0
+		lineageTag: 59ab9950-2149-5e4a-979c-317605df0b7c
+		summarizeBy: sum
+		sourceColumn: tarde
+
+	partition fact_asistencia = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "fact_asistencia.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"alumno_id", type text}, {"fecha", type date}, {"estado", type text}, {"justificada", Int64.Type}, {"motivo", type text}, {"ausente", Int64.Type}, {"tarde", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,88 @@
+table fact_riesgo_octubre
+	lineageTag: 41386aea-456c-59e6-b37f-3f99fa03d4e3
+
+	column alumno_id
+		dataType: string
+		lineageTag: 2aa779d6-c507-5627-834f-ca997c0a1d20
+		summarizeBy: none
+		sourceColumn: alumno_id
+
+	column centro_id
+		dataType: string
+		lineageTag: 3010345f-debd-5fac-99d2-508fa69d8403
+		summarizeBy: none
+		sourceColumn: centro_id
+
+	column mes
+		dataType: int64
+		formatString: 0
+		lineageTag: 55745f3c-e216-51ce-a394-3dd5d8b5f45d
+		summarizeBy: none
+		sourceColumn: mes
+
+	column mes_pronosticado
+		dataType: int64
+		formatString: 0
+		lineageTag: dfe03557-3233-5081-afaf-efc22c0e3b90
+		summarizeBy: none
+		sourceColumn: mes_pronosticado
+
+	column tasa_ausencia
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 0a3c476c-de2f-5fd5-a518-34d9d31dc489
+		summarizeBy: sum
+		sourceColumn: tasa_ausencia
+
+	column probabilidad
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 0a4da2b4-0ff2-5208-a60e-cfc03ab367be
+		summarizeBy: sum
+		sourceColumn: probabilidad
+
+	column semaforo
+		dataType: string
+		lineageTag: ef437d7d-b75e-5851-83d9-073bad8bdd44
+		summarizeBy: none
+		sourceColumn: semaforo
+		sortByColumn: orden_semaforo
+
+	column motivos
+		dataType: string
+		lineageTag: f1a97e9b-1cc4-51ab-bdc6-cbec39d151cc
+		summarizeBy: none
+		sourceColumn: motivos
+
+	column accion_recomendada
+		dataType: string
+		lineageTag: 2fb76c0b-34f9-5f17-9eb2-587bf17de80f
+		summarizeBy: none
+		sourceColumn: accion_recomendada
+
+	column resultado_real
+		dataType: string
+		lineageTag: dd77ba9f-e131-506f-8591-fd96cd6782e9
+		summarizeBy: none
+		sourceColumn: resultado_real
+
+	column orden_semaforo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4f45b21a-ca1b-5a43-b76d-94da854eca46
+		summarizeBy: none
+		sourceColumn: orden_semaforo
+
+	partition fact_riesgo_octubre = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(CarpetaDatos & "fact_riesgo_octubre.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados, {{"alumno_id", type text}, {"centro_id", type text}, {"mes", Int64.Type}, {"mes_pronosticado", Int64.Type}, {"tasa_ausencia", type number}, {"probabilidad", type number}, {"semaforo", type text}, {"motivos", type text}, {"accion_recomendada", type text}, {"resultado_real", type text}, {"orden_semaforo", Int64.Type}}, "en-US")
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+
